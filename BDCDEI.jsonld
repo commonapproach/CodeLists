@@ -1,0 +1,2390 @@
+{
+    "@graph": [
+        {
+            "@id": "cids:bdc",
+            "org:hasLegalName": "Business Development Bank of Canada",
+            "@type": "cids:Organization"
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCDEI#Portfolio_J9",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "Diversity (DEI) Policies, Practices or Initiatives in place",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Diversity (DEI) Policies, Practices or Initiatives in place"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Diversity (DEI) Policies, Practices or Initiatives in place"
+            },
+            "cids:hasDescription": "Diversity (DEI) Policies, Practices or Initiatives in place",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Diversity (DEI) Policies, Practices or Initiatives in place"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Diversity (DEI) Policies, Practices or Initiatives in place"
+            },
+            "org:hasIdentifier": "Portfolio_J9",
+            "skos:notation": "Portfolio_J9",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI#Portfolio_General"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer, once per portfolio company (rows 11 to 146): one of “Yes”, “No” (column J)."
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC DEI reporting template 34251, version of 2026-02-26, tab Portfolio - Diversity, cell J9."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCDEI",
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Codes are the template tab plus the cell holding the question text (for example GPQual_D19). Wording, allowed answers (skos:note) and cell references (skos:historyNote) are from BDC workbook 34251-diversity-equity-inclusion-reporting-template.xlsx (workbook last modified 2026-02-26), downloaded 2026-12-09 (sha256 39bc2f5b55b1bec2326c20f676022bd39a90b0cc9756867a4bfbbfaf22c59fd3). Left out: BDC scoring columns, names, period end, country and formula cells."
+            },
+            "rdfs:seeAlso": {
+                "@id": "https://www.bdc.ca/en/articles-tools/entrepreneur-toolkit/templates-business-guides/dei-reporting-template-canadian-gps"
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "dcterms:source": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "dcterms:description": {
+                "@language": "en",
+                "@value": "The questions in the Business Development Bank of Canada (BDC) diversity, equity and inclusion (DEI) reporting template, as Indicators grouped under Outcomes taken from the template's section headings, with one Theme per tab. Headcount tables are not included: they use the BDC Demographic Categories and Staff Groups codelists."
+            },
+            "dcterms:title": {
+                "@language": "en",
+                "@value": "BDC DEI Reporting Template Questions"
+            },
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "BDC DEI Reporting Template Questions"
+            },
+            "owl:versionInfo": "1.0",
+            "dcterms:date": {
+                "@value": "2026-12-09",
+                "@type": "xsd:date"
+            },
+            "dcterms:creator": {
+                "@id": "cids:ac"
+            },
+            "owl:imports": {
+                "@id": "https://ontology.commonapproach.org/cids"
+            },
+            "@type": [
+                "skos:ConceptScheme",
+                "owl:Ontology",
+                "voaf:Vocabulary"
+            ]
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCDEI#Portfolio_General",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "@type": [
+                "cids:Outcome",
+                "skos:Concept"
+            ],
+            "org:hasName": "General",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "General"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "General"
+            },
+            "org:hasIdentifier": "Portfolio_General",
+            "skos:notation": "Portfolio_General",
+            "cids:forTheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI#Portfolio"
+            },
+            "cids:hasIndicator": [
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCDEI#Portfolio_E9"
+                },
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCDEI#Portfolio_F9"
+                },
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCDEI#Portfolio_G9"
+                },
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCDEI#Portfolio_H9"
+                },
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCDEI#Portfolio_I9"
+                },
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCDEI#Portfolio_J9"
+                }
+            ],
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCDEI#Portfolio_I9",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "Code of Conduct or Anti-Discrimination Policy in place",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Code of Conduct or Anti-Discrimination Policy in place"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Code of Conduct or Anti-Discrimination Policy in place"
+            },
+            "cids:hasDescription": "Code of Conduct or Anti-Discrimination Policy in place",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Code of Conduct or Anti-Discrimination Policy in place"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Code of Conduct or Anti-Discrimination Policy in place"
+            },
+            "org:hasIdentifier": "Portfolio_I9",
+            "skos:notation": "Portfolio_I9",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI#Portfolio_General"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer, once per portfolio company (rows 11 to 146): one of “Yes”, “No” (column I)."
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC DEI reporting template 34251, version of 2026-02-26, tab Portfolio - Diversity, cell I9."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCDEI#Portfolio_H9",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "To what extent have adopting DEI practices had an impact on your company?",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "To what extent have adopting DEI practices had an impact on your company?"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "To what extent have adopting DEI practices had an impact on your company?"
+            },
+            "cids:hasDescription": "To what extent have adopting DEI practices had an impact on your company?\n\nPlease use a 1 to 5 scale where 1 means very negative impact, 3 means no impact/neutral impact, and 5 means very positive impact. “Impact” may include financial performance, talent attraction/retention, risk management, decision making and innovation, reporting, reputation, or investor relationships.",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "To what extent have adopting DEI practices had an impact on your company?\n\nPlease use a 1 to 5 scale where 1 means very negative impact, 3 means no impact/neutral impact, and 5 means very positive impact. “Impact” may include financial performance, talent attraction/retention, risk management, decision making and innovation, reporting, reputation, or investor relationships."
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "To what extent have adopting DEI practices had an impact on your company?\n\nPlease use a 1 to 5 scale where 1 means very negative impact, 3 means no impact/neutral impact, and 5 means very positive impact. “Impact” may include financial performance, talent attraction/retention, risk management, decision making and innovation, reporting, reputation, or investor relationships."
+            },
+            "org:hasIdentifier": "Portfolio_H9",
+            "skos:notation": "Portfolio_H9",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI#Portfolio_General"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer, once per portfolio company (rows 11 to 146): a score from 1 to 5 (column H)."
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC DEI reporting template 34251, version of 2026-02-26, tab Portfolio - Diversity, cell H9."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCDEI#Portfolio_G9",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "What is the primary reason your company engages in DEI practices?",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "What is the primary reason your company engages in DEI practices?"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "What is the primary reason your company engages in DEI practices?"
+            },
+            "cids:hasDescription": "What is the primary reason your company engages in DEI practices?",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "What is the primary reason your company engages in DEI practices?"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "What is the primary reason your company engages in DEI practices?"
+            },
+            "org:hasIdentifier": "Portfolio_G9",
+            "skos:notation": "Portfolio_G9",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI#Portfolio_General"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer, once per portfolio company (rows 11 to 146): one of “LP/Investor or other stakeholder expectations”, “Talent attraction and retention”, “Risk management”, “Competitive differentiation”, “Improved decision-making and innovation”, “N/A” (column G)."
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC DEI reporting template 34251, version of 2026-02-26, tab Portfolio - Diversity, cell G9."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCDEI#Portfolio_F9",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "Rationale for Non-Disclosure, if Applicable",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Rationale for Non-Disclosure, if Applicable"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Rationale for Non-Disclosure, if Applicable"
+            },
+            "cids:hasDescription": "Rationale for Non-Disclosure, if Applicable",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Rationale for Non-Disclosure, if Applicable"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Rationale for Non-Disclosure, if Applicable"
+            },
+            "org:hasIdentifier": "Portfolio_F9",
+            "skos:notation": "Portfolio_F9",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI#Portfolio_General"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer, once per portfolio company (rows 11 to 146): one of “Data not requested”, “Data requested, no response from Company”, “Data requested, Company refused to comply”, “Exited company as of December 31” (column F)."
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC DEI reporting template 34251, version of 2026-02-26, tab Portfolio - Diversity, cell F9."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCDEI#Portfolio_E9",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "Self-Reported Gender & Workplace Representation Metrics",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Self-Reported Gender & Workplace Representation Metrics"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Self-Reported Gender & Workplace Representation Metrics"
+            },
+            "cids:hasDescription": "Self-Reported Gender & Workplace Representation Metrics",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Self-Reported Gender & Workplace Representation Metrics"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Self-Reported Gender & Workplace Representation Metrics"
+            },
+            "org:hasIdentifier": "Portfolio_E9",
+            "skos:notation": "Portfolio_E9",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI#Portfolio_General"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer, once per portfolio company (rows 11 to 146): one of “Yes”, “No” (column E)."
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC DEI reporting template 34251, version of 2026-02-26, tab Portfolio - Diversity, cell E9."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_C48",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "Please provide any additional information relevant to the Firm's DEI initiatives beyond the detail captured above.",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Please provide any additional information relevant to the Firm's DEI initiatives beyond the detail captured above."
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Please provide any additional information relevant to the Firm's DEI initiatives beyond the detail captured above."
+            },
+            "cids:hasDescription": "Please provide any additional information relevant to the Firm's DEI initiatives beyond the detail captured above.",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Please provide any additional information relevant to the Firm's DEI initiatives beyond the detail captured above."
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Please provide any additional information relevant to the Firm's DEI initiatives beyond the detail captured above."
+            },
+            "org:hasIdentifier": "GPQual_C48",
+            "skos:notation": "GPQual_C48",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_C46"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer: free text (cell C49)."
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell C48."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_C46",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell C46."
+            },
+            "cids:hasIndicator": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_C48"
+            },
+            "cids:forTheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual"
+            },
+            "skos:notation": "GPQual_C46",
+            "org:hasIdentifier": "GPQual_C46",
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Other"
+            },
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Other"
+            },
+            "org:hasName": "Other",
+            "@type": [
+                "skos:Concept",
+                "cids:Outcome"
+            ]
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_D44",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "Seeks diverse speakers for Firm events",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Seeks diverse speakers for Firm events"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Seeks diverse speakers for Firm events"
+            },
+            "cids:hasDescription": "Indicate whether the Firm: Seeks diverse speakers for Firm events",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm: Seeks diverse speakers for Firm events"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm: Seeks diverse speakers for Firm events"
+            },
+            "org:hasIdentifier": "GPQual_D44",
+            "skos:notation": "GPQual_D44",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_C42"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer: one of “Yes” (column I) or “No” (column J), plus a description (column K)."
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D44."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_C42",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "@type": [
+                "cids:Outcome",
+                "skos:Concept"
+            ],
+            "org:hasName": "Ecosystem – Community Impact",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Ecosystem – Community Impact"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Ecosystem – Community Impact"
+            },
+            "org:hasIdentifier": "GPQual_C42",
+            "skos:notation": "GPQual_C42",
+            "cids:forTheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual"
+            },
+            "cids:hasIndicator": [
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_D43"
+                },
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_D44"
+                }
+            ],
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell C42."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_D43",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "Volunteers for or partners with any associations or initiatives addressing social issues",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Volunteers for or partners with any associations or initiatives addressing social issues"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Volunteers for or partners with any associations or initiatives addressing social issues"
+            },
+            "cids:hasDescription": "Indicate whether the Firm: Volunteers for or partners with any associations or initiatives addressing social issues",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm: Volunteers for or partners with any associations or initiatives addressing social issues"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm: Volunteers for or partners with any associations or initiatives addressing social issues"
+            },
+            "org:hasIdentifier": "GPQual_D43",
+            "skos:notation": "GPQual_D43",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_C42"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer: one of “Yes” (column I) or “No” (column J), plus a description (column K)."
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D43."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_D38",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "Incorporates DEI questions during diligence",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Incorporates DEI questions during diligence"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Incorporates DEI questions during diligence"
+            },
+            "cids:hasDescription": "Indicate whether the Firm: Incorporates DEI questions during diligence",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm: Incorporates DEI questions during diligence"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm: Incorporates DEI questions during diligence"
+            },
+            "org:hasIdentifier": "GPQual_D38",
+            "skos:notation": "GPQual_D38",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_C35"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer: one of “Yes” (column I) or “No” (column J), plus a description (column K)."
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D38."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_C35",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "@type": [
+                "cids:Outcome",
+                "skos:Concept"
+            ],
+            "org:hasName": "Portfolio – Investing & Monitoring",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Portfolio – Investing & Monitoring"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Portfolio – Investing & Monitoring"
+            },
+            "org:hasIdentifier": "GPQual_C35",
+            "skos:notation": "GPQual_C35",
+            "cids:forTheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual"
+            },
+            "cids:hasIndicator": [
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_D36"
+                },
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_D37"
+                },
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_D38"
+                }
+            ],
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell C35."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_D37",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "Tracks and reports on deal flow demographics",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Tracks and reports on deal flow demographics"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Tracks and reports on deal flow demographics"
+            },
+            "cids:hasDescription": "Indicate whether the Firm: Tracks and reports on deal flow demographics",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm: Tracks and reports on deal flow demographics"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm: Tracks and reports on deal flow demographics"
+            },
+            "org:hasIdentifier": "GPQual_D37",
+            "skos:notation": "GPQual_D37",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_C35"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer: one of “Yes” (column I) or “No” (column J), plus a description (column K)."
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D37."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_D36",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "Has representation investment targets by gender, ethnicity, etc. (e.g. diversity on boards, senior mgmt, other)",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Has representation investment targets by gender, ethnicity, etc. (e.g. diversity on boards, senior mgmt, other)"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Has representation investment targets by gender, ethnicity, etc. (e.g. diversity on boards, senior mgmt, other)"
+            },
+            "cids:hasDescription": "Indicate whether the Firm: Has representation investment targets by gender, ethnicity, etc. (e.g. diversity on boards, senior mgmt, other)",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm: Has representation investment targets by gender, ethnicity, etc. (e.g. diversity on boards, senior mgmt, other)"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm: Has representation investment targets by gender, ethnicity, etc. (e.g. diversity on boards, senior mgmt, other)"
+            },
+            "org:hasIdentifier": "GPQual_D36",
+            "skos:notation": "GPQual_D36",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_C35"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer: one of “Yes” (column I) or “No” (column J), plus a description (column K)."
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D36."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_D31",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "Have there been any claims of sexual or general harassment, misconduct or discrimination against any current or former Firm employees (while employed by the Firm) within the last 3 years?",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Have there been any claims of sexual or general harassment, misconduct or discrimination against any current or former Firm employees (while employed by the Firm) within the last 3 years?"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Have there been any claims of sexual or general harassment, misconduct or discrimination against any current or former Firm employees (while employed by the Firm) within the last 3 years?"
+            },
+            "cids:hasDescription": "Have there been any claims of sexual or general harassment, misconduct or discrimination against any current or former Firm employees (while employed by the Firm) within the last 3 years?",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Have there been any claims of sexual or general harassment, misconduct or discrimination against any current or former Firm employees (while employed by the Firm) within the last 3 years?"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Have there been any claims of sexual or general harassment, misconduct or discrimination against any current or former Firm employees (while employed by the Firm) within the last 3 years?"
+            },
+            "org:hasIdentifier": "GPQual_D31",
+            "skos:notation": "GPQual_D31",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_C30"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer: one of “Yes” (column I) or “No” (column J), plus a description (column K)."
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D31."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_C30",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell C30."
+            },
+            "cids:hasIndicator": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_D31"
+            },
+            "cids:forTheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual"
+            },
+            "skos:notation": "GPQual_C30",
+            "org:hasIdentifier": "GPQual_C30",
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Internal – Historical Claims"
+            },
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Internal – Historical Claims"
+            },
+            "org:hasName": "Internal – Historical Claims",
+            "@type": [
+                "skos:Concept",
+                "cids:Outcome"
+            ]
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_D28",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "An anonymous harassment reporting system or an independent ombudsman",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "An anonymous harassment reporting system or an independent ombudsman"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "An anonymous harassment reporting system or an independent ombudsman"
+            },
+            "cids:hasDescription": "Indicate whether the Firm has any of the following in place: An anonymous harassment reporting system or an independent ombudsman",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm has any of the following in place: An anonymous harassment reporting system or an independent ombudsman"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm has any of the following in place: An anonymous harassment reporting system or an independent ombudsman"
+            },
+            "org:hasIdentifier": "GPQual_D28",
+            "skos:notation": "GPQual_D28",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_C18"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer: one of “Yes - Reporting System”, “Yes - Ombudsman”, “Yes - Both” (column I) or “No - Developing”, “No - Have Not Implemented” (column J), plus a description (column K)."
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D28."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_C18",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell C18."
+            },
+            "cids:hasIndicator": [
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_D28"
+                },
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_D27"
+                },
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_D19"
+                },
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_D20"
+                },
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_D21"
+                },
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_D22"
+                },
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_D23"
+                },
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_D24"
+                },
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_D25"
+                },
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_D26"
+                }
+            ],
+            "@type": [
+                "cids:Outcome",
+                "skos:Concept"
+            ],
+            "org:hasName": "Internal – Policies & Practices",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Internal – Policies & Practices"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Internal – Policies & Practices"
+            },
+            "org:hasIdentifier": "GPQual_C18",
+            "skos:notation": "GPQual_C18",
+            "cids:forTheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_D27",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "Access to mental health support and resources to its employees and/or portfolio companies",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Access to mental health support and resources to its employees and/or portfolio companies"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Access to mental health support and resources to its employees and/or portfolio companies"
+            },
+            "cids:hasDescription": "Indicate whether the Firm has any of the following in place: Access to mental health support and resources to its employees and/or portfolio companies",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm has any of the following in place: Access to mental health support and resources to its employees and/or portfolio companies"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm has any of the following in place: Access to mental health support and resources to its employees and/or portfolio companies"
+            },
+            "org:hasIdentifier": "GPQual_D27",
+            "skos:notation": "GPQual_D27",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_C18"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer: one of “Yes - Employees”, “Yes - Portfolio Companies”, “Yes - Both” (column I) or “No - Developing”, “No - Have Not Implemented” (column J), plus a description (column K)."
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D27."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_D26",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "Regular employee engagement surveys or pulse checks that assess employee experiences",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Regular employee engagement surveys or pulse checks that assess employee experiences"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Regular employee engagement surveys or pulse checks that assess employee experiences"
+            },
+            "cids:hasDescription": "Indicate whether the Firm has any of the following in place: Regular employee engagement surveys or pulse checks that assess employee experiences",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm has any of the following in place: Regular employee engagement surveys or pulse checks that assess employee experiences"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm has any of the following in place: Regular employee engagement surveys or pulse checks that assess employee experiences"
+            },
+            "org:hasIdentifier": "GPQual_D26",
+            "skos:notation": "GPQual_D26",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_C18"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer: one of “Yes - Perform Surveys”, “Yes - Surveys + Tracking” (column I) or “No - Developing”, “No - Have Not Implemented” (column J), plus a description (column K)."
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D26."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_D25",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "Specialized training for its employees (e.g., leadership, anti-harassment, or culture competency training)",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Specialized training for its employees (e.g., leadership, anti-harassment, or culture competency training)"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Specialized training for its employees (e.g., leadership, anti-harassment, or culture competency training)"
+            },
+            "cids:hasDescription": "Indicate whether the Firm has any of the following in place: Specialized training for its employees (e.g., leadership, anti-harassment, or culture competency training)",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm has any of the following in place: Specialized training for its employees (e.g., leadership, anti-harassment, or culture competency training)"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm has any of the following in place: Specialized training for its employees (e.g., leadership, anti-harassment, or culture competency training)"
+            },
+            "org:hasIdentifier": "GPQual_D25",
+            "skos:notation": "GPQual_D25",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_C18"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer: one of “Yes” (column I) or “No - Developing”, “No - Have Not Implemented” (column J), plus a description (column K)."
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D25."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_D24",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "Mentorship/training programs tailored to diverse hires",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Mentorship/training programs tailored to diverse hires"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Mentorship/training programs tailored to diverse hires"
+            },
+            "cids:hasDescription": "Indicate whether the Firm has any of the following in place: Mentorship/training programs tailored to diverse hires",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm has any of the following in place: Mentorship/training programs tailored to diverse hires"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm has any of the following in place: Mentorship/training programs tailored to diverse hires"
+            },
+            "org:hasIdentifier": "GPQual_D24",
+            "skos:notation": "GPQual_D24",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_C18"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer: one of “Yes” (column I) or “No - Developing”, “No - Have Not Implemented” (column J), plus a description (column K)."
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D24."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_D23",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "A family leave policy and/or promotion of flexible work policies or work-life balance",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "A family leave policy and/or promotion of flexible work policies or work-life balance"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "A family leave policy and/or promotion of flexible work policies or work-life balance"
+            },
+            "cids:hasDescription": "Indicate whether the Firm has any of the following in place: A family leave policy and/or promotion of flexible work policies or work-life balance",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm has any of the following in place: A family leave policy and/or promotion of flexible work policies or work-life balance"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm has any of the following in place: A family leave policy and/or promotion of flexible work policies or work-life balance"
+            },
+            "org:hasIdentifier": "GPQual_D23",
+            "skos:notation": "GPQual_D23",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_C18"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer: one of “Yes - Family Leave Policy”, “Yes - Flexible Work Policies”, “Yes - Both” (column I) or “No - Developing”, “No - Have Not Implemented” (column J), plus a description (column K)."
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D23."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_D22",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "Steps to remove bias from hiring processes and/or widen applicant pool beyond traditional sources",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Steps to remove bias from hiring processes and/or widen applicant pool beyond traditional sources"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Steps to remove bias from hiring processes and/or widen applicant pool beyond traditional sources"
+            },
+            "cids:hasDescription": "Indicate whether the Firm has any of the following in place: Steps to remove bias from hiring processes and/or widen applicant pool beyond traditional sources",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm has any of the following in place: Steps to remove bias from hiring processes and/or widen applicant pool beyond traditional sources"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm has any of the following in place: Steps to remove bias from hiring processes and/or widen applicant pool beyond traditional sources"
+            },
+            "org:hasIdentifier": "GPQual_D22",
+            "skos:notation": "GPQual_D22",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_C18"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer: one of “Yes” (column I) or “No - Developing”, “No - Have Not Implemented” (column J), plus a description (column K)."
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D22."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_D21",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "A standard code of conduct and/or anti-discrimination policy",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "A standard code of conduct and/or anti-discrimination policy"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "A standard code of conduct and/or anti-discrimination policy"
+            },
+            "cids:hasDescription": "Indicate whether the Firm has any of the following in place: A standard code of conduct and/or anti-discrimination policy",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm has any of the following in place: A standard code of conduct and/or anti-discrimination policy"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm has any of the following in place: A standard code of conduct and/or anti-discrimination policy"
+            },
+            "org:hasIdentifier": "GPQual_D21",
+            "skos:notation": "GPQual_D21",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_C18"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer: one of “Yes - Firm's Version”, “Yes - BDC's Version”, “Yes - Both” (column I) or “No - Developing”, “No - Have Not Implemented” (column J), plus a description (column K)."
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D21."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_D20",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "Clearly defined oversight by a Senior Leader",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Clearly defined oversight by a Senior Leader"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Clearly defined oversight by a Senior Leader"
+            },
+            "cids:hasDescription": "Indicate whether the Firm has any of the following in place: Clearly defined oversight by a Senior Leader",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm has any of the following in place: Clearly defined oversight by a Senior Leader"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm has any of the following in place: Clearly defined oversight by a Senior Leader"
+            },
+            "org:hasIdentifier": "GPQual_D20",
+            "skos:notation": "GPQual_D20",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_C18"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer: one of “Yes - we have a team in place with a senior leader”, “Yes - we have a senior leader with oversight of diversity related topics” (column I) or “No - Developing”, “No - Have Not Implemented” (column J), plus a description (column K)."
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D20."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_D19",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "Has an organizational DEI/Workplace Representation related strategy",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Has an organizational DEI/Workplace Representation related strategy"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Has an organizational DEI/Workplace Representation related strategy"
+            },
+            "cids:hasDescription": "Indicate whether the Firm has any of the following in place: Has an organizational DEI/Workplace Representation related strategy",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm has any of the following in place: Has an organizational DEI/Workplace Representation related strategy"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm has any of the following in place: Has an organizational DEI/Workplace Representation related strategy"
+            },
+            "org:hasIdentifier": "GPQual_D19",
+            "skos:notation": "GPQual_D19",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_C18"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer: one of “Yes - we have a strategy” (column I) or “No - Developing”, “No - Have Not Implemented” (column J), plus a description (column K)."
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D19."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_D14",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "To what extent has adopting DEI practices had an impact on your firm or portfolio companies?",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "To what extent has adopting DEI practices had an impact on your firm or portfolio companies?"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "To what extent has adopting DEI practices had an impact on your firm or portfolio companies?"
+            },
+            "cids:hasDescription": "To what extent has adopting DEI practices had an impact on your firm or portfolio companies?\n\nPlease use a 1 to 5 scale where 1 means very negative impact, 3 means no impact/neutral impact, and 5 means very positive impact. “Impact” may include financial performance, talent attraction/retention, risk management, decision making and innovation, reporting, reputation, or LP relationships.",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "To what extent has adopting DEI practices had an impact on your firm or portfolio companies?\n\nPlease use a 1 to 5 scale where 1 means very negative impact, 3 means no impact/neutral impact, and 5 means very positive impact. “Impact” may include financial performance, talent attraction/retention, risk management, decision making and innovation, reporting, reputation, or LP relationships."
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "To what extent has adopting DEI practices had an impact on your firm or portfolio companies?\n\nPlease use a 1 to 5 scale where 1 means very negative impact, 3 means no impact/neutral impact, and 5 means very positive impact. “Impact” may include financial performance, talent attraction/retention, risk management, decision making and innovation, reporting, reputation, or LP relationships."
+            },
+            "org:hasIdentifier": "GPQual_D14",
+            "skos:notation": "GPQual_D14",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_C12"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer: a score from 1 to 5 (column I), plus a description (column K)."
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D14."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_C12",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "@type": [
+                "cids:Outcome",
+                "skos:Concept"
+            ],
+            "org:hasName": "Motivation and Perceived Value",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Motivation and Perceived Value"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Motivation and Perceived Value"
+            },
+            "org:hasIdentifier": "GPQual_C12",
+            "skos:notation": "GPQual_C12",
+            "cids:forTheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual"
+            },
+            "cids:hasIndicator": [
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_D13"
+                },
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_D14"
+                }
+            ],
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell C12."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_D13",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "What is the primary reason your firm engages in DEI practices?",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "What is the primary reason your firm engages in DEI practices?"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "What is the primary reason your firm engages in DEI practices?"
+            },
+            "cids:hasDescription": "What is the primary reason your firm engages in DEI practices?",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "What is the primary reason your firm engages in DEI practices?"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "What is the primary reason your firm engages in DEI practices?"
+            },
+            "org:hasIdentifier": "GPQual_D13",
+            "skos:notation": "GPQual_D13",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual_C12"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer: one of “LP/Investor or other stakeholder expectations”, “Talent attraction and retention”, “Risk management”, “Competitive differentiation”, “Improved decision-making and innovation”, “N/A” (column I), plus a description (column K)."
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D13."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCDEI#GPQuant_B83",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "Please provide any additional information relevant to the diversity of professionals beyond the metrics captured above.",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Please provide any additional information relevant to the diversity of professionals beyond the metrics captured above."
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Please provide any additional information relevant to the diversity of professionals beyond the metrics captured above."
+            },
+            "cids:hasDescription": "Please provide any additional information relevant to the diversity of professionals beyond the metrics captured above.",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Please provide any additional information relevant to the diversity of professionals beyond the metrics captured above."
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Please provide any additional information relevant to the diversity of professionals beyond the metrics captured above."
+            },
+            "org:hasIdentifier": "GPQuant_B83",
+            "skos:notation": "GPQuant_B83",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI#GPQuant_B82"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer: free text (cell B84)."
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Quantitative, cell B83."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCDEI#GPQuant_B82",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Quantitative, cell B82."
+            },
+            "cids:hasIndicator": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI#GPQuant_B83"
+            },
+            "cids:forTheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI#GPQuant"
+            },
+            "skos:notation": "GPQuant_B82",
+            "org:hasIdentifier": "GPQuant_B82",
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Availability of information beyond metrics provided"
+            },
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Availability of information beyond metrics provided"
+            },
+            "org:hasName": "Availability of information beyond metrics provided",
+            "@type": [
+                "skos:Concept",
+                "cids:Outcome"
+            ]
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCDEI#GPQuant_B77",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "If only gender data is provided, please describe your organization's data collection practices and any limitations to the collection of information on diversity beyond gender, e.g., race/ethnicity, LGBTQ2+, veteran status or disability.",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "If only gender data is provided, please describe your organization's data collection practices and any limitations to the collection of information on diversity beyond gender, e.g., race/ethnicity, LGBTQ2+, veteran status or disability."
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "If only gender data is provided, please describe your organization's data collection practices and any limitations to the collection of information on diversity beyond gender, e.g., race/ethnicity, LGBTQ2+, veteran status or disability."
+            },
+            "cids:hasDescription": "If only gender data is provided, please describe your organization's data collection practices and any limitations to the collection of information on diversity beyond gender, e.g., race/ethnicity, LGBTQ2+, veteran status or disability. For example, any privacy or other legal restrictions, team size or lack of an HR function that inhibits voluntary self-identification, etc.",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "If only gender data is provided, please describe your organization's data collection practices and any limitations to the collection of information on diversity beyond gender, e.g., race/ethnicity, LGBTQ2+, veteran status or disability. For example, any privacy or other legal restrictions, team size or lack of an HR function that inhibits voluntary self-identification, etc."
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "If only gender data is provided, please describe your organization's data collection practices and any limitations to the collection of information on diversity beyond gender, e.g., race/ethnicity, LGBTQ2+, veteran status or disability. For example, any privacy or other legal restrictions, team size or lack of an HR function that inhibits voluntary self-identification, etc."
+            },
+            "org:hasIdentifier": "GPQuant_B77",
+            "skos:notation": "GPQuant_B77",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI#GPQuant_B76"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer: free text (cell B78)."
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Quantitative, cell B77."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCDEI#GPQuant_B76",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Quantitative, cell B76."
+            },
+            "cids:hasIndicator": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI#GPQuant_B77"
+            },
+            "cids:forTheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI#GPQuant"
+            },
+            "skos:notation": "GPQuant_B76",
+            "org:hasIdentifier": "GPQuant_B76",
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Availability of information beyond gender"
+            },
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Availability of information beyond gender"
+            },
+            "org:hasName": "Availability of information beyond gender",
+            "@type": [
+                "skos:Concept",
+                "cids:Outcome"
+            ]
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCDEI#GPQuant_B9",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "How did you collect diversity data?",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "How did you collect diversity data?"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "How did you collect diversity data?"
+            },
+            "cids:hasDescription": "How did you collect diversity data?",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "How did you collect diversity data?"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "How did you collect diversity data?"
+            },
+            "org:hasIdentifier": "GPQuant_B9",
+            "skos:notation": "GPQuant_B9",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI#GPQuant_General"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer: one of “Diversio”, “Google Forms”, “HRIS”, “Survey Monkey”, “Other” (column C), plus a description if Other (column D, “If Other, please describe”)."
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Quantitative, cell B9."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCDEI#GPQuant_General",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "@type": [
+                "cids:Outcome",
+                "skos:Concept"
+            ],
+            "org:hasName": "General",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "General"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "General"
+            },
+            "org:hasIdentifier": "GPQuant_General",
+            "skos:notation": "GPQuant_General",
+            "cids:forTheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI#GPQuant"
+            },
+            "cids:hasIndicator": [
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCDEI#GPQuant_B6"
+                },
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCDEI#GPQuant_B8"
+                },
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCDEI#GPQuant_B9"
+                }
+            ],
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCDEI#GPQuant_B8",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "Self-Reported Gender & Diversity Metrics",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Self-Reported Gender & Diversity Metrics"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Self-Reported Gender & Diversity Metrics"
+            },
+            "cids:hasDescription": "Self-Reported Gender & Diversity Metrics",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Self-Reported Gender & Diversity Metrics"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Self-Reported Gender & Diversity Metrics"
+            },
+            "org:hasIdentifier": "GPQuant_B8",
+            "skos:notation": "GPQuant_B8",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI#GPQuant_General"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer: one of “Yes”, “No”, “Other” (column C), plus a description if Other (column D, “If Other, please describe”)."
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Quantitative, cell B8."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCDEI#GPQuant_B6",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "Prepared By",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Prepared By"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Prepared By"
+            },
+            "cids:hasDescription": "Prepared By",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Prepared By"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Prepared By"
+            },
+            "org:hasIdentifier": "GPQuant_B6",
+            "skos:notation": "GPQuant_B6",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI#GPQuant_General"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer: free text (cell C6, placeholder “Name, Title”)."
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Quantitative, cell B6."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCDEI#Portfolio",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC DEI reporting template 34251, version of 2026-02-26, tab Portfolio - Diversity."
+            },
+            "skos:notation": "Portfolio",
+            "org:hasIdentifier": "Portfolio",
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Portfolio - Diversity"
+            },
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Portfolio - Diversity"
+            },
+            "org:hasName": "Portfolio - Diversity",
+            "@type": [
+                "skos:Concept",
+                "cids:Theme"
+            ]
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCDEI#GPQual",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative."
+            },
+            "skos:notation": "GPQual",
+            "org:hasIdentifier": "GPQual",
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "GP - Qualitative"
+            },
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "GP - Qualitative"
+            },
+            "org:hasName": "GP - Qualitative",
+            "@type": [
+                "skos:Concept",
+                "cids:Theme"
+            ]
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCDEI#GPQuant",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCDEI"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Quantitative."
+            },
+            "skos:notation": "GPQuant",
+            "org:hasIdentifier": "GPQuant",
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "GP - Quantitative"
+            },
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "GP - Quantitative"
+            },
+            "org:hasName": "GP - Quantitative",
+            "@type": [
+                "skos:Concept",
+                "cids:Theme"
+            ]
+        }
+    ],
+    "@context": {
+        "org": "http://ontology.eil.utoronto.ca/tove/organization#",
+        "owl": "http://www.w3.org/2002/07/owl#",
+        "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+        "xsd": "http://www.w3.org/2001/XMLSchema#",
+        "dcterms": "http://purl.org/dc/terms/",
+        "skos": "http://www.w3.org/2004/02/skos/core#",
+        "voaf": "http://purl.org/vocommons/voaf#",
+        "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+        "cids": "https://ontology.commonapproach.org/cids#",
+        "prov": "http://www.w3.org/ns/prov#",
+        "@vocab": "https://codelist.commonapproach.org/BDCDEI#"
+    }
+}

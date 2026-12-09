@@ -1,0 +1,806 @@
+<https://codelist.commonapproach.org/BDCDEI> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/vocommons/voaf#Vocabulary> .
+<https://codelist.commonapproach.org/BDCDEI> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
+<https://codelist.commonapproach.org/BDCDEI> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<https://codelist.commonapproach.org/BDCDEI> <http://www.w3.org/2002/07/owl#imports> <https://ontology.commonapproach.org/cids> .
+<https://codelist.commonapproach.org/BDCDEI> <http://purl.org/dc/terms/creator> <https://ontology.commonapproach.org/cids#ac> .
+<https://codelist.commonapproach.org/BDCDEI> <http://purl.org/dc/terms/date> "2026-12-09"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://codelist.commonapproach.org/BDCDEI> <http://www.w3.org/2002/07/owl#versionInfo> "1.0" .
+<https://codelist.commonapproach.org/BDCDEI> <http://www.w3.org/2004/02/skos/core#prefLabel> "BDC DEI Reporting Template Questions"@en .
+<https://codelist.commonapproach.org/BDCDEI> <http://purl.org/dc/terms/title> "BDC DEI Reporting Template Questions"@en .
+<https://codelist.commonapproach.org/BDCDEI> <http://purl.org/dc/terms/description> "The questions in the Business Development Bank of Canada (BDC) diversity, equity and inclusion (DEI) reporting template, as Indicators grouped under Outcomes taken from the template's section headings, with one Theme per tab. Headcount tables are not included: they use the BDC Demographic Categories and Staff Groups codelists."@en .
+<https://codelist.commonapproach.org/BDCDEI> <http://purl.org/dc/terms/source> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDEI> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDEI> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://www.bdc.ca/en/articles-tools/entrepreneur-toolkit/templates-business-guides/dei-reporting-template-canadian-gps> .
+<https://codelist.commonapproach.org/BDCDEI> <http://www.w3.org/2000/01/rdf-schema#comment> "Codes are the template tab plus the cell holding the question text (for example GPQual_D19). Wording, allowed answers (skos:note) and cell references (skos:historyNote) are from BDC workbook 34251-diversity-equity-inclusion-reporting-template.xlsx (workbook last modified 2026-02-26), downloaded 2026-12-09 (sha256 39bc2f5b55b1bec2326c20f676022bd39a90b0cc9756867a4bfbbfaf22c59fd3). Left out: BDC scoring columns, names, period end, country and formula cells."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Theme> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "GP - Quantitative" .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant> <http://www.w3.org/2004/02/skos/core#prefLabel> "GP - Quantitative"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant> <http://www.w3.org/2000/01/rdf-schema#label> "GP - Quantitative"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "GPQuant" .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant> <http://www.w3.org/2004/02/skos/core#notation> "GPQuant" .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant> <http://www.w3.org/2004/02/skos/core#historyNote> "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Quantitative."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant> <https://ontology.commonapproach.org/cids#forOrganization> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Theme> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "GP - Qualitative" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual> <http://www.w3.org/2004/02/skos/core#prefLabel> "GP - Qualitative"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual> <http://www.w3.org/2000/01/rdf-schema#label> "GP - Qualitative"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "GPQual" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual> <http://www.w3.org/2004/02/skos/core#notation> "GPQual" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual> <http://www.w3.org/2004/02/skos/core#historyNote> "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual> <https://ontology.commonapproach.org/cids#forOrganization> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Theme> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Portfolio - Diversity" .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio> <http://www.w3.org/2004/02/skos/core#prefLabel> "Portfolio - Diversity"@en .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio> <http://www.w3.org/2000/01/rdf-schema#label> "Portfolio - Diversity"@en .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "Portfolio" .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio> <http://www.w3.org/2004/02/skos/core#notation> "Portfolio" .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio> <http://www.w3.org/2004/02/skos/core#historyNote> "BDC DEI reporting template 34251, version of 2026-02-26, tab Portfolio - Diversity."@en .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio> <https://ontology.commonapproach.org/cids#forOrganization> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_General> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Outcome> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_General> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_General> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "General" .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_General> <http://www.w3.org/2004/02/skos/core#prefLabel> "General"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_General> <http://www.w3.org/2000/01/rdf-schema#label> "General"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_General> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "GPQuant_General" .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_General> <http://www.w3.org/2004/02/skos/core#notation> "GPQuant_General" .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_General> <https://ontology.commonapproach.org/cids#forTheme> <https://codelist.commonapproach.org/BDCDEI#GPQuant> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_General> <https://ontology.commonapproach.org/cids#hasIndicator> <https://codelist.commonapproach.org/BDCDEI#GPQuant_B6> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_General> <https://ontology.commonapproach.org/cids#hasIndicator> <https://codelist.commonapproach.org/BDCDEI#GPQuant_B8> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_General> <https://ontology.commonapproach.org/cids#hasIndicator> <https://codelist.commonapproach.org/BDCDEI#GPQuant_B9> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_General> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_General> <https://ontology.commonapproach.org/cids#forOrganization> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_General> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_General> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_General> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_General> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B76> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Outcome> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B76> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B76> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Availability of information beyond gender" .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B76> <http://www.w3.org/2004/02/skos/core#prefLabel> "Availability of information beyond gender"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B76> <http://www.w3.org/2000/01/rdf-schema#label> "Availability of information beyond gender"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B76> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "GPQuant_B76" .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B76> <http://www.w3.org/2004/02/skos/core#notation> "GPQuant_B76" .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B76> <https://ontology.commonapproach.org/cids#forTheme> <https://codelist.commonapproach.org/BDCDEI#GPQuant> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B76> <https://ontology.commonapproach.org/cids#hasIndicator> <https://codelist.commonapproach.org/BDCDEI#GPQuant_B77> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B76> <http://www.w3.org/2004/02/skos/core#historyNote> "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Quantitative, cell B76."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B76> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B76> <https://ontology.commonapproach.org/cids#forOrganization> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B76> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B76> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B76> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B76> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B82> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Outcome> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B82> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B82> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Availability of information beyond metrics provided" .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B82> <http://www.w3.org/2004/02/skos/core#prefLabel> "Availability of information beyond metrics provided"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B82> <http://www.w3.org/2000/01/rdf-schema#label> "Availability of information beyond metrics provided"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B82> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "GPQuant_B82" .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B82> <http://www.w3.org/2004/02/skos/core#notation> "GPQuant_B82" .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B82> <https://ontology.commonapproach.org/cids#forTheme> <https://codelist.commonapproach.org/BDCDEI#GPQuant> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B82> <https://ontology.commonapproach.org/cids#hasIndicator> <https://codelist.commonapproach.org/BDCDEI#GPQuant_B83> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B82> <http://www.w3.org/2004/02/skos/core#historyNote> "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Quantitative, cell B82."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B82> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B82> <https://ontology.commonapproach.org/cids#forOrganization> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B82> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B82> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B82> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B82> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C12> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Outcome> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C12> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C12> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Motivation and Perceived Value" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C12> <http://www.w3.org/2004/02/skos/core#prefLabel> "Motivation and Perceived Value"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C12> <http://www.w3.org/2000/01/rdf-schema#label> "Motivation and Perceived Value"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C12> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "GPQual_C12" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C12> <http://www.w3.org/2004/02/skos/core#notation> "GPQual_C12" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C12> <https://ontology.commonapproach.org/cids#forTheme> <https://codelist.commonapproach.org/BDCDEI#GPQual> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C12> <https://ontology.commonapproach.org/cids#hasIndicator> <https://codelist.commonapproach.org/BDCDEI#GPQual_D13> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C12> <https://ontology.commonapproach.org/cids#hasIndicator> <https://codelist.commonapproach.org/BDCDEI#GPQual_D14> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C12> <http://www.w3.org/2004/02/skos/core#historyNote> "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell C12."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C12> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C12> <https://ontology.commonapproach.org/cids#forOrganization> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C12> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C12> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C12> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C12> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C18> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Outcome> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C18> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C18> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Internal – Policies & Practices" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C18> <http://www.w3.org/2004/02/skos/core#prefLabel> "Internal – Policies & Practices"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C18> <http://www.w3.org/2000/01/rdf-schema#label> "Internal – Policies & Practices"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C18> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "GPQual_C18" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C18> <http://www.w3.org/2004/02/skos/core#notation> "GPQual_C18" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C18> <https://ontology.commonapproach.org/cids#forTheme> <https://codelist.commonapproach.org/BDCDEI#GPQual> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C18> <https://ontology.commonapproach.org/cids#hasIndicator> <https://codelist.commonapproach.org/BDCDEI#GPQual_D19> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C18> <https://ontology.commonapproach.org/cids#hasIndicator> <https://codelist.commonapproach.org/BDCDEI#GPQual_D20> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C18> <https://ontology.commonapproach.org/cids#hasIndicator> <https://codelist.commonapproach.org/BDCDEI#GPQual_D21> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C18> <https://ontology.commonapproach.org/cids#hasIndicator> <https://codelist.commonapproach.org/BDCDEI#GPQual_D22> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C18> <https://ontology.commonapproach.org/cids#hasIndicator> <https://codelist.commonapproach.org/BDCDEI#GPQual_D23> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C18> <https://ontology.commonapproach.org/cids#hasIndicator> <https://codelist.commonapproach.org/BDCDEI#GPQual_D24> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C18> <https://ontology.commonapproach.org/cids#hasIndicator> <https://codelist.commonapproach.org/BDCDEI#GPQual_D25> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C18> <https://ontology.commonapproach.org/cids#hasIndicator> <https://codelist.commonapproach.org/BDCDEI#GPQual_D26> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C18> <https://ontology.commonapproach.org/cids#hasIndicator> <https://codelist.commonapproach.org/BDCDEI#GPQual_D27> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C18> <https://ontology.commonapproach.org/cids#hasIndicator> <https://codelist.commonapproach.org/BDCDEI#GPQual_D28> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C18> <http://www.w3.org/2004/02/skos/core#historyNote> "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell C18."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C18> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C18> <https://ontology.commonapproach.org/cids#forOrganization> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C18> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C18> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C18> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C18> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C30> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Outcome> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C30> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C30> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Internal – Historical Claims" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C30> <http://www.w3.org/2004/02/skos/core#prefLabel> "Internal – Historical Claims"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C30> <http://www.w3.org/2000/01/rdf-schema#label> "Internal – Historical Claims"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C30> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "GPQual_C30" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C30> <http://www.w3.org/2004/02/skos/core#notation> "GPQual_C30" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C30> <https://ontology.commonapproach.org/cids#forTheme> <https://codelist.commonapproach.org/BDCDEI#GPQual> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C30> <https://ontology.commonapproach.org/cids#hasIndicator> <https://codelist.commonapproach.org/BDCDEI#GPQual_D31> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C30> <http://www.w3.org/2004/02/skos/core#historyNote> "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell C30."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C30> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C30> <https://ontology.commonapproach.org/cids#forOrganization> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C30> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C30> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C30> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C30> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C35> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Outcome> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C35> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C35> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Portfolio – Investing & Monitoring" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C35> <http://www.w3.org/2004/02/skos/core#prefLabel> "Portfolio – Investing & Monitoring"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C35> <http://www.w3.org/2000/01/rdf-schema#label> "Portfolio – Investing & Monitoring"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C35> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "GPQual_C35" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C35> <http://www.w3.org/2004/02/skos/core#notation> "GPQual_C35" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C35> <https://ontology.commonapproach.org/cids#forTheme> <https://codelist.commonapproach.org/BDCDEI#GPQual> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C35> <https://ontology.commonapproach.org/cids#hasIndicator> <https://codelist.commonapproach.org/BDCDEI#GPQual_D36> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C35> <https://ontology.commonapproach.org/cids#hasIndicator> <https://codelist.commonapproach.org/BDCDEI#GPQual_D37> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C35> <https://ontology.commonapproach.org/cids#hasIndicator> <https://codelist.commonapproach.org/BDCDEI#GPQual_D38> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C35> <http://www.w3.org/2004/02/skos/core#historyNote> "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell C35."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C35> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C35> <https://ontology.commonapproach.org/cids#forOrganization> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C35> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C35> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C35> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C35> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C42> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Outcome> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C42> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C42> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Ecosystem – Community Impact" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C42> <http://www.w3.org/2004/02/skos/core#prefLabel> "Ecosystem – Community Impact"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C42> <http://www.w3.org/2000/01/rdf-schema#label> "Ecosystem – Community Impact"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C42> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "GPQual_C42" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C42> <http://www.w3.org/2004/02/skos/core#notation> "GPQual_C42" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C42> <https://ontology.commonapproach.org/cids#forTheme> <https://codelist.commonapproach.org/BDCDEI#GPQual> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C42> <https://ontology.commonapproach.org/cids#hasIndicator> <https://codelist.commonapproach.org/BDCDEI#GPQual_D43> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C42> <https://ontology.commonapproach.org/cids#hasIndicator> <https://codelist.commonapproach.org/BDCDEI#GPQual_D44> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C42> <http://www.w3.org/2004/02/skos/core#historyNote> "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell C42."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C42> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C42> <https://ontology.commonapproach.org/cids#forOrganization> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C42> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C42> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C42> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C42> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C46> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Outcome> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C46> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C46> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Other" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C46> <http://www.w3.org/2004/02/skos/core#prefLabel> "Other"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C46> <http://www.w3.org/2000/01/rdf-schema#label> "Other"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C46> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "GPQual_C46" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C46> <http://www.w3.org/2004/02/skos/core#notation> "GPQual_C46" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C46> <https://ontology.commonapproach.org/cids#forTheme> <https://codelist.commonapproach.org/BDCDEI#GPQual> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C46> <https://ontology.commonapproach.org/cids#hasIndicator> <https://codelist.commonapproach.org/BDCDEI#GPQual_C48> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C46> <http://www.w3.org/2004/02/skos/core#historyNote> "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell C46."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C46> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C46> <https://ontology.commonapproach.org/cids#forOrganization> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C46> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C46> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C46> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C46> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_General> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Outcome> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_General> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_General> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "General" .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_General> <http://www.w3.org/2004/02/skos/core#prefLabel> "General"@en .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_General> <http://www.w3.org/2000/01/rdf-schema#label> "General"@en .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_General> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "Portfolio_General" .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_General> <http://www.w3.org/2004/02/skos/core#notation> "Portfolio_General" .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_General> <https://ontology.commonapproach.org/cids#forTheme> <https://codelist.commonapproach.org/BDCDEI#Portfolio> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_General> <https://ontology.commonapproach.org/cids#hasIndicator> <https://codelist.commonapproach.org/BDCDEI#Portfolio_E9> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_General> <https://ontology.commonapproach.org/cids#hasIndicator> <https://codelist.commonapproach.org/BDCDEI#Portfolio_F9> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_General> <https://ontology.commonapproach.org/cids#hasIndicator> <https://codelist.commonapproach.org/BDCDEI#Portfolio_G9> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_General> <https://ontology.commonapproach.org/cids#hasIndicator> <https://codelist.commonapproach.org/BDCDEI#Portfolio_H9> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_General> <https://ontology.commonapproach.org/cids#hasIndicator> <https://codelist.commonapproach.org/BDCDEI#Portfolio_I9> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_General> <https://ontology.commonapproach.org/cids#hasIndicator> <https://codelist.commonapproach.org/BDCDEI#Portfolio_J9> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_General> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_General> <https://ontology.commonapproach.org/cids#forOrganization> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_General> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_General> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_General> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_General> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Indicator> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B6> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Prepared By" .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B6> <http://www.w3.org/2004/02/skos/core#prefLabel> "Prepared By"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B6> <http://www.w3.org/2000/01/rdf-schema#label> "Prepared By"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B6> <https://ontology.commonapproach.org/cids#hasDescription> "Prepared By" .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B6> <http://www.w3.org/2004/02/skos/core#definition> "Prepared By"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B6> <http://www.w3.org/2000/01/rdf-schema#comment> "Prepared By"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B6> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "GPQuant_B6" .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B6> <http://www.w3.org/2004/02/skos/core#notation> "GPQuant_B6" .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B6> <https://ontology.commonapproach.org/cids#forOutcome> <https://codelist.commonapproach.org/BDCDEI#GPQuant_General> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B6> <http://www.w3.org/2004/02/skos/core#note> "Answer: free text (cell C6, placeholder “Name, Title”)."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B6> <http://www.w3.org/2004/02/skos/core#historyNote> "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Quantitative, cell B6."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B6> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B6> <https://ontology.commonapproach.org/cids#forOrganization> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B6> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B6> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B6> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B6> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Indicator> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B8> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Self-Reported Gender & Diversity Metrics" .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B8> <http://www.w3.org/2004/02/skos/core#prefLabel> "Self-Reported Gender & Diversity Metrics"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B8> <http://www.w3.org/2000/01/rdf-schema#label> "Self-Reported Gender & Diversity Metrics"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B8> <https://ontology.commonapproach.org/cids#hasDescription> "Self-Reported Gender & Diversity Metrics" .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B8> <http://www.w3.org/2004/02/skos/core#definition> "Self-Reported Gender & Diversity Metrics"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B8> <http://www.w3.org/2000/01/rdf-schema#comment> "Self-Reported Gender & Diversity Metrics"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B8> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "GPQuant_B8" .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B8> <http://www.w3.org/2004/02/skos/core#notation> "GPQuant_B8" .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B8> <https://ontology.commonapproach.org/cids#forOutcome> <https://codelist.commonapproach.org/BDCDEI#GPQuant_General> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B8> <http://www.w3.org/2004/02/skos/core#note> "Answer: one of “Yes”, “No”, “Other” (column C), plus a description if Other (column D, “If Other, please describe”)."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B8> <http://www.w3.org/2004/02/skos/core#historyNote> "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Quantitative, cell B8."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B8> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B8> <https://ontology.commonapproach.org/cids#forOrganization> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B8> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B8> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B8> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B8> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Indicator> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B9> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "How did you collect diversity data?" .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B9> <http://www.w3.org/2004/02/skos/core#prefLabel> "How did you collect diversity data?"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B9> <http://www.w3.org/2000/01/rdf-schema#label> "How did you collect diversity data?"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B9> <https://ontology.commonapproach.org/cids#hasDescription> "How did you collect diversity data?" .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B9> <http://www.w3.org/2004/02/skos/core#definition> "How did you collect diversity data?"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B9> <http://www.w3.org/2000/01/rdf-schema#comment> "How did you collect diversity data?"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B9> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "GPQuant_B9" .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B9> <http://www.w3.org/2004/02/skos/core#notation> "GPQuant_B9" .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B9> <https://ontology.commonapproach.org/cids#forOutcome> <https://codelist.commonapproach.org/BDCDEI#GPQuant_General> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B9> <http://www.w3.org/2004/02/skos/core#note> "Answer: one of “Diversio”, “Google Forms”, “HRIS”, “Survey Monkey”, “Other” (column C), plus a description if Other (column D, “If Other, please describe”)."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B9> <http://www.w3.org/2004/02/skos/core#historyNote> "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Quantitative, cell B9."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B9> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B9> <https://ontology.commonapproach.org/cids#forOrganization> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B9> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B9> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B9> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B9> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B77> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Indicator> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B77> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B77> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "If only gender data is provided, please describe your organization's data collection practices and any limitations to the collection of information on diversity beyond gender, e.g., race/ethnicity, LGBTQ2+, veteran status or disability." .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B77> <http://www.w3.org/2004/02/skos/core#prefLabel> "If only gender data is provided, please describe your organization's data collection practices and any limitations to the collection of information on diversity beyond gender, e.g., race/ethnicity, LGBTQ2+, veteran status or disability."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B77> <http://www.w3.org/2000/01/rdf-schema#label> "If only gender data is provided, please describe your organization's data collection practices and any limitations to the collection of information on diversity beyond gender, e.g., race/ethnicity, LGBTQ2+, veteran status or disability."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B77> <https://ontology.commonapproach.org/cids#hasDescription> "If only gender data is provided, please describe your organization's data collection practices and any limitations to the collection of information on diversity beyond gender, e.g., race/ethnicity, LGBTQ2+, veteran status or disability. For example, any privacy or other legal restrictions, team size or lack of an HR function that inhibits voluntary self-identification, etc." .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B77> <http://www.w3.org/2004/02/skos/core#definition> "If only gender data is provided, please describe your organization's data collection practices and any limitations to the collection of information on diversity beyond gender, e.g., race/ethnicity, LGBTQ2+, veteran status or disability. For example, any privacy or other legal restrictions, team size or lack of an HR function that inhibits voluntary self-identification, etc."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B77> <http://www.w3.org/2000/01/rdf-schema#comment> "If only gender data is provided, please describe your organization's data collection practices and any limitations to the collection of information on diversity beyond gender, e.g., race/ethnicity, LGBTQ2+, veteran status or disability. For example, any privacy or other legal restrictions, team size or lack of an HR function that inhibits voluntary self-identification, etc."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B77> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "GPQuant_B77" .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B77> <http://www.w3.org/2004/02/skos/core#notation> "GPQuant_B77" .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B77> <https://ontology.commonapproach.org/cids#forOutcome> <https://codelist.commonapproach.org/BDCDEI#GPQuant_B76> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B77> <http://www.w3.org/2004/02/skos/core#note> "Answer: free text (cell B78)."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B77> <http://www.w3.org/2004/02/skos/core#historyNote> "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Quantitative, cell B77."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B77> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B77> <https://ontology.commonapproach.org/cids#forOrganization> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B77> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B77> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B77> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B77> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B83> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Indicator> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B83> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B83> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Please provide any additional information relevant to the diversity of professionals beyond the metrics captured above." .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B83> <http://www.w3.org/2004/02/skos/core#prefLabel> "Please provide any additional information relevant to the diversity of professionals beyond the metrics captured above."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B83> <http://www.w3.org/2000/01/rdf-schema#label> "Please provide any additional information relevant to the diversity of professionals beyond the metrics captured above."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B83> <https://ontology.commonapproach.org/cids#hasDescription> "Please provide any additional information relevant to the diversity of professionals beyond the metrics captured above." .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B83> <http://www.w3.org/2004/02/skos/core#definition> "Please provide any additional information relevant to the diversity of professionals beyond the metrics captured above."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B83> <http://www.w3.org/2000/01/rdf-schema#comment> "Please provide any additional information relevant to the diversity of professionals beyond the metrics captured above."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B83> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "GPQuant_B83" .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B83> <http://www.w3.org/2004/02/skos/core#notation> "GPQuant_B83" .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B83> <https://ontology.commonapproach.org/cids#forOutcome> <https://codelist.commonapproach.org/BDCDEI#GPQuant_B82> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B83> <http://www.w3.org/2004/02/skos/core#note> "Answer: free text (cell B84)."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B83> <http://www.w3.org/2004/02/skos/core#historyNote> "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Quantitative, cell B83."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B83> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B83> <https://ontology.commonapproach.org/cids#forOrganization> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B83> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B83> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B83> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQuant_B83> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D13> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Indicator> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D13> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D13> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "What is the primary reason your firm engages in DEI practices?" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D13> <http://www.w3.org/2004/02/skos/core#prefLabel> "What is the primary reason your firm engages in DEI practices?"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D13> <http://www.w3.org/2000/01/rdf-schema#label> "What is the primary reason your firm engages in DEI practices?"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D13> <https://ontology.commonapproach.org/cids#hasDescription> "What is the primary reason your firm engages in DEI practices?" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D13> <http://www.w3.org/2004/02/skos/core#definition> "What is the primary reason your firm engages in DEI practices?"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D13> <http://www.w3.org/2000/01/rdf-schema#comment> "What is the primary reason your firm engages in DEI practices?"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D13> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "GPQual_D13" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D13> <http://www.w3.org/2004/02/skos/core#notation> "GPQual_D13" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D13> <https://ontology.commonapproach.org/cids#forOutcome> <https://codelist.commonapproach.org/BDCDEI#GPQual_C12> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D13> <http://www.w3.org/2004/02/skos/core#note> "Answer: one of “LP/Investor or other stakeholder expectations”, “Talent attraction and retention”, “Risk management”, “Competitive differentiation”, “Improved decision-making and innovation”, “N/A” (column I), plus a description (column K)."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D13> <http://www.w3.org/2004/02/skos/core#historyNote> "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D13."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D13> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D13> <https://ontology.commonapproach.org/cids#forOrganization> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D13> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D13> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D13> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D13> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D14> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Indicator> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D14> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D14> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "To what extent has adopting DEI practices had an impact on your firm or portfolio companies?" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D14> <http://www.w3.org/2004/02/skos/core#prefLabel> "To what extent has adopting DEI practices had an impact on your firm or portfolio companies?"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D14> <http://www.w3.org/2000/01/rdf-schema#label> "To what extent has adopting DEI practices had an impact on your firm or portfolio companies?"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D14> <https://ontology.commonapproach.org/cids#hasDescription> "To what extent has adopting DEI practices had an impact on your firm or portfolio companies?\n\nPlease use a 1 to 5 scale where 1 means very negative impact, 3 means no impact/neutral impact, and 5 means very positive impact. “Impact” may include financial performance, talent attraction/retention, risk management, decision making and innovation, reporting, reputation, or LP relationships." .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D14> <http://www.w3.org/2004/02/skos/core#definition> "To what extent has adopting DEI practices had an impact on your firm or portfolio companies?\n\nPlease use a 1 to 5 scale where 1 means very negative impact, 3 means no impact/neutral impact, and 5 means very positive impact. “Impact” may include financial performance, talent attraction/retention, risk management, decision making and innovation, reporting, reputation, or LP relationships."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D14> <http://www.w3.org/2000/01/rdf-schema#comment> "To what extent has adopting DEI practices had an impact on your firm or portfolio companies?\n\nPlease use a 1 to 5 scale where 1 means very negative impact, 3 means no impact/neutral impact, and 5 means very positive impact. “Impact” may include financial performance, talent attraction/retention, risk management, decision making and innovation, reporting, reputation, or LP relationships."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D14> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "GPQual_D14" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D14> <http://www.w3.org/2004/02/skos/core#notation> "GPQual_D14" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D14> <https://ontology.commonapproach.org/cids#forOutcome> <https://codelist.commonapproach.org/BDCDEI#GPQual_C12> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D14> <http://www.w3.org/2004/02/skos/core#note> "Answer: a score from 1 to 5 (column I), plus a description (column K)."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D14> <http://www.w3.org/2004/02/skos/core#historyNote> "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D14."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D14> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D14> <https://ontology.commonapproach.org/cids#forOrganization> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D14> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D14> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D14> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D14> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D19> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Indicator> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D19> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D19> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Has an organizational DEI/Workplace Representation related strategy" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D19> <http://www.w3.org/2004/02/skos/core#prefLabel> "Has an organizational DEI/Workplace Representation related strategy"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D19> <http://www.w3.org/2000/01/rdf-schema#label> "Has an organizational DEI/Workplace Representation related strategy"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D19> <https://ontology.commonapproach.org/cids#hasDescription> "Indicate whether the Firm has any of the following in place: Has an organizational DEI/Workplace Representation related strategy" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D19> <http://www.w3.org/2004/02/skos/core#definition> "Indicate whether the Firm has any of the following in place: Has an organizational DEI/Workplace Representation related strategy"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D19> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicate whether the Firm has any of the following in place: Has an organizational DEI/Workplace Representation related strategy"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D19> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "GPQual_D19" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D19> <http://www.w3.org/2004/02/skos/core#notation> "GPQual_D19" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D19> <https://ontology.commonapproach.org/cids#forOutcome> <https://codelist.commonapproach.org/BDCDEI#GPQual_C18> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D19> <http://www.w3.org/2004/02/skos/core#note> "Answer: one of “Yes - we have a strategy” (column I) or “No - Developing”, “No - Have Not Implemented” (column J), plus a description (column K)."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D19> <http://www.w3.org/2004/02/skos/core#historyNote> "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D19."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D19> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D19> <https://ontology.commonapproach.org/cids#forOrganization> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D19> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D19> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D19> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D19> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D20> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Indicator> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D20> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D20> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Clearly defined oversight by a Senior Leader" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D20> <http://www.w3.org/2004/02/skos/core#prefLabel> "Clearly defined oversight by a Senior Leader"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D20> <http://www.w3.org/2000/01/rdf-schema#label> "Clearly defined oversight by a Senior Leader"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D20> <https://ontology.commonapproach.org/cids#hasDescription> "Indicate whether the Firm has any of the following in place: Clearly defined oversight by a Senior Leader" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D20> <http://www.w3.org/2004/02/skos/core#definition> "Indicate whether the Firm has any of the following in place: Clearly defined oversight by a Senior Leader"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D20> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicate whether the Firm has any of the following in place: Clearly defined oversight by a Senior Leader"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D20> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "GPQual_D20" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D20> <http://www.w3.org/2004/02/skos/core#notation> "GPQual_D20" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D20> <https://ontology.commonapproach.org/cids#forOutcome> <https://codelist.commonapproach.org/BDCDEI#GPQual_C18> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D20> <http://www.w3.org/2004/02/skos/core#note> "Answer: one of “Yes - we have a team in place with a senior leader”, “Yes - we have a senior leader with oversight of diversity related topics” (column I) or “No - Developing”, “No - Have Not Implemented” (column J), plus a description (column K)."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D20> <http://www.w3.org/2004/02/skos/core#historyNote> "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D20."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D20> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D20> <https://ontology.commonapproach.org/cids#forOrganization> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D20> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D20> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D20> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D20> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D21> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Indicator> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D21> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D21> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "A standard code of conduct and/or anti-discrimination policy" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D21> <http://www.w3.org/2004/02/skos/core#prefLabel> "A standard code of conduct and/or anti-discrimination policy"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D21> <http://www.w3.org/2000/01/rdf-schema#label> "A standard code of conduct and/or anti-discrimination policy"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D21> <https://ontology.commonapproach.org/cids#hasDescription> "Indicate whether the Firm has any of the following in place: A standard code of conduct and/or anti-discrimination policy" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D21> <http://www.w3.org/2004/02/skos/core#definition> "Indicate whether the Firm has any of the following in place: A standard code of conduct and/or anti-discrimination policy"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D21> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicate whether the Firm has any of the following in place: A standard code of conduct and/or anti-discrimination policy"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D21> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "GPQual_D21" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D21> <http://www.w3.org/2004/02/skos/core#notation> "GPQual_D21" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D21> <https://ontology.commonapproach.org/cids#forOutcome> <https://codelist.commonapproach.org/BDCDEI#GPQual_C18> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D21> <http://www.w3.org/2004/02/skos/core#note> "Answer: one of “Yes - Firm's Version”, “Yes - BDC's Version”, “Yes - Both” (column I) or “No - Developing”, “No - Have Not Implemented” (column J), plus a description (column K)."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D21> <http://www.w3.org/2004/02/skos/core#historyNote> "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D21."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D21> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D21> <https://ontology.commonapproach.org/cids#forOrganization> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D21> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D21> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D21> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D21> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D22> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Indicator> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D22> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D22> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Steps to remove bias from hiring processes and/or widen applicant pool beyond traditional sources" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D22> <http://www.w3.org/2004/02/skos/core#prefLabel> "Steps to remove bias from hiring processes and/or widen applicant pool beyond traditional sources"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D22> <http://www.w3.org/2000/01/rdf-schema#label> "Steps to remove bias from hiring processes and/or widen applicant pool beyond traditional sources"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D22> <https://ontology.commonapproach.org/cids#hasDescription> "Indicate whether the Firm has any of the following in place: Steps to remove bias from hiring processes and/or widen applicant pool beyond traditional sources" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D22> <http://www.w3.org/2004/02/skos/core#definition> "Indicate whether the Firm has any of the following in place: Steps to remove bias from hiring processes and/or widen applicant pool beyond traditional sources"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D22> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicate whether the Firm has any of the following in place: Steps to remove bias from hiring processes and/or widen applicant pool beyond traditional sources"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D22> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "GPQual_D22" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D22> <http://www.w3.org/2004/02/skos/core#notation> "GPQual_D22" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D22> <https://ontology.commonapproach.org/cids#forOutcome> <https://codelist.commonapproach.org/BDCDEI#GPQual_C18> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D22> <http://www.w3.org/2004/02/skos/core#note> "Answer: one of “Yes” (column I) or “No - Developing”, “No - Have Not Implemented” (column J), plus a description (column K)."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D22> <http://www.w3.org/2004/02/skos/core#historyNote> "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D22."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D22> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D22> <https://ontology.commonapproach.org/cids#forOrganization> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D22> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D22> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D22> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D22> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D23> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Indicator> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D23> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D23> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "A family leave policy and/or promotion of flexible work policies or work-life balance" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D23> <http://www.w3.org/2004/02/skos/core#prefLabel> "A family leave policy and/or promotion of flexible work policies or work-life balance"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D23> <http://www.w3.org/2000/01/rdf-schema#label> "A family leave policy and/or promotion of flexible work policies or work-life balance"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D23> <https://ontology.commonapproach.org/cids#hasDescription> "Indicate whether the Firm has any of the following in place: A family leave policy and/or promotion of flexible work policies or work-life balance" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D23> <http://www.w3.org/2004/02/skos/core#definition> "Indicate whether the Firm has any of the following in place: A family leave policy and/or promotion of flexible work policies or work-life balance"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D23> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicate whether the Firm has any of the following in place: A family leave policy and/or promotion of flexible work policies or work-life balance"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D23> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "GPQual_D23" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D23> <http://www.w3.org/2004/02/skos/core#notation> "GPQual_D23" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D23> <https://ontology.commonapproach.org/cids#forOutcome> <https://codelist.commonapproach.org/BDCDEI#GPQual_C18> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D23> <http://www.w3.org/2004/02/skos/core#note> "Answer: one of “Yes - Family Leave Policy”, “Yes - Flexible Work Policies”, “Yes - Both” (column I) or “No - Developing”, “No - Have Not Implemented” (column J), plus a description (column K)."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D23> <http://www.w3.org/2004/02/skos/core#historyNote> "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D23."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D23> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D23> <https://ontology.commonapproach.org/cids#forOrganization> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D23> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D23> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D23> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D23> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D24> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Indicator> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D24> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D24> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Mentorship/training programs tailored to diverse hires" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D24> <http://www.w3.org/2004/02/skos/core#prefLabel> "Mentorship/training programs tailored to diverse hires"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D24> <http://www.w3.org/2000/01/rdf-schema#label> "Mentorship/training programs tailored to diverse hires"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D24> <https://ontology.commonapproach.org/cids#hasDescription> "Indicate whether the Firm has any of the following in place: Mentorship/training programs tailored to diverse hires" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D24> <http://www.w3.org/2004/02/skos/core#definition> "Indicate whether the Firm has any of the following in place: Mentorship/training programs tailored to diverse hires"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D24> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicate whether the Firm has any of the following in place: Mentorship/training programs tailored to diverse hires"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D24> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "GPQual_D24" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D24> <http://www.w3.org/2004/02/skos/core#notation> "GPQual_D24" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D24> <https://ontology.commonapproach.org/cids#forOutcome> <https://codelist.commonapproach.org/BDCDEI#GPQual_C18> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D24> <http://www.w3.org/2004/02/skos/core#note> "Answer: one of “Yes” (column I) or “No - Developing”, “No - Have Not Implemented” (column J), plus a description (column K)."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D24> <http://www.w3.org/2004/02/skos/core#historyNote> "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D24."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D24> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D24> <https://ontology.commonapproach.org/cids#forOrganization> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D24> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D24> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D24> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D24> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D25> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Indicator> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D25> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D25> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Specialized training for its employees (e.g., leadership, anti-harassment, or culture competency training)" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D25> <http://www.w3.org/2004/02/skos/core#prefLabel> "Specialized training for its employees (e.g., leadership, anti-harassment, or culture competency training)"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D25> <http://www.w3.org/2000/01/rdf-schema#label> "Specialized training for its employees (e.g., leadership, anti-harassment, or culture competency training)"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D25> <https://ontology.commonapproach.org/cids#hasDescription> "Indicate whether the Firm has any of the following in place: Specialized training for its employees (e.g., leadership, anti-harassment, or culture competency training)" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D25> <http://www.w3.org/2004/02/skos/core#definition> "Indicate whether the Firm has any of the following in place: Specialized training for its employees (e.g., leadership, anti-harassment, or culture competency training)"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D25> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicate whether the Firm has any of the following in place: Specialized training for its employees (e.g., leadership, anti-harassment, or culture competency training)"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D25> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "GPQual_D25" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D25> <http://www.w3.org/2004/02/skos/core#notation> "GPQual_D25" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D25> <https://ontology.commonapproach.org/cids#forOutcome> <https://codelist.commonapproach.org/BDCDEI#GPQual_C18> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D25> <http://www.w3.org/2004/02/skos/core#note> "Answer: one of “Yes” (column I) or “No - Developing”, “No - Have Not Implemented” (column J), plus a description (column K)."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D25> <http://www.w3.org/2004/02/skos/core#historyNote> "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D25."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D25> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D25> <https://ontology.commonapproach.org/cids#forOrganization> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D25> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D25> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D25> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D25> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D26> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Indicator> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D26> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D26> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Regular employee engagement surveys or pulse checks that assess employee experiences" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D26> <http://www.w3.org/2004/02/skos/core#prefLabel> "Regular employee engagement surveys or pulse checks that assess employee experiences"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D26> <http://www.w3.org/2000/01/rdf-schema#label> "Regular employee engagement surveys or pulse checks that assess employee experiences"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D26> <https://ontology.commonapproach.org/cids#hasDescription> "Indicate whether the Firm has any of the following in place: Regular employee engagement surveys or pulse checks that assess employee experiences" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D26> <http://www.w3.org/2004/02/skos/core#definition> "Indicate whether the Firm has any of the following in place: Regular employee engagement surveys or pulse checks that assess employee experiences"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D26> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicate whether the Firm has any of the following in place: Regular employee engagement surveys or pulse checks that assess employee experiences"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D26> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "GPQual_D26" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D26> <http://www.w3.org/2004/02/skos/core#notation> "GPQual_D26" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D26> <https://ontology.commonapproach.org/cids#forOutcome> <https://codelist.commonapproach.org/BDCDEI#GPQual_C18> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D26> <http://www.w3.org/2004/02/skos/core#note> "Answer: one of “Yes - Perform Surveys”, “Yes - Surveys + Tracking” (column I) or “No - Developing”, “No - Have Not Implemented” (column J), plus a description (column K)."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D26> <http://www.w3.org/2004/02/skos/core#historyNote> "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D26."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D26> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D26> <https://ontology.commonapproach.org/cids#forOrganization> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D26> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D26> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D26> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D26> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D27> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Indicator> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D27> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D27> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Access to mental health support and resources to its employees and/or portfolio companies" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D27> <http://www.w3.org/2004/02/skos/core#prefLabel> "Access to mental health support and resources to its employees and/or portfolio companies"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D27> <http://www.w3.org/2000/01/rdf-schema#label> "Access to mental health support and resources to its employees and/or portfolio companies"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D27> <https://ontology.commonapproach.org/cids#hasDescription> "Indicate whether the Firm has any of the following in place: Access to mental health support and resources to its employees and/or portfolio companies" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D27> <http://www.w3.org/2004/02/skos/core#definition> "Indicate whether the Firm has any of the following in place: Access to mental health support and resources to its employees and/or portfolio companies"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D27> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicate whether the Firm has any of the following in place: Access to mental health support and resources to its employees and/or portfolio companies"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D27> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "GPQual_D27" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D27> <http://www.w3.org/2004/02/skos/core#notation> "GPQual_D27" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D27> <https://ontology.commonapproach.org/cids#forOutcome> <https://codelist.commonapproach.org/BDCDEI#GPQual_C18> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D27> <http://www.w3.org/2004/02/skos/core#note> "Answer: one of “Yes - Employees”, “Yes - Portfolio Companies”, “Yes - Both” (column I) or “No - Developing”, “No - Have Not Implemented” (column J), plus a description (column K)."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D27> <http://www.w3.org/2004/02/skos/core#historyNote> "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D27."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D27> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D27> <https://ontology.commonapproach.org/cids#forOrganization> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D27> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D27> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D27> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D27> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D28> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Indicator> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D28> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D28> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "An anonymous harassment reporting system or an independent ombudsman" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D28> <http://www.w3.org/2004/02/skos/core#prefLabel> "An anonymous harassment reporting system or an independent ombudsman"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D28> <http://www.w3.org/2000/01/rdf-schema#label> "An anonymous harassment reporting system or an independent ombudsman"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D28> <https://ontology.commonapproach.org/cids#hasDescription> "Indicate whether the Firm has any of the following in place: An anonymous harassment reporting system or an independent ombudsman" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D28> <http://www.w3.org/2004/02/skos/core#definition> "Indicate whether the Firm has any of the following in place: An anonymous harassment reporting system or an independent ombudsman"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D28> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicate whether the Firm has any of the following in place: An anonymous harassment reporting system or an independent ombudsman"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D28> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "GPQual_D28" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D28> <http://www.w3.org/2004/02/skos/core#notation> "GPQual_D28" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D28> <https://ontology.commonapproach.org/cids#forOutcome> <https://codelist.commonapproach.org/BDCDEI#GPQual_C18> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D28> <http://www.w3.org/2004/02/skos/core#note> "Answer: one of “Yes - Reporting System”, “Yes - Ombudsman”, “Yes - Both” (column I) or “No - Developing”, “No - Have Not Implemented” (column J), plus a description (column K)."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D28> <http://www.w3.org/2004/02/skos/core#historyNote> "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D28."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D28> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D28> <https://ontology.commonapproach.org/cids#forOrganization> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D28> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D28> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D28> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D28> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D31> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Indicator> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D31> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D31> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Have there been any claims of sexual or general harassment, misconduct or discrimination against any current or former Firm employees (while employed by the Firm) within the last 3 years?" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D31> <http://www.w3.org/2004/02/skos/core#prefLabel> "Have there been any claims of sexual or general harassment, misconduct or discrimination against any current or former Firm employees (while employed by the Firm) within the last 3 years?"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D31> <http://www.w3.org/2000/01/rdf-schema#label> "Have there been any claims of sexual or general harassment, misconduct or discrimination against any current or former Firm employees (while employed by the Firm) within the last 3 years?"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D31> <https://ontology.commonapproach.org/cids#hasDescription> "Have there been any claims of sexual or general harassment, misconduct or discrimination against any current or former Firm employees (while employed by the Firm) within the last 3 years?" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D31> <http://www.w3.org/2004/02/skos/core#definition> "Have there been any claims of sexual or general harassment, misconduct or discrimination against any current or former Firm employees (while employed by the Firm) within the last 3 years?"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D31> <http://www.w3.org/2000/01/rdf-schema#comment> "Have there been any claims of sexual or general harassment, misconduct or discrimination against any current or former Firm employees (while employed by the Firm) within the last 3 years?"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D31> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "GPQual_D31" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D31> <http://www.w3.org/2004/02/skos/core#notation> "GPQual_D31" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D31> <https://ontology.commonapproach.org/cids#forOutcome> <https://codelist.commonapproach.org/BDCDEI#GPQual_C30> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D31> <http://www.w3.org/2004/02/skos/core#note> "Answer: one of “Yes” (column I) or “No” (column J), plus a description (column K)."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D31> <http://www.w3.org/2004/02/skos/core#historyNote> "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D31."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D31> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D31> <https://ontology.commonapproach.org/cids#forOrganization> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D31> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D31> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D31> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D31> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D36> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Indicator> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D36> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D36> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Has representation investment targets by gender, ethnicity, etc. (e.g. diversity on boards, senior mgmt, other)" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D36> <http://www.w3.org/2004/02/skos/core#prefLabel> "Has representation investment targets by gender, ethnicity, etc. (e.g. diversity on boards, senior mgmt, other)"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D36> <http://www.w3.org/2000/01/rdf-schema#label> "Has representation investment targets by gender, ethnicity, etc. (e.g. diversity on boards, senior mgmt, other)"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D36> <https://ontology.commonapproach.org/cids#hasDescription> "Indicate whether the Firm: Has representation investment targets by gender, ethnicity, etc. (e.g. diversity on boards, senior mgmt, other)" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D36> <http://www.w3.org/2004/02/skos/core#definition> "Indicate whether the Firm: Has representation investment targets by gender, ethnicity, etc. (e.g. diversity on boards, senior mgmt, other)"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D36> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicate whether the Firm: Has representation investment targets by gender, ethnicity, etc. (e.g. diversity on boards, senior mgmt, other)"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D36> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "GPQual_D36" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D36> <http://www.w3.org/2004/02/skos/core#notation> "GPQual_D36" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D36> <https://ontology.commonapproach.org/cids#forOutcome> <https://codelist.commonapproach.org/BDCDEI#GPQual_C35> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D36> <http://www.w3.org/2004/02/skos/core#note> "Answer: one of “Yes” (column I) or “No” (column J), plus a description (column K)."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D36> <http://www.w3.org/2004/02/skos/core#historyNote> "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D36."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D36> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D36> <https://ontology.commonapproach.org/cids#forOrganization> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D36> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D36> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D36> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D36> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D37> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Indicator> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D37> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D37> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Tracks and reports on deal flow demographics" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D37> <http://www.w3.org/2004/02/skos/core#prefLabel> "Tracks and reports on deal flow demographics"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D37> <http://www.w3.org/2000/01/rdf-schema#label> "Tracks and reports on deal flow demographics"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D37> <https://ontology.commonapproach.org/cids#hasDescription> "Indicate whether the Firm: Tracks and reports on deal flow demographics" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D37> <http://www.w3.org/2004/02/skos/core#definition> "Indicate whether the Firm: Tracks and reports on deal flow demographics"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D37> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicate whether the Firm: Tracks and reports on deal flow demographics"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D37> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "GPQual_D37" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D37> <http://www.w3.org/2004/02/skos/core#notation> "GPQual_D37" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D37> <https://ontology.commonapproach.org/cids#forOutcome> <https://codelist.commonapproach.org/BDCDEI#GPQual_C35> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D37> <http://www.w3.org/2004/02/skos/core#note> "Answer: one of “Yes” (column I) or “No” (column J), plus a description (column K)."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D37> <http://www.w3.org/2004/02/skos/core#historyNote> "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D37."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D37> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D37> <https://ontology.commonapproach.org/cids#forOrganization> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D37> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D37> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D37> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D37> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D38> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Indicator> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D38> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D38> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Incorporates DEI questions during diligence" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D38> <http://www.w3.org/2004/02/skos/core#prefLabel> "Incorporates DEI questions during diligence"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D38> <http://www.w3.org/2000/01/rdf-schema#label> "Incorporates DEI questions during diligence"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D38> <https://ontology.commonapproach.org/cids#hasDescription> "Indicate whether the Firm: Incorporates DEI questions during diligence" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D38> <http://www.w3.org/2004/02/skos/core#definition> "Indicate whether the Firm: Incorporates DEI questions during diligence"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D38> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicate whether the Firm: Incorporates DEI questions during diligence"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D38> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "GPQual_D38" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D38> <http://www.w3.org/2004/02/skos/core#notation> "GPQual_D38" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D38> <https://ontology.commonapproach.org/cids#forOutcome> <https://codelist.commonapproach.org/BDCDEI#GPQual_C35> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D38> <http://www.w3.org/2004/02/skos/core#note> "Answer: one of “Yes” (column I) or “No” (column J), plus a description (column K)."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D38> <http://www.w3.org/2004/02/skos/core#historyNote> "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D38."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D38> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D38> <https://ontology.commonapproach.org/cids#forOrganization> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D38> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D38> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D38> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D38> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D43> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Indicator> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D43> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D43> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Volunteers for or partners with any associations or initiatives addressing social issues" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D43> <http://www.w3.org/2004/02/skos/core#prefLabel> "Volunteers for or partners with any associations or initiatives addressing social issues"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D43> <http://www.w3.org/2000/01/rdf-schema#label> "Volunteers for or partners with any associations or initiatives addressing social issues"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D43> <https://ontology.commonapproach.org/cids#hasDescription> "Indicate whether the Firm: Volunteers for or partners with any associations or initiatives addressing social issues" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D43> <http://www.w3.org/2004/02/skos/core#definition> "Indicate whether the Firm: Volunteers for or partners with any associations or initiatives addressing social issues"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D43> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicate whether the Firm: Volunteers for or partners with any associations or initiatives addressing social issues"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D43> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "GPQual_D43" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D43> <http://www.w3.org/2004/02/skos/core#notation> "GPQual_D43" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D43> <https://ontology.commonapproach.org/cids#forOutcome> <https://codelist.commonapproach.org/BDCDEI#GPQual_C42> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D43> <http://www.w3.org/2004/02/skos/core#note> "Answer: one of “Yes” (column I) or “No” (column J), plus a description (column K)."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D43> <http://www.w3.org/2004/02/skos/core#historyNote> "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D43."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D43> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D43> <https://ontology.commonapproach.org/cids#forOrganization> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D43> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D43> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D43> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D43> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D44> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Indicator> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D44> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D44> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Seeks diverse speakers for Firm events" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D44> <http://www.w3.org/2004/02/skos/core#prefLabel> "Seeks diverse speakers for Firm events"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D44> <http://www.w3.org/2000/01/rdf-schema#label> "Seeks diverse speakers for Firm events"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D44> <https://ontology.commonapproach.org/cids#hasDescription> "Indicate whether the Firm: Seeks diverse speakers for Firm events" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D44> <http://www.w3.org/2004/02/skos/core#definition> "Indicate whether the Firm: Seeks diverse speakers for Firm events"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D44> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicate whether the Firm: Seeks diverse speakers for Firm events"@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D44> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "GPQual_D44" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D44> <http://www.w3.org/2004/02/skos/core#notation> "GPQual_D44" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D44> <https://ontology.commonapproach.org/cids#forOutcome> <https://codelist.commonapproach.org/BDCDEI#GPQual_C42> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D44> <http://www.w3.org/2004/02/skos/core#note> "Answer: one of “Yes” (column I) or “No” (column J), plus a description (column K)."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D44> <http://www.w3.org/2004/02/skos/core#historyNote> "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D44."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D44> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D44> <https://ontology.commonapproach.org/cids#forOrganization> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D44> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D44> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D44> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_D44> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C48> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Indicator> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C48> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C48> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Please provide any additional information relevant to the Firm's DEI initiatives beyond the detail captured above." .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C48> <http://www.w3.org/2004/02/skos/core#prefLabel> "Please provide any additional information relevant to the Firm's DEI initiatives beyond the detail captured above."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C48> <http://www.w3.org/2000/01/rdf-schema#label> "Please provide any additional information relevant to the Firm's DEI initiatives beyond the detail captured above."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C48> <https://ontology.commonapproach.org/cids#hasDescription> "Please provide any additional information relevant to the Firm's DEI initiatives beyond the detail captured above." .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C48> <http://www.w3.org/2004/02/skos/core#definition> "Please provide any additional information relevant to the Firm's DEI initiatives beyond the detail captured above."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C48> <http://www.w3.org/2000/01/rdf-schema#comment> "Please provide any additional information relevant to the Firm's DEI initiatives beyond the detail captured above."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C48> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "GPQual_C48" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C48> <http://www.w3.org/2004/02/skos/core#notation> "GPQual_C48" .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C48> <https://ontology.commonapproach.org/cids#forOutcome> <https://codelist.commonapproach.org/BDCDEI#GPQual_C46> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C48> <http://www.w3.org/2004/02/skos/core#note> "Answer: free text (cell C49)."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C48> <http://www.w3.org/2004/02/skos/core#historyNote> "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell C48."@en .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C48> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C48> <https://ontology.commonapproach.org/cids#forOrganization> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C48> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C48> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C48> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#GPQual_C48> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_E9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Indicator> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_E9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_E9> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Self-Reported Gender & Workplace Representation Metrics" .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_E9> <http://www.w3.org/2004/02/skos/core#prefLabel> "Self-Reported Gender & Workplace Representation Metrics"@en .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_E9> <http://www.w3.org/2000/01/rdf-schema#label> "Self-Reported Gender & Workplace Representation Metrics"@en .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_E9> <https://ontology.commonapproach.org/cids#hasDescription> "Self-Reported Gender & Workplace Representation Metrics" .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_E9> <http://www.w3.org/2004/02/skos/core#definition> "Self-Reported Gender & Workplace Representation Metrics"@en .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_E9> <http://www.w3.org/2000/01/rdf-schema#comment> "Self-Reported Gender & Workplace Representation Metrics"@en .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_E9> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "Portfolio_E9" .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_E9> <http://www.w3.org/2004/02/skos/core#notation> "Portfolio_E9" .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_E9> <https://ontology.commonapproach.org/cids#forOutcome> <https://codelist.commonapproach.org/BDCDEI#Portfolio_General> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_E9> <http://www.w3.org/2004/02/skos/core#note> "Answer, once per portfolio company (rows 11 to 146): one of “Yes”, “No” (column E)."@en .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_E9> <http://www.w3.org/2004/02/skos/core#historyNote> "BDC DEI reporting template 34251, version of 2026-02-26, tab Portfolio - Diversity, cell E9."@en .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_E9> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_E9> <https://ontology.commonapproach.org/cids#forOrganization> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_E9> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_E9> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_E9> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_E9> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_F9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Indicator> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_F9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_F9> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Rationale for Non-Disclosure, if Applicable" .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_F9> <http://www.w3.org/2004/02/skos/core#prefLabel> "Rationale for Non-Disclosure, if Applicable"@en .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_F9> <http://www.w3.org/2000/01/rdf-schema#label> "Rationale for Non-Disclosure, if Applicable"@en .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_F9> <https://ontology.commonapproach.org/cids#hasDescription> "Rationale for Non-Disclosure, if Applicable" .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_F9> <http://www.w3.org/2004/02/skos/core#definition> "Rationale for Non-Disclosure, if Applicable"@en .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_F9> <http://www.w3.org/2000/01/rdf-schema#comment> "Rationale for Non-Disclosure, if Applicable"@en .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_F9> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "Portfolio_F9" .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_F9> <http://www.w3.org/2004/02/skos/core#notation> "Portfolio_F9" .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_F9> <https://ontology.commonapproach.org/cids#forOutcome> <https://codelist.commonapproach.org/BDCDEI#Portfolio_General> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_F9> <http://www.w3.org/2004/02/skos/core#note> "Answer, once per portfolio company (rows 11 to 146): one of “Data not requested”, “Data requested, no response from Company”, “Data requested, Company refused to comply”, “Exited company as of December 31” (column F)."@en .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_F9> <http://www.w3.org/2004/02/skos/core#historyNote> "BDC DEI reporting template 34251, version of 2026-02-26, tab Portfolio - Diversity, cell F9."@en .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_F9> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_F9> <https://ontology.commonapproach.org/cids#forOrganization> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_F9> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_F9> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_F9> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_F9> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_G9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Indicator> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_G9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_G9> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "What is the primary reason your company engages in DEI practices?" .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_G9> <http://www.w3.org/2004/02/skos/core#prefLabel> "What is the primary reason your company engages in DEI practices?"@en .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_G9> <http://www.w3.org/2000/01/rdf-schema#label> "What is the primary reason your company engages in DEI practices?"@en .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_G9> <https://ontology.commonapproach.org/cids#hasDescription> "What is the primary reason your company engages in DEI practices?" .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_G9> <http://www.w3.org/2004/02/skos/core#definition> "What is the primary reason your company engages in DEI practices?"@en .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_G9> <http://www.w3.org/2000/01/rdf-schema#comment> "What is the primary reason your company engages in DEI practices?"@en .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_G9> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "Portfolio_G9" .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_G9> <http://www.w3.org/2004/02/skos/core#notation> "Portfolio_G9" .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_G9> <https://ontology.commonapproach.org/cids#forOutcome> <https://codelist.commonapproach.org/BDCDEI#Portfolio_General> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_G9> <http://www.w3.org/2004/02/skos/core#note> "Answer, once per portfolio company (rows 11 to 146): one of “LP/Investor or other stakeholder expectations”, “Talent attraction and retention”, “Risk management”, “Competitive differentiation”, “Improved decision-making and innovation”, “N/A” (column G)."@en .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_G9> <http://www.w3.org/2004/02/skos/core#historyNote> "BDC DEI reporting template 34251, version of 2026-02-26, tab Portfolio - Diversity, cell G9."@en .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_G9> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_G9> <https://ontology.commonapproach.org/cids#forOrganization> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_G9> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_G9> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_G9> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_G9> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_H9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Indicator> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_H9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_H9> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "To what extent have adopting DEI practices had an impact on your company?" .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_H9> <http://www.w3.org/2004/02/skos/core#prefLabel> "To what extent have adopting DEI practices had an impact on your company?"@en .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_H9> <http://www.w3.org/2000/01/rdf-schema#label> "To what extent have adopting DEI practices had an impact on your company?"@en .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_H9> <https://ontology.commonapproach.org/cids#hasDescription> "To what extent have adopting DEI practices had an impact on your company?\n\nPlease use a 1 to 5 scale where 1 means very negative impact, 3 means no impact/neutral impact, and 5 means very positive impact. “Impact” may include financial performance, talent attraction/retention, risk management, decision making and innovation, reporting, reputation, or investor relationships." .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_H9> <http://www.w3.org/2004/02/skos/core#definition> "To what extent have adopting DEI practices had an impact on your company?\n\nPlease use a 1 to 5 scale where 1 means very negative impact, 3 means no impact/neutral impact, and 5 means very positive impact. “Impact” may include financial performance, talent attraction/retention, risk management, decision making and innovation, reporting, reputation, or investor relationships."@en .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_H9> <http://www.w3.org/2000/01/rdf-schema#comment> "To what extent have adopting DEI practices had an impact on your company?\n\nPlease use a 1 to 5 scale where 1 means very negative impact, 3 means no impact/neutral impact, and 5 means very positive impact. “Impact” may include financial performance, talent attraction/retention, risk management, decision making and innovation, reporting, reputation, or investor relationships."@en .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_H9> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "Portfolio_H9" .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_H9> <http://www.w3.org/2004/02/skos/core#notation> "Portfolio_H9" .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_H9> <https://ontology.commonapproach.org/cids#forOutcome> <https://codelist.commonapproach.org/BDCDEI#Portfolio_General> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_H9> <http://www.w3.org/2004/02/skos/core#note> "Answer, once per portfolio company (rows 11 to 146): a score from 1 to 5 (column H)."@en .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_H9> <http://www.w3.org/2004/02/skos/core#historyNote> "BDC DEI reporting template 34251, version of 2026-02-26, tab Portfolio - Diversity, cell H9."@en .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_H9> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_H9> <https://ontology.commonapproach.org/cids#forOrganization> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_H9> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_H9> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_H9> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_H9> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_I9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Indicator> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_I9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_I9> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Code of Conduct or Anti-Discrimination Policy in place" .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_I9> <http://www.w3.org/2004/02/skos/core#prefLabel> "Code of Conduct or Anti-Discrimination Policy in place"@en .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_I9> <http://www.w3.org/2000/01/rdf-schema#label> "Code of Conduct or Anti-Discrimination Policy in place"@en .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_I9> <https://ontology.commonapproach.org/cids#hasDescription> "Code of Conduct or Anti-Discrimination Policy in place" .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_I9> <http://www.w3.org/2004/02/skos/core#definition> "Code of Conduct or Anti-Discrimination Policy in place"@en .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_I9> <http://www.w3.org/2000/01/rdf-schema#comment> "Code of Conduct or Anti-Discrimination Policy in place"@en .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_I9> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "Portfolio_I9" .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_I9> <http://www.w3.org/2004/02/skos/core#notation> "Portfolio_I9" .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_I9> <https://ontology.commonapproach.org/cids#forOutcome> <https://codelist.commonapproach.org/BDCDEI#Portfolio_General> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_I9> <http://www.w3.org/2004/02/skos/core#note> "Answer, once per portfolio company (rows 11 to 146): one of “Yes”, “No” (column I)."@en .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_I9> <http://www.w3.org/2004/02/skos/core#historyNote> "BDC DEI reporting template 34251, version of 2026-02-26, tab Portfolio - Diversity, cell I9."@en .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_I9> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_I9> <https://ontology.commonapproach.org/cids#forOrganization> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_I9> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_I9> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_I9> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_I9> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_J9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Indicator> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_J9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_J9> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Diversity (DEI) Policies, Practices or Initiatives in place" .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_J9> <http://www.w3.org/2004/02/skos/core#prefLabel> "Diversity (DEI) Policies, Practices or Initiatives in place"@en .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_J9> <http://www.w3.org/2000/01/rdf-schema#label> "Diversity (DEI) Policies, Practices or Initiatives in place"@en .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_J9> <https://ontology.commonapproach.org/cids#hasDescription> "Diversity (DEI) Policies, Practices or Initiatives in place" .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_J9> <http://www.w3.org/2004/02/skos/core#definition> "Diversity (DEI) Policies, Practices or Initiatives in place"@en .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_J9> <http://www.w3.org/2000/01/rdf-schema#comment> "Diversity (DEI) Policies, Practices or Initiatives in place"@en .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_J9> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "Portfolio_J9" .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_J9> <http://www.w3.org/2004/02/skos/core#notation> "Portfolio_J9" .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_J9> <https://ontology.commonapproach.org/cids#forOutcome> <https://codelist.commonapproach.org/BDCDEI#Portfolio_General> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_J9> <http://www.w3.org/2004/02/skos/core#note> "Answer, once per portfolio company (rows 11 to 146): one of “Yes”, “No” (column J)."@en .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_J9> <http://www.w3.org/2004/02/skos/core#historyNote> "BDC DEI reporting template 34251, version of 2026-02-26, tab Portfolio - Diversity, cell J9."@en .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_J9> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_J9> <https://ontology.commonapproach.org/cids#forOrganization> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_J9> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_J9> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_J9> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/BDCDEI> .
+<https://codelist.commonapproach.org/BDCDEI#Portfolio_J9> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/BDCDEI> .
+<https://ontology.commonapproach.org/cids#bdc> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Organization> .
+<https://ontology.commonapproach.org/cids#bdc> <http://ontology.eil.utoronto.ca/tove/organization#hasLegalName> "Business Development Bank of Canada" .
