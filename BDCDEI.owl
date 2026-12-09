@@ -1,0 +1,921 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns="https://codelist.commonapproach.org/BDCDEI#"
+    xmlns:org="http://ontology.eil.utoronto.ca/tove/organization#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:prov="http://www.w3.org/ns/prov#"
+    xmlns:cids="https://ontology.commonapproach.org/cids#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:voaf="http://purl.org/vocommons/voaf#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="#Portfolio_J9">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Diversity (DEI) Policies, Practices or Initiatives in place</org:hasName>
+    <skos:prefLabel xml:lang="en">Diversity (DEI) Policies, Practices or Initiatives in place</skos:prefLabel>
+    <rdfs:label xml:lang="en">Diversity (DEI) Policies, Practices or Initiatives in place</rdfs:label>
+    <cids:hasDescription>Diversity (DEI) Policies, Practices or Initiatives in place</cids:hasDescription>
+    <skos:definition xml:lang="en">Diversity (DEI) Policies, Practices or Initiatives in place</skos:definition>
+    <rdfs:comment xml:lang="en">Diversity (DEI) Policies, Practices or Initiatives in place</rdfs:comment>
+    <org:hasIdentifier>Portfolio_J9</org:hasIdentifier>
+    <skos:notation>Portfolio_J9</skos:notation>
+    <cids:forOutcome rdf:resource="#Portfolio_General"/>
+    <skos:note xml:lang="en">Answer, once per portfolio company (rows 11 to 146): one of “Yes”, “No” (column J).</skos:note>
+    <skos:historyNote xml:lang="en">BDC DEI reporting template 34251, version of 2026-02-26, tab Portfolio - Diversity, cell J9.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#Portfolio_General">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Outcome"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>General</org:hasName>
+    <skos:prefLabel xml:lang="en">General</skos:prefLabel>
+    <rdfs:label xml:lang="en">General</rdfs:label>
+    <org:hasIdentifier>Portfolio_General</org:hasIdentifier>
+    <skos:notation>Portfolio_General</skos:notation>
+    <cids:forTheme rdf:resource="#Portfolio"/>
+    <cids:hasIndicator rdf:resource="#Portfolio_E9"/>
+    <cids:hasIndicator rdf:resource="#Portfolio_F9"/>
+    <cids:hasIndicator rdf:resource="#Portfolio_G9"/>
+    <cids:hasIndicator rdf:resource="#Portfolio_H9"/>
+    <cids:hasIndicator rdf:resource="#Portfolio_I9"/>
+    <cids:hasIndicator rdf:resource="#Portfolio_J9"/>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_D24">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Mentorship/training programs tailored to diverse hires</org:hasName>
+    <skos:prefLabel xml:lang="en">Mentorship/training programs tailored to diverse hires</skos:prefLabel>
+    <rdfs:label xml:lang="en">Mentorship/training programs tailored to diverse hires</rdfs:label>
+    <cids:hasDescription>Indicate whether the Firm has any of the following in place: Mentorship/training programs tailored to diverse hires</cids:hasDescription>
+    <skos:definition xml:lang="en">Indicate whether the Firm has any of the following in place: Mentorship/training programs tailored to diverse hires</skos:definition>
+    <rdfs:comment xml:lang="en">Indicate whether the Firm has any of the following in place: Mentorship/training programs tailored to diverse hires</rdfs:comment>
+    <org:hasIdentifier>GPQual_D24</org:hasIdentifier>
+    <skos:notation>GPQual_D24</skos:notation>
+    <cids:forOutcome rdf:resource="#GPQual_C18"/>
+    <skos:note xml:lang="en">Answer: one of “Yes” (column I) or “No - Developing”, “No - Have Not Implemented” (column J), plus a description (column K).</skos:note>
+    <skos:historyNote xml:lang="en">BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D24.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_D23">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>A family leave policy and/or promotion of flexible work policies or work-life balance</org:hasName>
+    <skos:prefLabel xml:lang="en">A family leave policy and/or promotion of flexible work policies or work-life balance</skos:prefLabel>
+    <rdfs:label xml:lang="en">A family leave policy and/or promotion of flexible work policies or work-life balance</rdfs:label>
+    <cids:hasDescription>Indicate whether the Firm has any of the following in place: A family leave policy and/or promotion of flexible work policies or work-life balance</cids:hasDescription>
+    <skos:definition xml:lang="en">Indicate whether the Firm has any of the following in place: A family leave policy and/or promotion of flexible work policies or work-life balance</skos:definition>
+    <rdfs:comment xml:lang="en">Indicate whether the Firm has any of the following in place: A family leave policy and/or promotion of flexible work policies or work-life balance</rdfs:comment>
+    <org:hasIdentifier>GPQual_D23</org:hasIdentifier>
+    <skos:notation>GPQual_D23</skos:notation>
+    <cids:forOutcome rdf:resource="#GPQual_C18"/>
+    <skos:note xml:lang="en">Answer: one of “Yes - Family Leave Policy”, “Yes - Flexible Work Policies”, “Yes - Both” (column I) or “No - Developing”, “No - Have Not Implemented” (column J), plus a description (column K).</skos:note>
+    <skos:historyNote xml:lang="en">BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D23.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_C46">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <skos:historyNote xml:lang="en">BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell C46.</skos:historyNote>
+    <cids:hasIndicator rdf:resource="#GPQual_C48"/>
+    <cids:forTheme rdf:resource="#GPQual"/>
+    <skos:notation>GPQual_C46</skos:notation>
+    <org:hasIdentifier>GPQual_C46</org:hasIdentifier>
+    <rdfs:label xml:lang="en">Other</rdfs:label>
+    <skos:prefLabel xml:lang="en">Other</skos:prefLabel>
+    <org:hasName>Other</org:hasName>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Outcome"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_D44">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Seeks diverse speakers for Firm events</org:hasName>
+    <skos:prefLabel xml:lang="en">Seeks diverse speakers for Firm events</skos:prefLabel>
+    <rdfs:label xml:lang="en">Seeks diverse speakers for Firm events</rdfs:label>
+    <cids:hasDescription>Indicate whether the Firm: Seeks diverse speakers for Firm events</cids:hasDescription>
+    <skos:definition xml:lang="en">Indicate whether the Firm: Seeks diverse speakers for Firm events</skos:definition>
+    <rdfs:comment xml:lang="en">Indicate whether the Firm: Seeks diverse speakers for Firm events</rdfs:comment>
+    <org:hasIdentifier>GPQual_D44</org:hasIdentifier>
+    <skos:notation>GPQual_D44</skos:notation>
+    <cids:forOutcome rdf:resource="#GPQual_C42"/>
+    <skos:note xml:lang="en">Answer: one of “Yes” (column I) or “No” (column J), plus a description (column K).</skos:note>
+    <skos:historyNote xml:lang="en">BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D44.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_D22">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Steps to remove bias from hiring processes and/or widen applicant pool beyond traditional sources</org:hasName>
+    <skos:prefLabel xml:lang="en">Steps to remove bias from hiring processes and/or widen applicant pool beyond traditional sources</skos:prefLabel>
+    <rdfs:label xml:lang="en">Steps to remove bias from hiring processes and/or widen applicant pool beyond traditional sources</rdfs:label>
+    <cids:hasDescription>Indicate whether the Firm has any of the following in place: Steps to remove bias from hiring processes and/or widen applicant pool beyond traditional sources</cids:hasDescription>
+    <skos:definition xml:lang="en">Indicate whether the Firm has any of the following in place: Steps to remove bias from hiring processes and/or widen applicant pool beyond traditional sources</skos:definition>
+    <rdfs:comment xml:lang="en">Indicate whether the Firm has any of the following in place: Steps to remove bias from hiring processes and/or widen applicant pool beyond traditional sources</rdfs:comment>
+    <org:hasIdentifier>GPQual_D22</org:hasIdentifier>
+    <skos:notation>GPQual_D22</skos:notation>
+    <cids:forOutcome rdf:resource="#GPQual_C18"/>
+    <skos:note xml:lang="en">Answer: one of “Yes” (column I) or “No - Developing”, “No - Have Not Implemented” (column J), plus a description (column K).</skos:note>
+    <skos:historyNote xml:lang="en">BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D22.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_D43">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Volunteers for or partners with any associations or initiatives addressing social issues</org:hasName>
+    <skos:prefLabel xml:lang="en">Volunteers for or partners with any associations or initiatives addressing social issues</skos:prefLabel>
+    <rdfs:label xml:lang="en">Volunteers for or partners with any associations or initiatives addressing social issues</rdfs:label>
+    <cids:hasDescription>Indicate whether the Firm: Volunteers for or partners with any associations or initiatives addressing social issues</cids:hasDescription>
+    <skos:definition xml:lang="en">Indicate whether the Firm: Volunteers for or partners with any associations or initiatives addressing social issues</skos:definition>
+    <rdfs:comment xml:lang="en">Indicate whether the Firm: Volunteers for or partners with any associations or initiatives addressing social issues</rdfs:comment>
+    <org:hasIdentifier>GPQual_D43</org:hasIdentifier>
+    <skos:notation>GPQual_D43</skos:notation>
+    <cids:forOutcome rdf:resource="#GPQual_C42"/>
+    <skos:note xml:lang="en">Answer: one of “Yes” (column I) or “No” (column J), plus a description (column K).</skos:note>
+    <skos:historyNote xml:lang="en">BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D43.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_D21">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>A standard code of conduct and/or anti-discrimination policy</org:hasName>
+    <skos:prefLabel xml:lang="en">A standard code of conduct and/or anti-discrimination policy</skos:prefLabel>
+    <rdfs:label xml:lang="en">A standard code of conduct and/or anti-discrimination policy</rdfs:label>
+    <cids:hasDescription>Indicate whether the Firm has any of the following in place: A standard code of conduct and/or anti-discrimination policy</cids:hasDescription>
+    <skos:definition xml:lang="en">Indicate whether the Firm has any of the following in place: A standard code of conduct and/or anti-discrimination policy</skos:definition>
+    <rdfs:comment xml:lang="en">Indicate whether the Firm has any of the following in place: A standard code of conduct and/or anti-discrimination policy</rdfs:comment>
+    <org:hasIdentifier>GPQual_D21</org:hasIdentifier>
+    <skos:notation>GPQual_D21</skos:notation>
+    <cids:forOutcome rdf:resource="#GPQual_C18"/>
+    <skos:note xml:lang="en">Answer: one of “Yes - Firm's Version”, “Yes - BDC's Version”, “Yes - Both” (column I) or “No - Developing”, “No - Have Not Implemented” (column J), plus a description (column K).</skos:note>
+    <skos:historyNote xml:lang="en">BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D21.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQuant_B82">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <skos:historyNote xml:lang="en">BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Quantitative, cell B82.</skos:historyNote>
+    <cids:hasIndicator rdf:resource="#GPQuant_B83"/>
+    <cids:forTheme rdf:resource="#GPQuant"/>
+    <skos:notation>GPQuant_B82</skos:notation>
+    <org:hasIdentifier>GPQuant_B82</org:hasIdentifier>
+    <rdfs:label xml:lang="en">Availability of information beyond metrics provided</rdfs:label>
+    <skos:prefLabel xml:lang="en">Availability of information beyond metrics provided</skos:prefLabel>
+    <org:hasName>Availability of information beyond metrics provided</org:hasName>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Outcome"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQuant_General">
+    <skos:inScheme rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Outcome"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>General</org:hasName>
+    <skos:prefLabel xml:lang="en">General</skos:prefLabel>
+    <rdfs:label xml:lang="en">General</rdfs:label>
+    <org:hasIdentifier>GPQuant_General</org:hasIdentifier>
+    <skos:notation>GPQuant_General</skos:notation>
+    <cids:forTheme rdf:resource="#GPQuant"/>
+    <cids:hasIndicator rdf:resource="#GPQuant_B6"/>
+    <cids:hasIndicator rdf:resource="#GPQuant_B8"/>
+    <cids:hasIndicator rdf:resource="#GPQuant_B9"/>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_D20">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Clearly defined oversight by a Senior Leader</org:hasName>
+    <skos:prefLabel xml:lang="en">Clearly defined oversight by a Senior Leader</skos:prefLabel>
+    <rdfs:label xml:lang="en">Clearly defined oversight by a Senior Leader</rdfs:label>
+    <cids:hasDescription>Indicate whether the Firm has any of the following in place: Clearly defined oversight by a Senior Leader</cids:hasDescription>
+    <skos:definition xml:lang="en">Indicate whether the Firm has any of the following in place: Clearly defined oversight by a Senior Leader</skos:definition>
+    <rdfs:comment xml:lang="en">Indicate whether the Firm has any of the following in place: Clearly defined oversight by a Senior Leader</rdfs:comment>
+    <org:hasIdentifier>GPQual_D20</org:hasIdentifier>
+    <skos:notation>GPQual_D20</skos:notation>
+    <cids:forOutcome rdf:resource="#GPQual_C18"/>
+    <skos:note xml:lang="en">Answer: one of “Yes - we have a team in place with a senior leader”, “Yes - we have a senior leader with oversight of diversity related topics” (column I) or “No - Developing”, “No - Have Not Implemented” (column J), plus a description (column K).</skos:note>
+    <skos:historyNote xml:lang="en">BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D20.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQuant_B83">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Please provide any additional information relevant to the diversity of professionals beyond the metrics captured above.</org:hasName>
+    <skos:prefLabel xml:lang="en">Please provide any additional information relevant to the diversity of professionals beyond the metrics captured above.</skos:prefLabel>
+    <rdfs:label xml:lang="en">Please provide any additional information relevant to the diversity of professionals beyond the metrics captured above.</rdfs:label>
+    <cids:hasDescription>Please provide any additional information relevant to the diversity of professionals beyond the metrics captured above.</cids:hasDescription>
+    <skos:definition xml:lang="en">Please provide any additional information relevant to the diversity of professionals beyond the metrics captured above.</skos:definition>
+    <rdfs:comment xml:lang="en">Please provide any additional information relevant to the diversity of professionals beyond the metrics captured above.</rdfs:comment>
+    <org:hasIdentifier>GPQuant_B83</org:hasIdentifier>
+    <skos:notation>GPQuant_B83</skos:notation>
+    <cids:forOutcome rdf:resource="#GPQuant_B82"/>
+    <skos:note xml:lang="en">Answer: free text (cell B84).</skos:note>
+    <skos:historyNote xml:lang="en">BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Quantitative, cell B83.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQuant">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <skos:historyNote xml:lang="en">BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Quantitative.</skos:historyNote>
+    <skos:notation>GPQuant</skos:notation>
+    <org:hasIdentifier>GPQuant</org:hasIdentifier>
+    <rdfs:label xml:lang="en">GP - Quantitative</rdfs:label>
+    <skos:prefLabel xml:lang="en">GP - Quantitative</skos:prefLabel>
+    <org:hasName>GP - Quantitative</org:hasName>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Theme"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_C42">
+    <skos:inScheme rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Outcome"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Ecosystem – Community Impact</org:hasName>
+    <skos:prefLabel xml:lang="en">Ecosystem – Community Impact</skos:prefLabel>
+    <rdfs:label xml:lang="en">Ecosystem – Community Impact</rdfs:label>
+    <org:hasIdentifier>GPQual_C42</org:hasIdentifier>
+    <skos:notation>GPQual_C42</skos:notation>
+    <cids:forTheme rdf:resource="#GPQual"/>
+    <cids:hasIndicator rdf:resource="#GPQual_D43"/>
+    <cids:hasIndicator rdf:resource="#GPQual_D44"/>
+    <skos:historyNote xml:lang="en">BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell C42.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQuant_B9">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>How did you collect diversity data?</org:hasName>
+    <skos:prefLabel xml:lang="en">How did you collect diversity data?</skos:prefLabel>
+    <rdfs:label xml:lang="en">How did you collect diversity data?</rdfs:label>
+    <cids:hasDescription>How did you collect diversity data?</cids:hasDescription>
+    <skos:definition xml:lang="en">How did you collect diversity data?</skos:definition>
+    <rdfs:comment xml:lang="en">How did you collect diversity data?</rdfs:comment>
+    <org:hasIdentifier>GPQuant_B9</org:hasIdentifier>
+    <skos:notation>GPQuant_B9</skos:notation>
+    <cids:forOutcome rdf:resource="#GPQuant_General"/>
+    <skos:note xml:lang="en">Answer: one of “Diversio”, “Google Forms”, “HRIS”, “Survey Monkey”, “Other” (column C), plus a description if Other (column D, “If Other, please describe”).</skos:note>
+    <skos:historyNote xml:lang="en">BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Quantitative, cell B9.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#Portfolio_F9">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Rationale for Non-Disclosure, if Applicable</org:hasName>
+    <skos:prefLabel xml:lang="en">Rationale for Non-Disclosure, if Applicable</skos:prefLabel>
+    <rdfs:label xml:lang="en">Rationale for Non-Disclosure, if Applicable</rdfs:label>
+    <cids:hasDescription>Rationale for Non-Disclosure, if Applicable</cids:hasDescription>
+    <skos:definition xml:lang="en">Rationale for Non-Disclosure, if Applicable</skos:definition>
+    <rdfs:comment xml:lang="en">Rationale for Non-Disclosure, if Applicable</rdfs:comment>
+    <org:hasIdentifier>Portfolio_F9</org:hasIdentifier>
+    <skos:notation>Portfolio_F9</skos:notation>
+    <cids:forOutcome rdf:resource="#Portfolio_General"/>
+    <skos:note xml:lang="en">Answer, once per portfolio company (rows 11 to 146): one of “Data not requested”, “Data requested, no response from Company”, “Data requested, Company refused to comply”, “Exited company as of December 31” (column F).</skos:note>
+    <skos:historyNote xml:lang="en">BDC DEI reporting template 34251, version of 2026-02-26, tab Portfolio - Diversity, cell F9.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_D28">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>An anonymous harassment reporting system or an independent ombudsman</org:hasName>
+    <skos:prefLabel xml:lang="en">An anonymous harassment reporting system or an independent ombudsman</skos:prefLabel>
+    <rdfs:label xml:lang="en">An anonymous harassment reporting system or an independent ombudsman</rdfs:label>
+    <cids:hasDescription>Indicate whether the Firm has any of the following in place: An anonymous harassment reporting system or an independent ombudsman</cids:hasDescription>
+    <skos:definition xml:lang="en">Indicate whether the Firm has any of the following in place: An anonymous harassment reporting system or an independent ombudsman</skos:definition>
+    <rdfs:comment xml:lang="en">Indicate whether the Firm has any of the following in place: An anonymous harassment reporting system or an independent ombudsman</rdfs:comment>
+    <org:hasIdentifier>GPQual_D28</org:hasIdentifier>
+    <skos:notation>GPQual_D28</skos:notation>
+    <cids:forOutcome rdf:resource="#GPQual_C18"/>
+    <skos:note xml:lang="en">Answer: one of “Yes - Reporting System”, “Yes - Ombudsman”, “Yes - Both” (column I) or “No - Developing”, “No - Have Not Implemented” (column J), plus a description (column K).</skos:note>
+    <skos:historyNote xml:lang="en">BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D28.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQuant_B6">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Prepared By</org:hasName>
+    <skos:prefLabel xml:lang="en">Prepared By</skos:prefLabel>
+    <rdfs:label xml:lang="en">Prepared By</rdfs:label>
+    <cids:hasDescription>Prepared By</cids:hasDescription>
+    <skos:definition xml:lang="en">Prepared By</skos:definition>
+    <rdfs:comment xml:lang="en">Prepared By</rdfs:comment>
+    <org:hasIdentifier>GPQuant_B6</org:hasIdentifier>
+    <skos:notation>GPQuant_B6</skos:notation>
+    <cids:forOutcome rdf:resource="#GPQuant_General"/>
+    <skos:note xml:lang="en">Answer: free text (cell C6, placeholder “Name, Title”).</skos:note>
+    <skos:historyNote xml:lang="en">BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Quantitative, cell B6.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_D27">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Access to mental health support and resources to its employees and/or portfolio companies</org:hasName>
+    <skos:prefLabel xml:lang="en">Access to mental health support and resources to its employees and/or portfolio companies</skos:prefLabel>
+    <rdfs:label xml:lang="en">Access to mental health support and resources to its employees and/or portfolio companies</rdfs:label>
+    <cids:hasDescription>Indicate whether the Firm has any of the following in place: Access to mental health support and resources to its employees and/or portfolio companies</cids:hasDescription>
+    <skos:definition xml:lang="en">Indicate whether the Firm has any of the following in place: Access to mental health support and resources to its employees and/or portfolio companies</skos:definition>
+    <rdfs:comment xml:lang="en">Indicate whether the Firm has any of the following in place: Access to mental health support and resources to its employees and/or portfolio companies</rdfs:comment>
+    <org:hasIdentifier>GPQual_D27</org:hasIdentifier>
+    <skos:notation>GPQual_D27</skos:notation>
+    <cids:forOutcome rdf:resource="#GPQual_C18"/>
+    <skos:note xml:lang="en">Answer: one of “Yes - Employees”, “Yes - Portfolio Companies”, “Yes - Both” (column I) or “No - Developing”, “No - Have Not Implemented” (column J), plus a description (column K).</skos:note>
+    <skos:historyNote xml:lang="en">BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D27.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#Portfolio_H9">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>To what extent have adopting DEI practices had an impact on your company?</org:hasName>
+    <skos:prefLabel xml:lang="en">To what extent have adopting DEI practices had an impact on your company?</skos:prefLabel>
+    <rdfs:label xml:lang="en">To what extent have adopting DEI practices had an impact on your company?</rdfs:label>
+    <cids:hasDescription>To what extent have adopting DEI practices had an impact on your company?
+
+Please use a 1 to 5 scale where 1 means very negative impact, 3 means no impact/neutral impact, and 5 means very positive impact. “Impact” may include financial performance, talent attraction/retention, risk management, decision making and innovation, reporting, reputation, or investor relationships.</cids:hasDescription>
+    <skos:definition xml:lang="en">To what extent have adopting DEI practices had an impact on your company?
+
+Please use a 1 to 5 scale where 1 means very negative impact, 3 means no impact/neutral impact, and 5 means very positive impact. “Impact” may include financial performance, talent attraction/retention, risk management, decision making and innovation, reporting, reputation, or investor relationships.</skos:definition>
+    <rdfs:comment xml:lang="en">To what extent have adopting DEI practices had an impact on your company?
+
+Please use a 1 to 5 scale where 1 means very negative impact, 3 means no impact/neutral impact, and 5 means very positive impact. “Impact” may include financial performance, talent attraction/retention, risk management, decision making and innovation, reporting, reputation, or investor relationships.</rdfs:comment>
+    <org:hasIdentifier>Portfolio_H9</org:hasIdentifier>
+    <skos:notation>Portfolio_H9</skos:notation>
+    <cids:forOutcome rdf:resource="#Portfolio_General"/>
+    <skos:note xml:lang="en">Answer, once per portfolio company (rows 11 to 146): a score from 1 to 5 (column H).</skos:note>
+    <skos:historyNote xml:lang="en">BDC DEI reporting template 34251, version of 2026-02-26, tab Portfolio - Diversity, cell H9.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_D26">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Regular employee engagement surveys or pulse checks that assess employee experiences</org:hasName>
+    <skos:prefLabel xml:lang="en">Regular employee engagement surveys or pulse checks that assess employee experiences</skos:prefLabel>
+    <rdfs:label xml:lang="en">Regular employee engagement surveys or pulse checks that assess employee experiences</rdfs:label>
+    <cids:hasDescription>Indicate whether the Firm has any of the following in place: Regular employee engagement surveys or pulse checks that assess employee experiences</cids:hasDescription>
+    <skos:definition xml:lang="en">Indicate whether the Firm has any of the following in place: Regular employee engagement surveys or pulse checks that assess employee experiences</skos:definition>
+    <rdfs:comment xml:lang="en">Indicate whether the Firm has any of the following in place: Regular employee engagement surveys or pulse checks that assess employee experiences</rdfs:comment>
+    <org:hasIdentifier>GPQual_D26</org:hasIdentifier>
+    <skos:notation>GPQual_D26</skos:notation>
+    <cids:forOutcome rdf:resource="#GPQual_C18"/>
+    <skos:note xml:lang="en">Answer: one of “Yes - Perform Surveys”, “Yes - Surveys + Tracking” (column I) or “No - Developing”, “No - Have Not Implemented” (column J), plus a description (column K).</skos:note>
+    <skos:historyNote xml:lang="en">BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D26.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQuant_B8">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Self-Reported Gender &amp; Diversity Metrics</org:hasName>
+    <skos:prefLabel xml:lang="en">Self-Reported Gender &amp; Diversity Metrics</skos:prefLabel>
+    <rdfs:label xml:lang="en">Self-Reported Gender &amp; Diversity Metrics</rdfs:label>
+    <cids:hasDescription>Self-Reported Gender &amp; Diversity Metrics</cids:hasDescription>
+    <skos:definition xml:lang="en">Self-Reported Gender &amp; Diversity Metrics</skos:definition>
+    <rdfs:comment xml:lang="en">Self-Reported Gender &amp; Diversity Metrics</rdfs:comment>
+    <org:hasIdentifier>GPQuant_B8</org:hasIdentifier>
+    <skos:notation>GPQuant_B8</skos:notation>
+    <cids:forOutcome rdf:resource="#GPQuant_General"/>
+    <skos:note xml:lang="en">Answer: one of “Yes”, “No”, “Other” (column C), plus a description if Other (column D, “If Other, please describe”).</skos:note>
+    <skos:historyNote xml:lang="en">BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Quantitative, cell B8.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_C48">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Please provide any additional information relevant to the Firm's DEI initiatives beyond the detail captured above.</org:hasName>
+    <skos:prefLabel xml:lang="en">Please provide any additional information relevant to the Firm's DEI initiatives beyond the detail captured above.</skos:prefLabel>
+    <rdfs:label xml:lang="en">Please provide any additional information relevant to the Firm's DEI initiatives beyond the detail captured above.</rdfs:label>
+    <cids:hasDescription>Please provide any additional information relevant to the Firm's DEI initiatives beyond the detail captured above.</cids:hasDescription>
+    <skos:definition xml:lang="en">Please provide any additional information relevant to the Firm's DEI initiatives beyond the detail captured above.</skos:definition>
+    <rdfs:comment xml:lang="en">Please provide any additional information relevant to the Firm's DEI initiatives beyond the detail captured above.</rdfs:comment>
+    <org:hasIdentifier>GPQual_C48</org:hasIdentifier>
+    <skos:notation>GPQual_C48</skos:notation>
+    <cids:forOutcome rdf:resource="#GPQual_C46"/>
+    <skos:note xml:lang="en">Answer: free text (cell C49).</skos:note>
+    <skos:historyNote xml:lang="en">BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell C48.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_D25">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Specialized training for its employees (e.g., leadership, anti-harassment, or culture competency training)</org:hasName>
+    <skos:prefLabel xml:lang="en">Specialized training for its employees (e.g., leadership, anti-harassment, or culture competency training)</skos:prefLabel>
+    <rdfs:label xml:lang="en">Specialized training for its employees (e.g., leadership, anti-harassment, or culture competency training)</rdfs:label>
+    <cids:hasDescription>Indicate whether the Firm has any of the following in place: Specialized training for its employees (e.g., leadership, anti-harassment, or culture competency training)</cids:hasDescription>
+    <skos:definition xml:lang="en">Indicate whether the Firm has any of the following in place: Specialized training for its employees (e.g., leadership, anti-harassment, or culture competency training)</skos:definition>
+    <rdfs:comment xml:lang="en">Indicate whether the Firm has any of the following in place: Specialized training for its employees (e.g., leadership, anti-harassment, or culture competency training)</rdfs:comment>
+    <org:hasIdentifier>GPQual_D25</org:hasIdentifier>
+    <skos:notation>GPQual_D25</skos:notation>
+    <cids:forOutcome rdf:resource="#GPQual_C18"/>
+    <skos:note xml:lang="en">Answer: one of “Yes” (column I) or “No - Developing”, “No - Have Not Implemented” (column J), plus a description (column K).</skos:note>
+    <skos:historyNote xml:lang="en">BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D25.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#Portfolio_I9">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Code of Conduct or Anti-Discrimination Policy in place</org:hasName>
+    <skos:prefLabel xml:lang="en">Code of Conduct or Anti-Discrimination Policy in place</skos:prefLabel>
+    <rdfs:label xml:lang="en">Code of Conduct or Anti-Discrimination Policy in place</rdfs:label>
+    <cids:hasDescription>Code of Conduct or Anti-Discrimination Policy in place</cids:hasDescription>
+    <skos:definition xml:lang="en">Code of Conduct or Anti-Discrimination Policy in place</skos:definition>
+    <rdfs:comment xml:lang="en">Code of Conduct or Anti-Discrimination Policy in place</rdfs:comment>
+    <org:hasIdentifier>Portfolio_I9</org:hasIdentifier>
+    <skos:notation>Portfolio_I9</skos:notation>
+    <cids:forOutcome rdf:resource="#Portfolio_General"/>
+    <skos:note xml:lang="en">Answer, once per portfolio company (rows 11 to 146): one of “Yes”, “No” (column I).</skos:note>
+    <skos:historyNote xml:lang="en">BDC DEI reporting template 34251, version of 2026-02-26, tab Portfolio - Diversity, cell I9.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQuant_B76">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <skos:historyNote xml:lang="en">BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Quantitative, cell B76.</skos:historyNote>
+    <cids:hasIndicator rdf:resource="#GPQuant_B77"/>
+    <cids:forTheme rdf:resource="#GPQuant"/>
+    <skos:notation>GPQuant_B76</skos:notation>
+    <org:hasIdentifier>GPQuant_B76</org:hasIdentifier>
+    <rdfs:label xml:lang="en">Availability of information beyond gender</rdfs:label>
+    <skos:prefLabel xml:lang="en">Availability of information beyond gender</skos:prefLabel>
+    <org:hasName>Availability of information beyond gender</org:hasName>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Outcome"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQuant_B77">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>If only gender data is provided, please describe your organization's data collection practices and any limitations to the collection of information on diversity beyond gender, e.g., race/ethnicity, LGBTQ2+, veteran status or disability.</org:hasName>
+    <skos:prefLabel xml:lang="en">If only gender data is provided, please describe your organization's data collection practices and any limitations to the collection of information on diversity beyond gender, e.g., race/ethnicity, LGBTQ2+, veteran status or disability.</skos:prefLabel>
+    <rdfs:label xml:lang="en">If only gender data is provided, please describe your organization's data collection practices and any limitations to the collection of information on diversity beyond gender, e.g., race/ethnicity, LGBTQ2+, veteran status or disability.</rdfs:label>
+    <cids:hasDescription>If only gender data is provided, please describe your organization's data collection practices and any limitations to the collection of information on diversity beyond gender, e.g., race/ethnicity, LGBTQ2+, veteran status or disability. For example, any privacy or other legal restrictions, team size or lack of an HR function that inhibits voluntary self-identification, etc.</cids:hasDescription>
+    <skos:definition xml:lang="en">If only gender data is provided, please describe your organization's data collection practices and any limitations to the collection of information on diversity beyond gender, e.g., race/ethnicity, LGBTQ2+, veteran status or disability. For example, any privacy or other legal restrictions, team size or lack of an HR function that inhibits voluntary self-identification, etc.</skos:definition>
+    <rdfs:comment xml:lang="en">If only gender data is provided, please describe your organization's data collection practices and any limitations to the collection of information on diversity beyond gender, e.g., race/ethnicity, LGBTQ2+, veteran status or disability. For example, any privacy or other legal restrictions, team size or lack of an HR function that inhibits voluntary self-identification, etc.</rdfs:comment>
+    <org:hasIdentifier>GPQuant_B77</org:hasIdentifier>
+    <skos:notation>GPQuant_B77</skos:notation>
+    <cids:forOutcome rdf:resource="#GPQuant_B76"/>
+    <skos:note xml:lang="en">Answer: free text (cell B78).</skos:note>
+    <skos:historyNote xml:lang="en">BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Quantitative, cell B77.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="">
+    <rdfs:comment xml:lang="en">Codes are the template tab plus the cell holding the question text (for example GPQual_D19). Wording, allowed answers (skos:note) and cell references (skos:historyNote) are from BDC workbook 34251-diversity-equity-inclusion-reporting-template.xlsx (workbook last modified 2026-02-26), downloaded 2026-12-09 (sha256 39bc2f5b55b1bec2326c20f676022bd39a90b0cc9756867a4bfbbfaf22c59fd3). Left out: BDC scoring columns, names, period end, country and formula cells.</rdfs:comment>
+    <rdfs:seeAlso rdf:resource="https://www.bdc.ca/en/articles-tools/entrepreneur-toolkit/templates-business-guides/dei-reporting-template-canadian-gps"/>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <dcterms:source rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <dcterms:description xml:lang="en">The questions in the Business Development Bank of Canada (BDC) diversity, equity and inclusion (DEI) reporting template, as Indicators grouped under Outcomes taken from the template's section headings, with one Theme per tab. Headcount tables are not included: they use the BDC Demographic Categories and Staff Groups codelists.</dcterms:description>
+    <dcterms:title xml:lang="en">BDC DEI Reporting Template Questions</dcterms:title>
+    <skos:prefLabel xml:lang="en">BDC DEI Reporting Template Questions</skos:prefLabel>
+    <owl:versionInfo>1.0</owl:versionInfo>
+    <dcterms:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-09</dcterms:date>
+    <dcterms:creator rdf:resource="https://ontology.commonapproach.org/cids#ac"/>
+    <owl:imports rdf:resource="https://ontology.commonapproach.org/cids"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdf:type rdf:resource="http://purl.org/vocommons/voaf#Vocabulary"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_D13">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>What is the primary reason your firm engages in DEI practices?</org:hasName>
+    <skos:prefLabel xml:lang="en">What is the primary reason your firm engages in DEI practices?</skos:prefLabel>
+    <rdfs:label xml:lang="en">What is the primary reason your firm engages in DEI practices?</rdfs:label>
+    <cids:hasDescription>What is the primary reason your firm engages in DEI practices?</cids:hasDescription>
+    <skos:definition xml:lang="en">What is the primary reason your firm engages in DEI practices?</skos:definition>
+    <rdfs:comment xml:lang="en">What is the primary reason your firm engages in DEI practices?</rdfs:comment>
+    <org:hasIdentifier>GPQual_D13</org:hasIdentifier>
+    <skos:notation>GPQual_D13</skos:notation>
+    <cids:forOutcome rdf:resource="#GPQual_C12"/>
+    <skos:note xml:lang="en">Answer: one of “LP/Investor or other stakeholder expectations”, “Talent attraction and retention”, “Risk management”, “Competitive differentiation”, “Improved decision-making and innovation”, “N/A” (column I), plus a description (column K).</skos:note>
+    <skos:historyNote xml:lang="en">BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D13.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_C35">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Outcome"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Portfolio – Investing &amp; Monitoring</org:hasName>
+    <skos:prefLabel xml:lang="en">Portfolio – Investing &amp; Monitoring</skos:prefLabel>
+    <rdfs:label xml:lang="en">Portfolio – Investing &amp; Monitoring</rdfs:label>
+    <org:hasIdentifier>GPQual_C35</org:hasIdentifier>
+    <skos:notation>GPQual_C35</skos:notation>
+    <cids:forTheme rdf:resource="#GPQual"/>
+    <cids:hasIndicator rdf:resource="#GPQual_D36"/>
+    <cids:hasIndicator rdf:resource="#GPQual_D37"/>
+    <cids:hasIndicator rdf:resource="#GPQual_D38"/>
+    <skos:historyNote xml:lang="en">BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell C35.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:hasSpecification rdf:resource=""/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://ontology.commonapproach.org/cids#bdc">
+    <org:hasLegalName>Business Development Bank of Canada</org:hasLegalName>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Organization"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_C12">
+    <skos:inScheme rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Outcome"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Motivation and Perceived Value</org:hasName>
+    <skos:prefLabel xml:lang="en">Motivation and Perceived Value</skos:prefLabel>
+    <rdfs:label xml:lang="en">Motivation and Perceived Value</rdfs:label>
+    <org:hasIdentifier>GPQual_C12</org:hasIdentifier>
+    <skos:notation>GPQual_C12</skos:notation>
+    <cids:forTheme rdf:resource="#GPQual"/>
+    <cids:hasIndicator rdf:resource="#GPQual_D13"/>
+    <cids:hasIndicator rdf:resource="#GPQual_D14"/>
+    <skos:historyNote xml:lang="en">BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell C12.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#Portfolio">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <skos:historyNote xml:lang="en">BDC DEI reporting template 34251, version of 2026-02-26, tab Portfolio - Diversity.</skos:historyNote>
+    <skos:notation>Portfolio</skos:notation>
+    <org:hasIdentifier>Portfolio</org:hasIdentifier>
+    <rdfs:label xml:lang="en">Portfolio - Diversity</rdfs:label>
+    <skos:prefLabel xml:lang="en">Portfolio - Diversity</skos:prefLabel>
+    <org:hasName>Portfolio - Diversity</org:hasName>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Theme"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_D31">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Have there been any claims of sexual or general harassment, misconduct or discrimination against any current or former Firm employees (while employed by the Firm) within the last 3 years?</org:hasName>
+    <skos:prefLabel xml:lang="en">Have there been any claims of sexual or general harassment, misconduct or discrimination against any current or former Firm employees (while employed by the Firm) within the last 3 years?</skos:prefLabel>
+    <rdfs:label xml:lang="en">Have there been any claims of sexual or general harassment, misconduct or discrimination against any current or former Firm employees (while employed by the Firm) within the last 3 years?</rdfs:label>
+    <cids:hasDescription>Have there been any claims of sexual or general harassment, misconduct or discrimination against any current or former Firm employees (while employed by the Firm) within the last 3 years?</cids:hasDescription>
+    <skos:definition xml:lang="en">Have there been any claims of sexual or general harassment, misconduct or discrimination against any current or former Firm employees (while employed by the Firm) within the last 3 years?</skos:definition>
+    <rdfs:comment xml:lang="en">Have there been any claims of sexual or general harassment, misconduct or discrimination against any current or former Firm employees (while employed by the Firm) within the last 3 years?</rdfs:comment>
+    <org:hasIdentifier>GPQual_D31</org:hasIdentifier>
+    <skos:notation>GPQual_D31</skos:notation>
+    <cids:forOutcome rdf:resource="#GPQual_C30"/>
+    <skos:note xml:lang="en">Answer: one of “Yes” (column I) or “No” (column J), plus a description (column K).</skos:note>
+    <skos:historyNote xml:lang="en">BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D31.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_C30">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <skos:historyNote xml:lang="en">BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell C30.</skos:historyNote>
+    <cids:hasIndicator rdf:resource="#GPQual_D31"/>
+    <cids:forTheme rdf:resource="#GPQual"/>
+    <skos:notation>GPQual_C30</skos:notation>
+    <org:hasIdentifier>GPQual_C30</org:hasIdentifier>
+    <rdfs:label xml:lang="en">Internal – Historical Claims</rdfs:label>
+    <skos:prefLabel xml:lang="en">Internal – Historical Claims</skos:prefLabel>
+    <org:hasName>Internal – Historical Claims</org:hasName>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Outcome"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <skos:historyNote xml:lang="en">BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative.</skos:historyNote>
+    <skos:notation>GPQual</skos:notation>
+    <org:hasIdentifier>GPQual</org:hasIdentifier>
+    <rdfs:label xml:lang="en">GP - Qualitative</rdfs:label>
+    <skos:prefLabel xml:lang="en">GP - Qualitative</skos:prefLabel>
+    <org:hasName>GP - Qualitative</org:hasName>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Theme"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_D19">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Has an organizational DEI/Workplace Representation related strategy</org:hasName>
+    <skos:prefLabel xml:lang="en">Has an organizational DEI/Workplace Representation related strategy</skos:prefLabel>
+    <rdfs:label xml:lang="en">Has an organizational DEI/Workplace Representation related strategy</rdfs:label>
+    <cids:hasDescription>Indicate whether the Firm has any of the following in place: Has an organizational DEI/Workplace Representation related strategy</cids:hasDescription>
+    <skos:definition xml:lang="en">Indicate whether the Firm has any of the following in place: Has an organizational DEI/Workplace Representation related strategy</skos:definition>
+    <rdfs:comment xml:lang="en">Indicate whether the Firm has any of the following in place: Has an organizational DEI/Workplace Representation related strategy</rdfs:comment>
+    <org:hasIdentifier>GPQual_D19</org:hasIdentifier>
+    <skos:notation>GPQual_D19</skos:notation>
+    <cids:forOutcome rdf:resource="#GPQual_C18"/>
+    <skos:note xml:lang="en">Answer: one of “Yes - we have a strategy” (column I) or “No - Developing”, “No - Have Not Implemented” (column J), plus a description (column K).</skos:note>
+    <skos:historyNote xml:lang="en">BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D19.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_C18">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <skos:historyNote xml:lang="en">BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell C18.</skos:historyNote>
+    <cids:hasIndicator rdf:resource="#GPQual_D28"/>
+    <cids:hasIndicator rdf:resource="#GPQual_D27"/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Outcome"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Internal – Policies &amp; Practices</org:hasName>
+    <skos:prefLabel xml:lang="en">Internal – Policies &amp; Practices</skos:prefLabel>
+    <rdfs:label xml:lang="en">Internal – Policies &amp; Practices</rdfs:label>
+    <org:hasIdentifier>GPQual_C18</org:hasIdentifier>
+    <skos:notation>GPQual_C18</skos:notation>
+    <cids:forTheme rdf:resource="#GPQual"/>
+    <cids:hasIndicator rdf:resource="#GPQual_D19"/>
+    <cids:hasIndicator rdf:resource="#GPQual_D20"/>
+    <cids:hasIndicator rdf:resource="#GPQual_D21"/>
+    <cids:hasIndicator rdf:resource="#GPQual_D22"/>
+    <cids:hasIndicator rdf:resource="#GPQual_D23"/>
+    <cids:hasIndicator rdf:resource="#GPQual_D24"/>
+    <cids:hasIndicator rdf:resource="#GPQual_D25"/>
+    <cids:hasIndicator rdf:resource="#GPQual_D26"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#Portfolio_E9">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Self-Reported Gender &amp; Workplace Representation Metrics</org:hasName>
+    <skos:prefLabel xml:lang="en">Self-Reported Gender &amp; Workplace Representation Metrics</skos:prefLabel>
+    <rdfs:label xml:lang="en">Self-Reported Gender &amp; Workplace Representation Metrics</rdfs:label>
+    <cids:hasDescription>Self-Reported Gender &amp; Workplace Representation Metrics</cids:hasDescription>
+    <skos:definition xml:lang="en">Self-Reported Gender &amp; Workplace Representation Metrics</skos:definition>
+    <rdfs:comment xml:lang="en">Self-Reported Gender &amp; Workplace Representation Metrics</rdfs:comment>
+    <org:hasIdentifier>Portfolio_E9</org:hasIdentifier>
+    <skos:notation>Portfolio_E9</skos:notation>
+    <cids:forOutcome rdf:resource="#Portfolio_General"/>
+    <skos:note xml:lang="en">Answer, once per portfolio company (rows 11 to 146): one of “Yes”, “No” (column E).</skos:note>
+    <skos:historyNote xml:lang="en">BDC DEI reporting template 34251, version of 2026-02-26, tab Portfolio - Diversity, cell E9.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_D38">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Incorporates DEI questions during diligence</org:hasName>
+    <skos:prefLabel xml:lang="en">Incorporates DEI questions during diligence</skos:prefLabel>
+    <rdfs:label xml:lang="en">Incorporates DEI questions during diligence</rdfs:label>
+    <cids:hasDescription>Indicate whether the Firm: Incorporates DEI questions during diligence</cids:hasDescription>
+    <skos:definition xml:lang="en">Indicate whether the Firm: Incorporates DEI questions during diligence</skos:definition>
+    <rdfs:comment xml:lang="en">Indicate whether the Firm: Incorporates DEI questions during diligence</rdfs:comment>
+    <org:hasIdentifier>GPQual_D38</org:hasIdentifier>
+    <skos:notation>GPQual_D38</skos:notation>
+    <cids:forOutcome rdf:resource="#GPQual_C35"/>
+    <skos:note xml:lang="en">Answer: one of “Yes” (column I) or “No” (column J), plus a description (column K).</skos:note>
+    <skos:historyNote xml:lang="en">BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D38.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_D37">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Tracks and reports on deal flow demographics</org:hasName>
+    <skos:prefLabel xml:lang="en">Tracks and reports on deal flow demographics</skos:prefLabel>
+    <rdfs:label xml:lang="en">Tracks and reports on deal flow demographics</rdfs:label>
+    <cids:hasDescription>Indicate whether the Firm: Tracks and reports on deal flow demographics</cids:hasDescription>
+    <skos:definition xml:lang="en">Indicate whether the Firm: Tracks and reports on deal flow demographics</skos:definition>
+    <rdfs:comment xml:lang="en">Indicate whether the Firm: Tracks and reports on deal flow demographics</rdfs:comment>
+    <org:hasIdentifier>GPQual_D37</org:hasIdentifier>
+    <skos:notation>GPQual_D37</skos:notation>
+    <cids:forOutcome rdf:resource="#GPQual_C35"/>
+    <skos:note xml:lang="en">Answer: one of “Yes” (column I) or “No” (column J), plus a description (column K).</skos:note>
+    <skos:historyNote xml:lang="en">BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D37.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#Portfolio_G9">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>What is the primary reason your company engages in DEI practices?</org:hasName>
+    <skos:prefLabel xml:lang="en">What is the primary reason your company engages in DEI practices?</skos:prefLabel>
+    <rdfs:label xml:lang="en">What is the primary reason your company engages in DEI practices?</rdfs:label>
+    <cids:hasDescription>What is the primary reason your company engages in DEI practices?</cids:hasDescription>
+    <skos:definition xml:lang="en">What is the primary reason your company engages in DEI practices?</skos:definition>
+    <rdfs:comment xml:lang="en">What is the primary reason your company engages in DEI practices?</rdfs:comment>
+    <org:hasIdentifier>Portfolio_G9</org:hasIdentifier>
+    <skos:notation>Portfolio_G9</skos:notation>
+    <cids:forOutcome rdf:resource="#Portfolio_General"/>
+    <skos:note xml:lang="en">Answer, once per portfolio company (rows 11 to 146): one of “LP/Investor or other stakeholder expectations”, “Talent attraction and retention”, “Risk management”, “Competitive differentiation”, “Improved decision-making and innovation”, “N/A” (column G).</skos:note>
+    <skos:historyNote xml:lang="en">BDC DEI reporting template 34251, version of 2026-02-26, tab Portfolio - Diversity, cell G9.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_D36">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Has representation investment targets by gender, ethnicity, etc. (e.g. diversity on boards, senior mgmt, other)</org:hasName>
+    <skos:prefLabel xml:lang="en">Has representation investment targets by gender, ethnicity, etc. (e.g. diversity on boards, senior mgmt, other)</skos:prefLabel>
+    <rdfs:label xml:lang="en">Has representation investment targets by gender, ethnicity, etc. (e.g. diversity on boards, senior mgmt, other)</rdfs:label>
+    <cids:hasDescription>Indicate whether the Firm: Has representation investment targets by gender, ethnicity, etc. (e.g. diversity on boards, senior mgmt, other)</cids:hasDescription>
+    <skos:definition xml:lang="en">Indicate whether the Firm: Has representation investment targets by gender, ethnicity, etc. (e.g. diversity on boards, senior mgmt, other)</skos:definition>
+    <rdfs:comment xml:lang="en">Indicate whether the Firm: Has representation investment targets by gender, ethnicity, etc. (e.g. diversity on boards, senior mgmt, other)</rdfs:comment>
+    <org:hasIdentifier>GPQual_D36</org:hasIdentifier>
+    <skos:notation>GPQual_D36</skos:notation>
+    <cids:forOutcome rdf:resource="#GPQual_C35"/>
+    <skos:note xml:lang="en">Answer: one of “Yes” (column I) or “No” (column J), plus a description (column K).</skos:note>
+    <skos:historyNote xml:lang="en">BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D36.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_D14">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>To what extent has adopting DEI practices had an impact on your firm or portfolio companies?</org:hasName>
+    <skos:prefLabel xml:lang="en">To what extent has adopting DEI practices had an impact on your firm or portfolio companies?</skos:prefLabel>
+    <rdfs:label xml:lang="en">To what extent has adopting DEI practices had an impact on your firm or portfolio companies?</rdfs:label>
+    <cids:hasDescription>To what extent has adopting DEI practices had an impact on your firm or portfolio companies?
+
+Please use a 1 to 5 scale where 1 means very negative impact, 3 means no impact/neutral impact, and 5 means very positive impact. “Impact” may include financial performance, talent attraction/retention, risk management, decision making and innovation, reporting, reputation, or LP relationships.</cids:hasDescription>
+    <skos:definition xml:lang="en">To what extent has adopting DEI practices had an impact on your firm or portfolio companies?
+
+Please use a 1 to 5 scale where 1 means very negative impact, 3 means no impact/neutral impact, and 5 means very positive impact. “Impact” may include financial performance, talent attraction/retention, risk management, decision making and innovation, reporting, reputation, or LP relationships.</skos:definition>
+    <rdfs:comment xml:lang="en">To what extent has adopting DEI practices had an impact on your firm or portfolio companies?
+
+Please use a 1 to 5 scale where 1 means very negative impact, 3 means no impact/neutral impact, and 5 means very positive impact. “Impact” may include financial performance, talent attraction/retention, risk management, decision making and innovation, reporting, reputation, or LP relationships.</rdfs:comment>
+    <org:hasIdentifier>GPQual_D14</org:hasIdentifier>
+    <skos:notation>GPQual_D14</skos:notation>
+    <cids:forOutcome rdf:resource="#GPQual_C12"/>
+    <skos:note xml:lang="en">Answer: a score from 1 to 5 (column I), plus a description (column K).</skos:note>
+    <skos:historyNote xml:lang="en">BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D14.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+</rdf:RDF>

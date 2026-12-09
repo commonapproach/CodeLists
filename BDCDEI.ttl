@@ -1,0 +1,895 @@
+@base <https://codelist.commonapproach.org/BDCDEI> .
+@prefix : <#> .
+
+@prefix cids: <https://ontology.commonapproach.org/cids#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix org: <http://ontology.eil.utoronto.ca/tove/organization#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix voaf: <http://purl.org/vocommons/voaf#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<>
+    a voaf:Vocabulary, owl:Ontology, skos:ConceptScheme ;
+    owl:imports <https://ontology.commonapproach.org/cids> ;
+
+    dcterms:creator cids:ac ;
+    dcterms:date "2026-12-09"^^xsd:date ;
+    owl:versionInfo "1.0" ;
+
+    skos:prefLabel "BDC DEI Reporting Template Questions"@en ;
+    dcterms:title "BDC DEI Reporting Template Questions"@en ;
+    dcterms:description "The questions in the Business Development Bank of Canada (BDC) diversity, equity and inclusion (DEI) reporting template, as Indicators grouped under Outcomes taken from the template's section headings, with one Theme per tab. Headcount tables are not included: they use the BDC Demographic Categories and Staff Groups codelists."@en ;
+    dcterms:source <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+    rdfs:seeAlso <https://www.bdc.ca/en/articles-tools/entrepreneur-toolkit/templates-business-guides/dei-reporting-template-canadian-gps> ;
+    rdfs:comment "Codes are the template tab plus the cell holding the question text (for example GPQual_D19). Wording, allowed answers (skos:note) and cell references (skos:historyNote) are from BDC workbook 34251-diversity-equity-inclusion-reporting-template.xlsx (workbook last modified 2026-02-26), downloaded 2026-12-09 (sha256 39bc2f5b55b1bec2326c20f676022bd39a90b0cc9756867a4bfbbfaf22c59fd3). Left out: BDC scoring columns, names, period end, country and formula cells."@en .
+
+# -- Themes --
+
+:GPQuant
+    a cids:Theme, skos:Concept ;
+    org:hasName "GP - Quantitative" ;
+    skos:prefLabel "GP - Quantitative"@en ;
+    rdfs:label "GP - Quantitative"@en ;
+    org:hasIdentifier "GPQuant" ;
+    skos:notation "GPQuant" ;
+    skos:historyNote "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Quantitative."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual
+    a cids:Theme, skos:Concept ;
+    org:hasName "GP - Qualitative" ;
+    skos:prefLabel "GP - Qualitative"@en ;
+    rdfs:label "GP - Qualitative"@en ;
+    org:hasIdentifier "GPQual" ;
+    skos:notation "GPQual" ;
+    skos:historyNote "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:Portfolio
+    a cids:Theme, skos:Concept ;
+    org:hasName "Portfolio - Diversity" ;
+    skos:prefLabel "Portfolio - Diversity"@en ;
+    rdfs:label "Portfolio - Diversity"@en ;
+    org:hasIdentifier "Portfolio" ;
+    skos:notation "Portfolio" ;
+    skos:historyNote "BDC DEI reporting template 34251, version of 2026-02-26, tab Portfolio - Diversity."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+# -- Outcomes --
+
+:GPQuant_General
+    a cids:Outcome, skos:Concept ;
+    org:hasName "General" ;
+    skos:prefLabel "General"@en ;
+    rdfs:label "General"@en ;
+    org:hasIdentifier "GPQuant_General" ;
+    skos:notation "GPQuant_General" ;
+    cids:forTheme :GPQuant ;
+    cids:hasIndicator :GPQuant_B6, :GPQuant_B8, :GPQuant_B9 ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQuant_B76
+    a cids:Outcome, skos:Concept ;
+    org:hasName "Availability of information beyond gender" ;
+    skos:prefLabel "Availability of information beyond gender"@en ;
+    rdfs:label "Availability of information beyond gender"@en ;
+    org:hasIdentifier "GPQuant_B76" ;
+    skos:notation "GPQuant_B76" ;
+    cids:forTheme :GPQuant ;
+    cids:hasIndicator :GPQuant_B77 ;
+    skos:historyNote "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Quantitative, cell B76."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQuant_B82
+    a cids:Outcome, skos:Concept ;
+    org:hasName "Availability of information beyond metrics provided" ;
+    skos:prefLabel "Availability of information beyond metrics provided"@en ;
+    rdfs:label "Availability of information beyond metrics provided"@en ;
+    org:hasIdentifier "GPQuant_B82" ;
+    skos:notation "GPQuant_B82" ;
+    cids:forTheme :GPQuant ;
+    cids:hasIndicator :GPQuant_B83 ;
+    skos:historyNote "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Quantitative, cell B82."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_C12
+    a cids:Outcome, skos:Concept ;
+    org:hasName "Motivation and Perceived Value" ;
+    skos:prefLabel "Motivation and Perceived Value"@en ;
+    rdfs:label "Motivation and Perceived Value"@en ;
+    org:hasIdentifier "GPQual_C12" ;
+    skos:notation "GPQual_C12" ;
+    cids:forTheme :GPQual ;
+    cids:hasIndicator :GPQual_D13, :GPQual_D14 ;
+    skos:historyNote "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell C12."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_C18
+    a cids:Outcome, skos:Concept ;
+    org:hasName "Internal – Policies & Practices" ;
+    skos:prefLabel "Internal – Policies & Practices"@en ;
+    rdfs:label "Internal – Policies & Practices"@en ;
+    org:hasIdentifier "GPQual_C18" ;
+    skos:notation "GPQual_C18" ;
+    cids:forTheme :GPQual ;
+    cids:hasIndicator :GPQual_D19, :GPQual_D20, :GPQual_D21, :GPQual_D22, :GPQual_D23, :GPQual_D24, :GPQual_D25, :GPQual_D26, :GPQual_D27, :GPQual_D28 ;
+    skos:historyNote "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell C18."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_C30
+    a cids:Outcome, skos:Concept ;
+    org:hasName "Internal – Historical Claims" ;
+    skos:prefLabel "Internal – Historical Claims"@en ;
+    rdfs:label "Internal – Historical Claims"@en ;
+    org:hasIdentifier "GPQual_C30" ;
+    skos:notation "GPQual_C30" ;
+    cids:forTheme :GPQual ;
+    cids:hasIndicator :GPQual_D31 ;
+    skos:historyNote "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell C30."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_C35
+    a cids:Outcome, skos:Concept ;
+    org:hasName "Portfolio – Investing & Monitoring" ;
+    skos:prefLabel "Portfolio – Investing & Monitoring"@en ;
+    rdfs:label "Portfolio – Investing & Monitoring"@en ;
+    org:hasIdentifier "GPQual_C35" ;
+    skos:notation "GPQual_C35" ;
+    cids:forTheme :GPQual ;
+    cids:hasIndicator :GPQual_D36, :GPQual_D37, :GPQual_D38 ;
+    skos:historyNote "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell C35."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_C42
+    a cids:Outcome, skos:Concept ;
+    org:hasName "Ecosystem – Community Impact" ;
+    skos:prefLabel "Ecosystem – Community Impact"@en ;
+    rdfs:label "Ecosystem – Community Impact"@en ;
+    org:hasIdentifier "GPQual_C42" ;
+    skos:notation "GPQual_C42" ;
+    cids:forTheme :GPQual ;
+    cids:hasIndicator :GPQual_D43, :GPQual_D44 ;
+    skos:historyNote "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell C42."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_C46
+    a cids:Outcome, skos:Concept ;
+    org:hasName "Other" ;
+    skos:prefLabel "Other"@en ;
+    rdfs:label "Other"@en ;
+    org:hasIdentifier "GPQual_C46" ;
+    skos:notation "GPQual_C46" ;
+    cids:forTheme :GPQual ;
+    cids:hasIndicator :GPQual_C48 ;
+    skos:historyNote "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell C46."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:Portfolio_General
+    a cids:Outcome, skos:Concept ;
+    org:hasName "General" ;
+    skos:prefLabel "General"@en ;
+    rdfs:label "General"@en ;
+    org:hasIdentifier "Portfolio_General" ;
+    skos:notation "Portfolio_General" ;
+    cids:forTheme :Portfolio ;
+    cids:hasIndicator :Portfolio_E9, :Portfolio_F9, :Portfolio_G9, :Portfolio_H9, :Portfolio_I9, :Portfolio_J9 ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+# -- Indicators --
+
+:GPQuant_B6
+    a cids:Indicator, skos:Concept ;
+    org:hasName "Prepared By" ;
+    skos:prefLabel "Prepared By"@en ;
+    rdfs:label "Prepared By"@en ;
+    cids:hasDescription "Prepared By" ;
+    skos:definition "Prepared By"@en ;
+    rdfs:comment "Prepared By"@en ;
+    org:hasIdentifier "GPQuant_B6" ;
+    skos:notation "GPQuant_B6" ;
+    cids:forOutcome :GPQuant_General ;
+    skos:note "Answer: free text (cell C6, placeholder “Name, Title”)."@en ;
+    skos:historyNote "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Quantitative, cell B6."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQuant_B8
+    a cids:Indicator, skos:Concept ;
+    org:hasName "Self-Reported Gender & Diversity Metrics" ;
+    skos:prefLabel "Self-Reported Gender & Diversity Metrics"@en ;
+    rdfs:label "Self-Reported Gender & Diversity Metrics"@en ;
+    cids:hasDescription "Self-Reported Gender & Diversity Metrics" ;
+    skos:definition "Self-Reported Gender & Diversity Metrics"@en ;
+    rdfs:comment "Self-Reported Gender & Diversity Metrics"@en ;
+    org:hasIdentifier "GPQuant_B8" ;
+    skos:notation "GPQuant_B8" ;
+    cids:forOutcome :GPQuant_General ;
+    skos:note "Answer: one of “Yes”, “No”, “Other” (column C), plus a description if Other (column D, “If Other, please describe”)."@en ;
+    skos:historyNote "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Quantitative, cell B8."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQuant_B9
+    a cids:Indicator, skos:Concept ;
+    org:hasName "How did you collect diversity data?" ;
+    skos:prefLabel "How did you collect diversity data?"@en ;
+    rdfs:label "How did you collect diversity data?"@en ;
+    cids:hasDescription "How did you collect diversity data?" ;
+    skos:definition "How did you collect diversity data?"@en ;
+    rdfs:comment "How did you collect diversity data?"@en ;
+    org:hasIdentifier "GPQuant_B9" ;
+    skos:notation "GPQuant_B9" ;
+    cids:forOutcome :GPQuant_General ;
+    skos:note "Answer: one of “Diversio”, “Google Forms”, “HRIS”, “Survey Monkey”, “Other” (column C), plus a description if Other (column D, “If Other, please describe”)."@en ;
+    skos:historyNote "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Quantitative, cell B9."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQuant_B77
+    a cids:Indicator, skos:Concept ;
+    org:hasName "If only gender data is provided, please describe your organization's data collection practices and any limitations to the collection of information on diversity beyond gender, e.g., race/ethnicity, LGBTQ2+, veteran status or disability." ;
+    skos:prefLabel "If only gender data is provided, please describe your organization's data collection practices and any limitations to the collection of information on diversity beyond gender, e.g., race/ethnicity, LGBTQ2+, veteran status or disability."@en ;
+    rdfs:label "If only gender data is provided, please describe your organization's data collection practices and any limitations to the collection of information on diversity beyond gender, e.g., race/ethnicity, LGBTQ2+, veteran status or disability."@en ;
+    cids:hasDescription "If only gender data is provided, please describe your organization's data collection practices and any limitations to the collection of information on diversity beyond gender, e.g., race/ethnicity, LGBTQ2+, veteran status or disability. For example, any privacy or other legal restrictions, team size or lack of an HR function that inhibits voluntary self-identification, etc." ;
+    skos:definition "If only gender data is provided, please describe your organization's data collection practices and any limitations to the collection of information on diversity beyond gender, e.g., race/ethnicity, LGBTQ2+, veteran status or disability. For example, any privacy or other legal restrictions, team size or lack of an HR function that inhibits voluntary self-identification, etc."@en ;
+    rdfs:comment "If only gender data is provided, please describe your organization's data collection practices and any limitations to the collection of information on diversity beyond gender, e.g., race/ethnicity, LGBTQ2+, veteran status or disability. For example, any privacy or other legal restrictions, team size or lack of an HR function that inhibits voluntary self-identification, etc."@en ;
+    org:hasIdentifier "GPQuant_B77" ;
+    skos:notation "GPQuant_B77" ;
+    cids:forOutcome :GPQuant_B76 ;
+    skos:note "Answer: free text (cell B78)."@en ;
+    skos:historyNote "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Quantitative, cell B77."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQuant_B83
+    a cids:Indicator, skos:Concept ;
+    org:hasName "Please provide any additional information relevant to the diversity of professionals beyond the metrics captured above." ;
+    skos:prefLabel "Please provide any additional information relevant to the diversity of professionals beyond the metrics captured above."@en ;
+    rdfs:label "Please provide any additional information relevant to the diversity of professionals beyond the metrics captured above."@en ;
+    cids:hasDescription "Please provide any additional information relevant to the diversity of professionals beyond the metrics captured above." ;
+    skos:definition "Please provide any additional information relevant to the diversity of professionals beyond the metrics captured above."@en ;
+    rdfs:comment "Please provide any additional information relevant to the diversity of professionals beyond the metrics captured above."@en ;
+    org:hasIdentifier "GPQuant_B83" ;
+    skos:notation "GPQuant_B83" ;
+    cids:forOutcome :GPQuant_B82 ;
+    skos:note "Answer: free text (cell B84)."@en ;
+    skos:historyNote "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Quantitative, cell B83."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_D13
+    a cids:Indicator, skos:Concept ;
+    org:hasName "What is the primary reason your firm engages in DEI practices?" ;
+    skos:prefLabel "What is the primary reason your firm engages in DEI practices?"@en ;
+    rdfs:label "What is the primary reason your firm engages in DEI practices?"@en ;
+    cids:hasDescription "What is the primary reason your firm engages in DEI practices?" ;
+    skos:definition "What is the primary reason your firm engages in DEI practices?"@en ;
+    rdfs:comment "What is the primary reason your firm engages in DEI practices?"@en ;
+    org:hasIdentifier "GPQual_D13" ;
+    skos:notation "GPQual_D13" ;
+    cids:forOutcome :GPQual_C12 ;
+    skos:note "Answer: one of “LP/Investor or other stakeholder expectations”, “Talent attraction and retention”, “Risk management”, “Competitive differentiation”, “Improved decision-making and innovation”, “N/A” (column I), plus a description (column K)."@en ;
+    skos:historyNote "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D13."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_D14
+    a cids:Indicator, skos:Concept ;
+    org:hasName "To what extent has adopting DEI practices had an impact on your firm or portfolio companies?" ;
+    skos:prefLabel "To what extent has adopting DEI practices had an impact on your firm or portfolio companies?"@en ;
+    rdfs:label "To what extent has adopting DEI practices had an impact on your firm or portfolio companies?"@en ;
+    cids:hasDescription "To what extent has adopting DEI practices had an impact on your firm or portfolio companies?\n\nPlease use a 1 to 5 scale where 1 means very negative impact, 3 means no impact/neutral impact, and 5 means very positive impact. “Impact” may include financial performance, talent attraction/retention, risk management, decision making and innovation, reporting, reputation, or LP relationships." ;
+    skos:definition "To what extent has adopting DEI practices had an impact on your firm or portfolio companies?\n\nPlease use a 1 to 5 scale where 1 means very negative impact, 3 means no impact/neutral impact, and 5 means very positive impact. “Impact” may include financial performance, talent attraction/retention, risk management, decision making and innovation, reporting, reputation, or LP relationships."@en ;
+    rdfs:comment "To what extent has adopting DEI practices had an impact on your firm or portfolio companies?\n\nPlease use a 1 to 5 scale where 1 means very negative impact, 3 means no impact/neutral impact, and 5 means very positive impact. “Impact” may include financial performance, talent attraction/retention, risk management, decision making and innovation, reporting, reputation, or LP relationships."@en ;
+    org:hasIdentifier "GPQual_D14" ;
+    skos:notation "GPQual_D14" ;
+    cids:forOutcome :GPQual_C12 ;
+    skos:note "Answer: a score from 1 to 5 (column I), plus a description (column K)."@en ;
+    skos:historyNote "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D14."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_D19
+    a cids:Indicator, skos:Concept ;
+    org:hasName "Has an organizational DEI/Workplace Representation related strategy" ;
+    skos:prefLabel "Has an organizational DEI/Workplace Representation related strategy"@en ;
+    rdfs:label "Has an organizational DEI/Workplace Representation related strategy"@en ;
+    cids:hasDescription "Indicate whether the Firm has any of the following in place: Has an organizational DEI/Workplace Representation related strategy" ;
+    skos:definition "Indicate whether the Firm has any of the following in place: Has an organizational DEI/Workplace Representation related strategy"@en ;
+    rdfs:comment "Indicate whether the Firm has any of the following in place: Has an organizational DEI/Workplace Representation related strategy"@en ;
+    org:hasIdentifier "GPQual_D19" ;
+    skos:notation "GPQual_D19" ;
+    cids:forOutcome :GPQual_C18 ;
+    skos:note "Answer: one of “Yes - we have a strategy” (column I) or “No - Developing”, “No - Have Not Implemented” (column J), plus a description (column K)."@en ;
+    skos:historyNote "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D19."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_D20
+    a cids:Indicator, skos:Concept ;
+    org:hasName "Clearly defined oversight by a Senior Leader" ;
+    skos:prefLabel "Clearly defined oversight by a Senior Leader"@en ;
+    rdfs:label "Clearly defined oversight by a Senior Leader"@en ;
+    cids:hasDescription "Indicate whether the Firm has any of the following in place: Clearly defined oversight by a Senior Leader" ;
+    skos:definition "Indicate whether the Firm has any of the following in place: Clearly defined oversight by a Senior Leader"@en ;
+    rdfs:comment "Indicate whether the Firm has any of the following in place: Clearly defined oversight by a Senior Leader"@en ;
+    org:hasIdentifier "GPQual_D20" ;
+    skos:notation "GPQual_D20" ;
+    cids:forOutcome :GPQual_C18 ;
+    skos:note "Answer: one of “Yes - we have a team in place with a senior leader”, “Yes - we have a senior leader with oversight of diversity related topics” (column I) or “No - Developing”, “No - Have Not Implemented” (column J), plus a description (column K)."@en ;
+    skos:historyNote "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D20."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_D21
+    a cids:Indicator, skos:Concept ;
+    org:hasName "A standard code of conduct and/or anti-discrimination policy" ;
+    skos:prefLabel "A standard code of conduct and/or anti-discrimination policy"@en ;
+    rdfs:label "A standard code of conduct and/or anti-discrimination policy"@en ;
+    cids:hasDescription "Indicate whether the Firm has any of the following in place: A standard code of conduct and/or anti-discrimination policy" ;
+    skos:definition "Indicate whether the Firm has any of the following in place: A standard code of conduct and/or anti-discrimination policy"@en ;
+    rdfs:comment "Indicate whether the Firm has any of the following in place: A standard code of conduct and/or anti-discrimination policy"@en ;
+    org:hasIdentifier "GPQual_D21" ;
+    skos:notation "GPQual_D21" ;
+    cids:forOutcome :GPQual_C18 ;
+    skos:note "Answer: one of “Yes - Firm's Version”, “Yes - BDC's Version”, “Yes - Both” (column I) or “No - Developing”, “No - Have Not Implemented” (column J), plus a description (column K)."@en ;
+    skos:historyNote "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D21."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_D22
+    a cids:Indicator, skos:Concept ;
+    org:hasName "Steps to remove bias from hiring processes and/or widen applicant pool beyond traditional sources" ;
+    skos:prefLabel "Steps to remove bias from hiring processes and/or widen applicant pool beyond traditional sources"@en ;
+    rdfs:label "Steps to remove bias from hiring processes and/or widen applicant pool beyond traditional sources"@en ;
+    cids:hasDescription "Indicate whether the Firm has any of the following in place: Steps to remove bias from hiring processes and/or widen applicant pool beyond traditional sources" ;
+    skos:definition "Indicate whether the Firm has any of the following in place: Steps to remove bias from hiring processes and/or widen applicant pool beyond traditional sources"@en ;
+    rdfs:comment "Indicate whether the Firm has any of the following in place: Steps to remove bias from hiring processes and/or widen applicant pool beyond traditional sources"@en ;
+    org:hasIdentifier "GPQual_D22" ;
+    skos:notation "GPQual_D22" ;
+    cids:forOutcome :GPQual_C18 ;
+    skos:note "Answer: one of “Yes” (column I) or “No - Developing”, “No - Have Not Implemented” (column J), plus a description (column K)."@en ;
+    skos:historyNote "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D22."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_D23
+    a cids:Indicator, skos:Concept ;
+    org:hasName "A family leave policy and/or promotion of flexible work policies or work-life balance" ;
+    skos:prefLabel "A family leave policy and/or promotion of flexible work policies or work-life balance"@en ;
+    rdfs:label "A family leave policy and/or promotion of flexible work policies or work-life balance"@en ;
+    cids:hasDescription "Indicate whether the Firm has any of the following in place: A family leave policy and/or promotion of flexible work policies or work-life balance" ;
+    skos:definition "Indicate whether the Firm has any of the following in place: A family leave policy and/or promotion of flexible work policies or work-life balance"@en ;
+    rdfs:comment "Indicate whether the Firm has any of the following in place: A family leave policy and/or promotion of flexible work policies or work-life balance"@en ;
+    org:hasIdentifier "GPQual_D23" ;
+    skos:notation "GPQual_D23" ;
+    cids:forOutcome :GPQual_C18 ;
+    skos:note "Answer: one of “Yes - Family Leave Policy”, “Yes - Flexible Work Policies”, “Yes - Both” (column I) or “No - Developing”, “No - Have Not Implemented” (column J), plus a description (column K)."@en ;
+    skos:historyNote "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D23."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_D24
+    a cids:Indicator, skos:Concept ;
+    org:hasName "Mentorship/training programs tailored to diverse hires" ;
+    skos:prefLabel "Mentorship/training programs tailored to diverse hires"@en ;
+    rdfs:label "Mentorship/training programs tailored to diverse hires"@en ;
+    cids:hasDescription "Indicate whether the Firm has any of the following in place: Mentorship/training programs tailored to diverse hires" ;
+    skos:definition "Indicate whether the Firm has any of the following in place: Mentorship/training programs tailored to diverse hires"@en ;
+    rdfs:comment "Indicate whether the Firm has any of the following in place: Mentorship/training programs tailored to diverse hires"@en ;
+    org:hasIdentifier "GPQual_D24" ;
+    skos:notation "GPQual_D24" ;
+    cids:forOutcome :GPQual_C18 ;
+    skos:note "Answer: one of “Yes” (column I) or “No - Developing”, “No - Have Not Implemented” (column J), plus a description (column K)."@en ;
+    skos:historyNote "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D24."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_D25
+    a cids:Indicator, skos:Concept ;
+    org:hasName "Specialized training for its employees (e.g., leadership, anti-harassment, or culture competency training)" ;
+    skos:prefLabel "Specialized training for its employees (e.g., leadership, anti-harassment, or culture competency training)"@en ;
+    rdfs:label "Specialized training for its employees (e.g., leadership, anti-harassment, or culture competency training)"@en ;
+    cids:hasDescription "Indicate whether the Firm has any of the following in place: Specialized training for its employees (e.g., leadership, anti-harassment, or culture competency training)" ;
+    skos:definition "Indicate whether the Firm has any of the following in place: Specialized training for its employees (e.g., leadership, anti-harassment, or culture competency training)"@en ;
+    rdfs:comment "Indicate whether the Firm has any of the following in place: Specialized training for its employees (e.g., leadership, anti-harassment, or culture competency training)"@en ;
+    org:hasIdentifier "GPQual_D25" ;
+    skos:notation "GPQual_D25" ;
+    cids:forOutcome :GPQual_C18 ;
+    skos:note "Answer: one of “Yes” (column I) or “No - Developing”, “No - Have Not Implemented” (column J), plus a description (column K)."@en ;
+    skos:historyNote "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D25."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_D26
+    a cids:Indicator, skos:Concept ;
+    org:hasName "Regular employee engagement surveys or pulse checks that assess employee experiences" ;
+    skos:prefLabel "Regular employee engagement surveys or pulse checks that assess employee experiences"@en ;
+    rdfs:label "Regular employee engagement surveys or pulse checks that assess employee experiences"@en ;
+    cids:hasDescription "Indicate whether the Firm has any of the following in place: Regular employee engagement surveys or pulse checks that assess employee experiences" ;
+    skos:definition "Indicate whether the Firm has any of the following in place: Regular employee engagement surveys or pulse checks that assess employee experiences"@en ;
+    rdfs:comment "Indicate whether the Firm has any of the following in place: Regular employee engagement surveys or pulse checks that assess employee experiences"@en ;
+    org:hasIdentifier "GPQual_D26" ;
+    skos:notation "GPQual_D26" ;
+    cids:forOutcome :GPQual_C18 ;
+    skos:note "Answer: one of “Yes - Perform Surveys”, “Yes - Surveys + Tracking” (column I) or “No - Developing”, “No - Have Not Implemented” (column J), plus a description (column K)."@en ;
+    skos:historyNote "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D26."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_D27
+    a cids:Indicator, skos:Concept ;
+    org:hasName "Access to mental health support and resources to its employees and/or portfolio companies" ;
+    skos:prefLabel "Access to mental health support and resources to its employees and/or portfolio companies"@en ;
+    rdfs:label "Access to mental health support and resources to its employees and/or portfolio companies"@en ;
+    cids:hasDescription "Indicate whether the Firm has any of the following in place: Access to mental health support and resources to its employees and/or portfolio companies" ;
+    skos:definition "Indicate whether the Firm has any of the following in place: Access to mental health support and resources to its employees and/or portfolio companies"@en ;
+    rdfs:comment "Indicate whether the Firm has any of the following in place: Access to mental health support and resources to its employees and/or portfolio companies"@en ;
+    org:hasIdentifier "GPQual_D27" ;
+    skos:notation "GPQual_D27" ;
+    cids:forOutcome :GPQual_C18 ;
+    skos:note "Answer: one of “Yes - Employees”, “Yes - Portfolio Companies”, “Yes - Both” (column I) or “No - Developing”, “No - Have Not Implemented” (column J), plus a description (column K)."@en ;
+    skos:historyNote "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D27."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_D28
+    a cids:Indicator, skos:Concept ;
+    org:hasName "An anonymous harassment reporting system or an independent ombudsman" ;
+    skos:prefLabel "An anonymous harassment reporting system or an independent ombudsman"@en ;
+    rdfs:label "An anonymous harassment reporting system or an independent ombudsman"@en ;
+    cids:hasDescription "Indicate whether the Firm has any of the following in place: An anonymous harassment reporting system or an independent ombudsman" ;
+    skos:definition "Indicate whether the Firm has any of the following in place: An anonymous harassment reporting system or an independent ombudsman"@en ;
+    rdfs:comment "Indicate whether the Firm has any of the following in place: An anonymous harassment reporting system or an independent ombudsman"@en ;
+    org:hasIdentifier "GPQual_D28" ;
+    skos:notation "GPQual_D28" ;
+    cids:forOutcome :GPQual_C18 ;
+    skos:note "Answer: one of “Yes - Reporting System”, “Yes - Ombudsman”, “Yes - Both” (column I) or “No - Developing”, “No - Have Not Implemented” (column J), plus a description (column K)."@en ;
+    skos:historyNote "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D28."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_D31
+    a cids:Indicator, skos:Concept ;
+    org:hasName "Have there been any claims of sexual or general harassment, misconduct or discrimination against any current or former Firm employees (while employed by the Firm) within the last 3 years?" ;
+    skos:prefLabel "Have there been any claims of sexual or general harassment, misconduct or discrimination against any current or former Firm employees (while employed by the Firm) within the last 3 years?"@en ;
+    rdfs:label "Have there been any claims of sexual or general harassment, misconduct or discrimination against any current or former Firm employees (while employed by the Firm) within the last 3 years?"@en ;
+    cids:hasDescription "Have there been any claims of sexual or general harassment, misconduct or discrimination against any current or former Firm employees (while employed by the Firm) within the last 3 years?" ;
+    skos:definition "Have there been any claims of sexual or general harassment, misconduct or discrimination against any current or former Firm employees (while employed by the Firm) within the last 3 years?"@en ;
+    rdfs:comment "Have there been any claims of sexual or general harassment, misconduct or discrimination against any current or former Firm employees (while employed by the Firm) within the last 3 years?"@en ;
+    org:hasIdentifier "GPQual_D31" ;
+    skos:notation "GPQual_D31" ;
+    cids:forOutcome :GPQual_C30 ;
+    skos:note "Answer: one of “Yes” (column I) or “No” (column J), plus a description (column K)."@en ;
+    skos:historyNote "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D31."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_D36
+    a cids:Indicator, skos:Concept ;
+    org:hasName "Has representation investment targets by gender, ethnicity, etc. (e.g. diversity on boards, senior mgmt, other)" ;
+    skos:prefLabel "Has representation investment targets by gender, ethnicity, etc. (e.g. diversity on boards, senior mgmt, other)"@en ;
+    rdfs:label "Has representation investment targets by gender, ethnicity, etc. (e.g. diversity on boards, senior mgmt, other)"@en ;
+    cids:hasDescription "Indicate whether the Firm: Has representation investment targets by gender, ethnicity, etc. (e.g. diversity on boards, senior mgmt, other)" ;
+    skos:definition "Indicate whether the Firm: Has representation investment targets by gender, ethnicity, etc. (e.g. diversity on boards, senior mgmt, other)"@en ;
+    rdfs:comment "Indicate whether the Firm: Has representation investment targets by gender, ethnicity, etc. (e.g. diversity on boards, senior mgmt, other)"@en ;
+    org:hasIdentifier "GPQual_D36" ;
+    skos:notation "GPQual_D36" ;
+    cids:forOutcome :GPQual_C35 ;
+    skos:note "Answer: one of “Yes” (column I) or “No” (column J), plus a description (column K)."@en ;
+    skos:historyNote "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D36."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_D37
+    a cids:Indicator, skos:Concept ;
+    org:hasName "Tracks and reports on deal flow demographics" ;
+    skos:prefLabel "Tracks and reports on deal flow demographics"@en ;
+    rdfs:label "Tracks and reports on deal flow demographics"@en ;
+    cids:hasDescription "Indicate whether the Firm: Tracks and reports on deal flow demographics" ;
+    skos:definition "Indicate whether the Firm: Tracks and reports on deal flow demographics"@en ;
+    rdfs:comment "Indicate whether the Firm: Tracks and reports on deal flow demographics"@en ;
+    org:hasIdentifier "GPQual_D37" ;
+    skos:notation "GPQual_D37" ;
+    cids:forOutcome :GPQual_C35 ;
+    skos:note "Answer: one of “Yes” (column I) or “No” (column J), plus a description (column K)."@en ;
+    skos:historyNote "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D37."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_D38
+    a cids:Indicator, skos:Concept ;
+    org:hasName "Incorporates DEI questions during diligence" ;
+    skos:prefLabel "Incorporates DEI questions during diligence"@en ;
+    rdfs:label "Incorporates DEI questions during diligence"@en ;
+    cids:hasDescription "Indicate whether the Firm: Incorporates DEI questions during diligence" ;
+    skos:definition "Indicate whether the Firm: Incorporates DEI questions during diligence"@en ;
+    rdfs:comment "Indicate whether the Firm: Incorporates DEI questions during diligence"@en ;
+    org:hasIdentifier "GPQual_D38" ;
+    skos:notation "GPQual_D38" ;
+    cids:forOutcome :GPQual_C35 ;
+    skos:note "Answer: one of “Yes” (column I) or “No” (column J), plus a description (column K)."@en ;
+    skos:historyNote "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D38."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_D43
+    a cids:Indicator, skos:Concept ;
+    org:hasName "Volunteers for or partners with any associations or initiatives addressing social issues" ;
+    skos:prefLabel "Volunteers for or partners with any associations or initiatives addressing social issues"@en ;
+    rdfs:label "Volunteers for or partners with any associations or initiatives addressing social issues"@en ;
+    cids:hasDescription "Indicate whether the Firm: Volunteers for or partners with any associations or initiatives addressing social issues" ;
+    skos:definition "Indicate whether the Firm: Volunteers for or partners with any associations or initiatives addressing social issues"@en ;
+    rdfs:comment "Indicate whether the Firm: Volunteers for or partners with any associations or initiatives addressing social issues"@en ;
+    org:hasIdentifier "GPQual_D43" ;
+    skos:notation "GPQual_D43" ;
+    cids:forOutcome :GPQual_C42 ;
+    skos:note "Answer: one of “Yes” (column I) or “No” (column J), plus a description (column K)."@en ;
+    skos:historyNote "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D43."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_D44
+    a cids:Indicator, skos:Concept ;
+    org:hasName "Seeks diverse speakers for Firm events" ;
+    skos:prefLabel "Seeks diverse speakers for Firm events"@en ;
+    rdfs:label "Seeks diverse speakers for Firm events"@en ;
+    cids:hasDescription "Indicate whether the Firm: Seeks diverse speakers for Firm events" ;
+    skos:definition "Indicate whether the Firm: Seeks diverse speakers for Firm events"@en ;
+    rdfs:comment "Indicate whether the Firm: Seeks diverse speakers for Firm events"@en ;
+    org:hasIdentifier "GPQual_D44" ;
+    skos:notation "GPQual_D44" ;
+    cids:forOutcome :GPQual_C42 ;
+    skos:note "Answer: one of “Yes” (column I) or “No” (column J), plus a description (column K)."@en ;
+    skos:historyNote "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell D44."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_C48
+    a cids:Indicator, skos:Concept ;
+    org:hasName "Please provide any additional information relevant to the Firm's DEI initiatives beyond the detail captured above." ;
+    skos:prefLabel "Please provide any additional information relevant to the Firm's DEI initiatives beyond the detail captured above."@en ;
+    rdfs:label "Please provide any additional information relevant to the Firm's DEI initiatives beyond the detail captured above."@en ;
+    cids:hasDescription "Please provide any additional information relevant to the Firm's DEI initiatives beyond the detail captured above." ;
+    skos:definition "Please provide any additional information relevant to the Firm's DEI initiatives beyond the detail captured above."@en ;
+    rdfs:comment "Please provide any additional information relevant to the Firm's DEI initiatives beyond the detail captured above."@en ;
+    org:hasIdentifier "GPQual_C48" ;
+    skos:notation "GPQual_C48" ;
+    cids:forOutcome :GPQual_C46 ;
+    skos:note "Answer: free text (cell C49)."@en ;
+    skos:historyNote "BDC DEI reporting template 34251, version of 2026-02-26, tab GP - Qualitative, cell C48."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:Portfolio_E9
+    a cids:Indicator, skos:Concept ;
+    org:hasName "Self-Reported Gender & Workplace Representation Metrics" ;
+    skos:prefLabel "Self-Reported Gender & Workplace Representation Metrics"@en ;
+    rdfs:label "Self-Reported Gender & Workplace Representation Metrics"@en ;
+    cids:hasDescription "Self-Reported Gender & Workplace Representation Metrics" ;
+    skos:definition "Self-Reported Gender & Workplace Representation Metrics"@en ;
+    rdfs:comment "Self-Reported Gender & Workplace Representation Metrics"@en ;
+    org:hasIdentifier "Portfolio_E9" ;
+    skos:notation "Portfolio_E9" ;
+    cids:forOutcome :Portfolio_General ;
+    skos:note "Answer, once per portfolio company (rows 11 to 146): one of “Yes”, “No” (column E)."@en ;
+    skos:historyNote "BDC DEI reporting template 34251, version of 2026-02-26, tab Portfolio - Diversity, cell E9."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:Portfolio_F9
+    a cids:Indicator, skos:Concept ;
+    org:hasName "Rationale for Non-Disclosure, if Applicable" ;
+    skos:prefLabel "Rationale for Non-Disclosure, if Applicable"@en ;
+    rdfs:label "Rationale for Non-Disclosure, if Applicable"@en ;
+    cids:hasDescription "Rationale for Non-Disclosure, if Applicable" ;
+    skos:definition "Rationale for Non-Disclosure, if Applicable"@en ;
+    rdfs:comment "Rationale for Non-Disclosure, if Applicable"@en ;
+    org:hasIdentifier "Portfolio_F9" ;
+    skos:notation "Portfolio_F9" ;
+    cids:forOutcome :Portfolio_General ;
+    skos:note "Answer, once per portfolio company (rows 11 to 146): one of “Data not requested”, “Data requested, no response from Company”, “Data requested, Company refused to comply”, “Exited company as of December 31” (column F)."@en ;
+    skos:historyNote "BDC DEI reporting template 34251, version of 2026-02-26, tab Portfolio - Diversity, cell F9."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:Portfolio_G9
+    a cids:Indicator, skos:Concept ;
+    org:hasName "What is the primary reason your company engages in DEI practices?" ;
+    skos:prefLabel "What is the primary reason your company engages in DEI practices?"@en ;
+    rdfs:label "What is the primary reason your company engages in DEI practices?"@en ;
+    cids:hasDescription "What is the primary reason your company engages in DEI practices?" ;
+    skos:definition "What is the primary reason your company engages in DEI practices?"@en ;
+    rdfs:comment "What is the primary reason your company engages in DEI practices?"@en ;
+    org:hasIdentifier "Portfolio_G9" ;
+    skos:notation "Portfolio_G9" ;
+    cids:forOutcome :Portfolio_General ;
+    skos:note "Answer, once per portfolio company (rows 11 to 146): one of “LP/Investor or other stakeholder expectations”, “Talent attraction and retention”, “Risk management”, “Competitive differentiation”, “Improved decision-making and innovation”, “N/A” (column G)."@en ;
+    skos:historyNote "BDC DEI reporting template 34251, version of 2026-02-26, tab Portfolio - Diversity, cell G9."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:Portfolio_H9
+    a cids:Indicator, skos:Concept ;
+    org:hasName "To what extent have adopting DEI practices had an impact on your company?" ;
+    skos:prefLabel "To what extent have adopting DEI practices had an impact on your company?"@en ;
+    rdfs:label "To what extent have adopting DEI practices had an impact on your company?"@en ;
+    cids:hasDescription "To what extent have adopting DEI practices had an impact on your company?\n\nPlease use a 1 to 5 scale where 1 means very negative impact, 3 means no impact/neutral impact, and 5 means very positive impact. “Impact” may include financial performance, talent attraction/retention, risk management, decision making and innovation, reporting, reputation, or investor relationships." ;
+    skos:definition "To what extent have adopting DEI practices had an impact on your company?\n\nPlease use a 1 to 5 scale where 1 means very negative impact, 3 means no impact/neutral impact, and 5 means very positive impact. “Impact” may include financial performance, talent attraction/retention, risk management, decision making and innovation, reporting, reputation, or investor relationships."@en ;
+    rdfs:comment "To what extent have adopting DEI practices had an impact on your company?\n\nPlease use a 1 to 5 scale where 1 means very negative impact, 3 means no impact/neutral impact, and 5 means very positive impact. “Impact” may include financial performance, talent attraction/retention, risk management, decision making and innovation, reporting, reputation, or investor relationships."@en ;
+    org:hasIdentifier "Portfolio_H9" ;
+    skos:notation "Portfolio_H9" ;
+    cids:forOutcome :Portfolio_General ;
+    skos:note "Answer, once per portfolio company (rows 11 to 146): a score from 1 to 5 (column H)."@en ;
+    skos:historyNote "BDC DEI reporting template 34251, version of 2026-02-26, tab Portfolio - Diversity, cell H9."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:Portfolio_I9
+    a cids:Indicator, skos:Concept ;
+    org:hasName "Code of Conduct or Anti-Discrimination Policy in place" ;
+    skos:prefLabel "Code of Conduct or Anti-Discrimination Policy in place"@en ;
+    rdfs:label "Code of Conduct or Anti-Discrimination Policy in place"@en ;
+    cids:hasDescription "Code of Conduct or Anti-Discrimination Policy in place" ;
+    skos:definition "Code of Conduct or Anti-Discrimination Policy in place"@en ;
+    rdfs:comment "Code of Conduct or Anti-Discrimination Policy in place"@en ;
+    org:hasIdentifier "Portfolio_I9" ;
+    skos:notation "Portfolio_I9" ;
+    cids:forOutcome :Portfolio_General ;
+    skos:note "Answer, once per portfolio company (rows 11 to 146): one of “Yes”, “No” (column I)."@en ;
+    skos:historyNote "BDC DEI reporting template 34251, version of 2026-02-26, tab Portfolio - Diversity, cell I9."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:Portfolio_J9
+    a cids:Indicator, skos:Concept ;
+    org:hasName "Diversity (DEI) Policies, Practices or Initiatives in place" ;
+    skos:prefLabel "Diversity (DEI) Policies, Practices or Initiatives in place"@en ;
+    rdfs:label "Diversity (DEI) Policies, Practices or Initiatives in place"@en ;
+    cids:hasDescription "Diversity (DEI) Policies, Practices or Initiatives in place" ;
+    skos:definition "Diversity (DEI) Policies, Practices or Initiatives in place"@en ;
+    rdfs:comment "Diversity (DEI) Policies, Practices or Initiatives in place"@en ;
+    org:hasIdentifier "Portfolio_J9" ;
+    skos:notation "Portfolio_J9" ;
+    cids:forOutcome :Portfolio_General ;
+    skos:note "Answer, once per portfolio company (rows 11 to 146): one of “Yes”, “No” (column J)."@en ;
+    skos:historyNote "BDC DEI reporting template 34251, version of 2026-02-26, tab Portfolio - Diversity, cell J9."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+cids:bdc
+    a cids:Organization ;
+    org:hasLegalName "Business Development Bank of Canada" .
