@@ -1,0 +1,201 @@
+<https://codelist.commonapproach.org/StaffGroups> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/vocommons/voaf#Vocabulary> .
+<https://codelist.commonapproach.org/StaffGroups> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
+<https://codelist.commonapproach.org/StaffGroups> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<https://codelist.commonapproach.org/StaffGroups> <http://www.w3.org/2002/07/owl#imports> <https://ontology.commonapproach.org/cids> .
+<https://codelist.commonapproach.org/StaffGroups> <http://purl.org/dc/terms/creator> <https://ontology.commonapproach.org/cids#ac> .
+<https://codelist.commonapproach.org/StaffGroups> <http://purl.org/dc/terms/date> "2026-12-09"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://codelist.commonapproach.org/StaffGroups> <http://www.w3.org/2002/07/owl#versionInfo> "1.0" .
+<https://codelist.commonapproach.org/StaffGroups> <http://www.w3.org/2004/02/skos/core#prefLabel> "Staff Groups"@en .
+<https://codelist.commonapproach.org/StaffGroups> <http://purl.org/dc/terms/title> "Staff Groups"@en .
+<https://codelist.commonapproach.org/StaffGroups> <http://purl.org/dc/terms/description> "A codelist vocabulary of the groups of people counted in fund and firm headcount reporting: stakeholder groups, general partner (GP) role groups and staff movement over the last 12 months."@en .
+<https://codelist.commonapproach.org/StaffGroups> <http://purl.org/dc/terms/source> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/StaffGroups> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/StaffGroups> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://www.bdc.ca/en/articles-tools/entrepreneur-toolkit/templates-business-guides/dei-reporting-template-canadian-gps> .
+<https://codelist.commonapproach.org/StaffGroups> <http://www.w3.org/2000/01/rdf-schema#comment> "Labels and role definitions are taken from the “Definitions” and “GP - Quantitative” tabs of the Business Development Bank of Canada (BDC) workbook 34251-diversity-equity-inclusion-reporting-template.xlsx (workbook last modified 2026-02-26), downloaded 2026-12-09 (sha256 39bc2f5b55b1bec2326c20f676022bd39a90b0cc9756867a4bfbbfaf22c59fd3). The template has no definitions for GP Owners, Investment Committee, Firm Employees or the two parent role groups. The definitions of Hires, Promotions and Departures are written by Common Approach."@en .
+<https://codelist.commonapproach.org/StaffGroups#GPOwners> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/StaffGroups#GPOwners> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Code> .
+<https://codelist.commonapproach.org/StaffGroups#GPOwners> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "GP Owners" .
+<https://codelist.commonapproach.org/StaffGroups#GPOwners> <http://www.w3.org/2004/02/skos/core#prefLabel> "GP Owners"@en .
+<https://codelist.commonapproach.org/StaffGroups#GPOwners> <http://www.w3.org/2004/02/skos/core#scopeNote> "Heading in the BDC DEI reporting template (tab GP - Quantitative, cell B17): Ownership of the General Partner (“GP”) (%)."@en .
+<https://codelist.commonapproach.org/StaffGroups#GPOwners> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "GPOwners" .
+<https://codelist.commonapproach.org/StaffGroups#GPOwners> <http://www.w3.org/2004/02/skos/core#notation> "GPOwners" .
+<https://codelist.commonapproach.org/StaffGroups#GPOwners> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/StaffGroups#GPOwners> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#ac> .
+<https://codelist.commonapproach.org/StaffGroups#GPOwners> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/StaffGroups> .
+<https://codelist.commonapproach.org/StaffGroups#GPOwners> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/StaffGroups> .
+<https://codelist.commonapproach.org/StaffGroups#GPOwners> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/StaffGroups> .
+<https://codelist.commonapproach.org/StaffGroups#InvestmentCommittee> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/StaffGroups#InvestmentCommittee> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Code> .
+<https://codelist.commonapproach.org/StaffGroups#InvestmentCommittee> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Investment Committee" .
+<https://codelist.commonapproach.org/StaffGroups#InvestmentCommittee> <http://www.w3.org/2004/02/skos/core#prefLabel> "Investment Committee"@en .
+<https://codelist.commonapproach.org/StaffGroups#InvestmentCommittee> <http://www.w3.org/2004/02/skos/core#scopeNote> "Heading in the BDC DEI reporting template (tab GP - Quantitative, cell B24): Investment Committee Composition (“IC”) (#)."@en .
+<https://codelist.commonapproach.org/StaffGroups#InvestmentCommittee> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "InvestmentCommittee" .
+<https://codelist.commonapproach.org/StaffGroups#InvestmentCommittee> <http://www.w3.org/2004/02/skos/core#notation> "InvestmentCommittee" .
+<https://codelist.commonapproach.org/StaffGroups#InvestmentCommittee> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/StaffGroups#InvestmentCommittee> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#ac> .
+<https://codelist.commonapproach.org/StaffGroups#InvestmentCommittee> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/StaffGroups> .
+<https://codelist.commonapproach.org/StaffGroups#InvestmentCommittee> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/StaffGroups> .
+<https://codelist.commonapproach.org/StaffGroups#InvestmentCommittee> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/StaffGroups> .
+<https://codelist.commonapproach.org/StaffGroups#FirmEmployees> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/StaffGroups#FirmEmployees> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Code> .
+<https://codelist.commonapproach.org/StaffGroups#FirmEmployees> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Firm Employees" .
+<https://codelist.commonapproach.org/StaffGroups#FirmEmployees> <http://www.w3.org/2004/02/skos/core#prefLabel> "Firm Employees"@en .
+<https://codelist.commonapproach.org/StaffGroups#FirmEmployees> <http://www.w3.org/2004/02/skos/core#scopeNote> "Heading in the BDC DEI reporting template (tab GP - Quantitative, cell B33): Total Firm Employees (#)."@en .
+<https://codelist.commonapproach.org/StaffGroups#FirmEmployees> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "FirmEmployees" .
+<https://codelist.commonapproach.org/StaffGroups#FirmEmployees> <http://www.w3.org/2004/02/skos/core#notation> "FirmEmployees" .
+<https://codelist.commonapproach.org/StaffGroups#FirmEmployees> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/StaffGroups#FirmEmployees> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#ac> .
+<https://codelist.commonapproach.org/StaffGroups#FirmEmployees> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/StaffGroups> .
+<https://codelist.commonapproach.org/StaffGroups#FirmEmployees> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/StaffGroups> .
+<https://codelist.commonapproach.org/StaffGroups#FirmEmployees> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/StaffGroups> .
+<https://codelist.commonapproach.org/StaffGroups#PortfolioCompanyEmployees> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/StaffGroups#PortfolioCompanyEmployees> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Code> .
+<https://codelist.commonapproach.org/StaffGroups#PortfolioCompanyEmployees> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Portfolio Company Employees" .
+<https://codelist.commonapproach.org/StaffGroups#PortfolioCompanyEmployees> <http://www.w3.org/2004/02/skos/core#prefLabel> "Portfolio Company Employees"@en .
+<https://codelist.commonapproach.org/StaffGroups#PortfolioCompanyEmployees> <https://ontology.commonapproach.org/cids#hasDescription> "Includes full-time, permanent staff and consultants/contractors." .
+<https://codelist.commonapproach.org/StaffGroups#PortfolioCompanyEmployees> <http://www.w3.org/2004/02/skos/core#definition> "Includes full-time, permanent staff and consultants/contractors."@en .
+<https://codelist.commonapproach.org/StaffGroups#PortfolioCompanyEmployees> <http://www.w3.org/2004/02/skos/core#scopeNote> "Headings in the BDC DEI reporting template: Total Employees (tab Definitions, cell B26) and # Total Employees (tab Portfolio - Diversity, cell R9)."@en .
+<https://codelist.commonapproach.org/StaffGroups#PortfolioCompanyEmployees> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "PortfolioCompanyEmployees" .
+<https://codelist.commonapproach.org/StaffGroups#PortfolioCompanyEmployees> <http://www.w3.org/2004/02/skos/core#notation> "PortfolioCompanyEmployees" .
+<https://codelist.commonapproach.org/StaffGroups#PortfolioCompanyEmployees> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/StaffGroups#PortfolioCompanyEmployees> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#ac> .
+<https://codelist.commonapproach.org/StaffGroups#PortfolioCompanyEmployees> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/StaffGroups> .
+<https://codelist.commonapproach.org/StaffGroups#PortfolioCompanyEmployees> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/StaffGroups> .
+<https://codelist.commonapproach.org/StaffGroups#PortfolioCompanyEmployees> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/StaffGroups> .
+<https://codelist.commonapproach.org/StaffGroups#GPInvestmentProfessionals> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/StaffGroups#GPInvestmentProfessionals> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Code> .
+<https://codelist.commonapproach.org/StaffGroups#GPInvestmentProfessionals> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "(GP) Investment Professionals" .
+<https://codelist.commonapproach.org/StaffGroups#GPInvestmentProfessionals> <http://www.w3.org/2004/02/skos/core#prefLabel> "(GP) Investment Professionals"@en .
+<https://codelist.commonapproach.org/StaffGroups#GPInvestmentProfessionals> <http://www.w3.org/2004/02/skos/core#scopeNote> "Heading in the BDC DEI reporting template (tab Definitions, cell B14): (GP) Investment Professionals."@en .
+<https://codelist.commonapproach.org/StaffGroups#GPInvestmentProfessionals> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "GPInvestmentProfessionals" .
+<https://codelist.commonapproach.org/StaffGroups#GPInvestmentProfessionals> <http://www.w3.org/2004/02/skos/core#notation> "GPInvestmentProfessionals" .
+<https://codelist.commonapproach.org/StaffGroups#GPInvestmentProfessionals> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/StaffGroups#GPInvestmentProfessionals> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#ac> .
+<https://codelist.commonapproach.org/StaffGroups#GPInvestmentProfessionals> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/StaffGroups> .
+<https://codelist.commonapproach.org/StaffGroups#GPInvestmentProfessionals> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/StaffGroups> .
+<https://codelist.commonapproach.org/StaffGroups#GPInvestmentProfessionals> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/StaffGroups> .
+<https://codelist.commonapproach.org/StaffGroups#FirmInvestmentLeadership> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/StaffGroups#FirmInvestmentLeadership> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Code> .
+<https://codelist.commonapproach.org/StaffGroups#FirmInvestmentLeadership> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Firm and Investment Leadership (Partners and C-Level Executives)" .
+<https://codelist.commonapproach.org/StaffGroups#FirmInvestmentLeadership> <http://www.w3.org/2004/02/skos/core#prefLabel> "Firm and Investment Leadership (Partners and C-Level Executives)"@en .
+<https://codelist.commonapproach.org/StaffGroups#FirmInvestmentLeadership> <https://ontology.commonapproach.org/cids#hasDescription> "For example, CEO, President, Managing Partners, Partners and Managing Directors with primary responsibility for overall leadership of the management company and oversight of the investment team, sometimes defined as the Executive Committee. May or may not be directly involved in sourcing, evaluating, executing, and managing deals. Typically responsible for final deal decisions, including exits. Typically participates in any carried interest earned from exited deals and/or profits of the management company. Does not include Operations Leadership (defined below)." .
+<https://codelist.commonapproach.org/StaffGroups#FirmInvestmentLeadership> <http://www.w3.org/2004/02/skos/core#definition> "For example, CEO, President, Managing Partners, Partners and Managing Directors with primary responsibility for overall leadership of the management company and oversight of the investment team, sometimes defined as the Executive Committee. May or may not be directly involved in sourcing, evaluating, executing, and managing deals. Typically responsible for final deal decisions, including exits. Typically participates in any carried interest earned from exited deals and/or profits of the management company. Does not include Operations Leadership (defined below)."@en .
+<https://codelist.commonapproach.org/StaffGroups#FirmInvestmentLeadership> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "FirmInvestmentLeadership" .
+<https://codelist.commonapproach.org/StaffGroups#FirmInvestmentLeadership> <http://www.w3.org/2004/02/skos/core#notation> "FirmInvestmentLeadership" .
+<https://codelist.commonapproach.org/StaffGroups#FirmInvestmentLeadership> <http://www.w3.org/2004/02/skos/core#broader> <https://codelist.commonapproach.org/StaffGroups#GPInvestmentProfessionals> .
+<https://codelist.commonapproach.org/StaffGroups#FirmInvestmentLeadership> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/StaffGroups#FirmInvestmentLeadership> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#ac> .
+<https://codelist.commonapproach.org/StaffGroups#FirmInvestmentLeadership> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/StaffGroups> .
+<https://codelist.commonapproach.org/StaffGroups#FirmInvestmentLeadership> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/StaffGroups> .
+<https://codelist.commonapproach.org/StaffGroups#FirmInvestmentLeadership> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/StaffGroups> .
+<https://codelist.commonapproach.org/StaffGroups#SeniorInvestmentProfessionals> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/StaffGroups#SeniorInvestmentProfessionals> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Code> .
+<https://codelist.commonapproach.org/StaffGroups#SeniorInvestmentProfessionals> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Senior Investment Professionals" .
+<https://codelist.commonapproach.org/StaffGroups#SeniorInvestmentProfessionals> <http://www.w3.org/2004/02/skos/core#prefLabel> "Senior Investment Professionals"@en .
+<https://codelist.commonapproach.org/StaffGroups#SeniorInvestmentProfessionals> <https://ontology.commonapproach.org/cids#hasDescription> "Investment professionals who serve in a decision-making capacity but are not part of firm leadership, e.g., may include Managing Directors, Senior Directors, Directors with a meaningful role in sourcing, recommending and leading investments and contributing to firm investment decision-making. May include dedicated portfolio company Operating Partners that work closely alongside deal professionals in managing investments." .
+<https://codelist.commonapproach.org/StaffGroups#SeniorInvestmentProfessionals> <http://www.w3.org/2004/02/skos/core#definition> "Investment professionals who serve in a decision-making capacity but are not part of firm leadership, e.g., may include Managing Directors, Senior Directors, Directors with a meaningful role in sourcing, recommending and leading investments and contributing to firm investment decision-making. May include dedicated portfolio company Operating Partners that work closely alongside deal professionals in managing investments."@en .
+<https://codelist.commonapproach.org/StaffGroups#SeniorInvestmentProfessionals> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "SeniorInvestmentProfessionals" .
+<https://codelist.commonapproach.org/StaffGroups#SeniorInvestmentProfessionals> <http://www.w3.org/2004/02/skos/core#notation> "SeniorInvestmentProfessionals" .
+<https://codelist.commonapproach.org/StaffGroups#SeniorInvestmentProfessionals> <http://www.w3.org/2004/02/skos/core#broader> <https://codelist.commonapproach.org/StaffGroups#GPInvestmentProfessionals> .
+<https://codelist.commonapproach.org/StaffGroups#SeniorInvestmentProfessionals> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/StaffGroups#SeniorInvestmentProfessionals> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#ac> .
+<https://codelist.commonapproach.org/StaffGroups#SeniorInvestmentProfessionals> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/StaffGroups> .
+<https://codelist.commonapproach.org/StaffGroups#SeniorInvestmentProfessionals> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/StaffGroups> .
+<https://codelist.commonapproach.org/StaffGroups#SeniorInvestmentProfessionals> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/StaffGroups> .
+<https://codelist.commonapproach.org/StaffGroups#OtherInvestmentProfessionals> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/StaffGroups#OtherInvestmentProfessionals> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Code> .
+<https://codelist.commonapproach.org/StaffGroups#OtherInvestmentProfessionals> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Other Investment Professionals" .
+<https://codelist.commonapproach.org/StaffGroups#OtherInvestmentProfessionals> <http://www.w3.org/2004/02/skos/core#prefLabel> "Other Investment Professionals"@en .
+<https://codelist.commonapproach.org/StaffGroups#OtherInvestmentProfessionals> <https://ontology.commonapproach.org/cids#hasDescription> "For example, Principals, Vice Presidents, Associates, Analysts. Primarily responsible for sourcing, evaluating, executing, managing and supporting deals. May or may not participate in carried interest earned from exited deals and/or profits of the management company." .
+<https://codelist.commonapproach.org/StaffGroups#OtherInvestmentProfessionals> <http://www.w3.org/2004/02/skos/core#definition> "For example, Principals, Vice Presidents, Associates, Analysts. Primarily responsible for sourcing, evaluating, executing, managing and supporting deals. May or may not participate in carried interest earned from exited deals and/or profits of the management company."@en .
+<https://codelist.commonapproach.org/StaffGroups#OtherInvestmentProfessionals> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "OtherInvestmentProfessionals" .
+<https://codelist.commonapproach.org/StaffGroups#OtherInvestmentProfessionals> <http://www.w3.org/2004/02/skos/core#notation> "OtherInvestmentProfessionals" .
+<https://codelist.commonapproach.org/StaffGroups#OtherInvestmentProfessionals> <http://www.w3.org/2004/02/skos/core#broader> <https://codelist.commonapproach.org/StaffGroups#GPInvestmentProfessionals> .
+<https://codelist.commonapproach.org/StaffGroups#OtherInvestmentProfessionals> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/StaffGroups#OtherInvestmentProfessionals> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#ac> .
+<https://codelist.commonapproach.org/StaffGroups#OtherInvestmentProfessionals> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/StaffGroups> .
+<https://codelist.commonapproach.org/StaffGroups#OtherInvestmentProfessionals> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/StaffGroups> .
+<https://codelist.commonapproach.org/StaffGroups#OtherInvestmentProfessionals> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/StaffGroups> .
+<https://codelist.commonapproach.org/StaffGroups#GPNonInvestmentProfessionals> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/StaffGroups#GPNonInvestmentProfessionals> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Code> .
+<https://codelist.commonapproach.org/StaffGroups#GPNonInvestmentProfessionals> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "(GP) Non-Investment Professionals" .
+<https://codelist.commonapproach.org/StaffGroups#GPNonInvestmentProfessionals> <http://www.w3.org/2004/02/skos/core#prefLabel> "(GP) Non-Investment Professionals"@en .
+<https://codelist.commonapproach.org/StaffGroups#GPNonInvestmentProfessionals> <http://www.w3.org/2004/02/skos/core#scopeNote> "Heading in the BDC DEI reporting template (tab Definitions, cell B18): (GP) Non-Investment Professionals."@en .
+<https://codelist.commonapproach.org/StaffGroups#GPNonInvestmentProfessionals> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "GPNonInvestmentProfessionals" .
+<https://codelist.commonapproach.org/StaffGroups#GPNonInvestmentProfessionals> <http://www.w3.org/2004/02/skos/core#notation> "GPNonInvestmentProfessionals" .
+<https://codelist.commonapproach.org/StaffGroups#GPNonInvestmentProfessionals> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/StaffGroups#GPNonInvestmentProfessionals> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#ac> .
+<https://codelist.commonapproach.org/StaffGroups#GPNonInvestmentProfessionals> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/StaffGroups> .
+<https://codelist.commonapproach.org/StaffGroups#GPNonInvestmentProfessionals> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/StaffGroups> .
+<https://codelist.commonapproach.org/StaffGroups#GPNonInvestmentProfessionals> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/StaffGroups> .
+<https://codelist.commonapproach.org/StaffGroups#OperationsAdministrationLeadership> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/StaffGroups#OperationsAdministrationLeadership> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Code> .
+<https://codelist.commonapproach.org/StaffGroups#OperationsAdministrationLeadership> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Operations and Administration Leadership (Partners and C-Level Executives)" .
+<https://codelist.commonapproach.org/StaffGroups#OperationsAdministrationLeadership> <http://www.w3.org/2004/02/skos/core#prefLabel> "Operations and Administration Leadership (Partners and C-Level Executives)"@en .
+<https://codelist.commonapproach.org/StaffGroups#OperationsAdministrationLeadership> <https://ontology.commonapproach.org/cids#hasDescription> "For example, CFO, COO, CAO, CCO, General Counsel, CHRO, IR Partner, Managing Directors or partners on a non-investment team. Primarily responsible for leadership of the finance, marketing, investor relations, legal, and administrative teams (and any other unit detailed below). May or may not have input on final investment decisions (typically operational improvements). Typically participates in any carried interest earned from exited deals. May or may not participate in any profits of the management company." .
+<https://codelist.commonapproach.org/StaffGroups#OperationsAdministrationLeadership> <http://www.w3.org/2004/02/skos/core#definition> "For example, CFO, COO, CAO, CCO, General Counsel, CHRO, IR Partner, Managing Directors or partners on a non-investment team. Primarily responsible for leadership of the finance, marketing, investor relations, legal, and administrative teams (and any other unit detailed below). May or may not have input on final investment decisions (typically operational improvements). Typically participates in any carried interest earned from exited deals. May or may not participate in any profits of the management company."@en .
+<https://codelist.commonapproach.org/StaffGroups#OperationsAdministrationLeadership> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "OperationsAdministrationLeadership" .
+<https://codelist.commonapproach.org/StaffGroups#OperationsAdministrationLeadership> <http://www.w3.org/2004/02/skos/core#notation> "OperationsAdministrationLeadership" .
+<https://codelist.commonapproach.org/StaffGroups#OperationsAdministrationLeadership> <http://www.w3.org/2004/02/skos/core#broader> <https://codelist.commonapproach.org/StaffGroups#GPNonInvestmentProfessionals> .
+<https://codelist.commonapproach.org/StaffGroups#OperationsAdministrationLeadership> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/StaffGroups#OperationsAdministrationLeadership> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#ac> .
+<https://codelist.commonapproach.org/StaffGroups#OperationsAdministrationLeadership> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/StaffGroups> .
+<https://codelist.commonapproach.org/StaffGroups#OperationsAdministrationLeadership> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/StaffGroups> .
+<https://codelist.commonapproach.org/StaffGroups#OperationsAdministrationLeadership> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/StaffGroups> .
+<https://codelist.commonapproach.org/StaffGroups#OtherOperationsAdministrativeProfessionals> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/StaffGroups#OtherOperationsAdministrativeProfessionals> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Code> .
+<https://codelist.commonapproach.org/StaffGroups#OtherOperationsAdministrativeProfessionals> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Other Operations and Administrative Professionals" .
+<https://codelist.commonapproach.org/StaffGroups#OtherOperationsAdministrativeProfessionals> <http://www.w3.org/2004/02/skos/core#prefLabel> "Other Operations and Administrative Professionals"@en .
+<https://codelist.commonapproach.org/StaffGroups#OtherOperationsAdministrativeProfessionals> <http://www.w3.org/2004/02/skos/core#altLabel> "Other Operations and Administration Professionals"@en .
+<https://codelist.commonapproach.org/StaffGroups#OtherOperationsAdministrativeProfessionals> <https://ontology.commonapproach.org/cids#hasDescription> "Operating Professionals / Entrepreneurs in Residence, Marketing / Investor Relations / Communications, Financial / Accounting, Legal / Compliance, Administrative, Other Operations / Administration Team Members" .
+<https://codelist.commonapproach.org/StaffGroups#OtherOperationsAdministrativeProfessionals> <http://www.w3.org/2004/02/skos/core#definition> "Operating Professionals / Entrepreneurs in Residence, Marketing / Investor Relations / Communications, Financial / Accounting, Legal / Compliance, Administrative, Other Operations / Administration Team Members"@en .
+<https://codelist.commonapproach.org/StaffGroups#OtherOperationsAdministrativeProfessionals> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "OtherOperationsAdministrativeProfessionals" .
+<https://codelist.commonapproach.org/StaffGroups#OtherOperationsAdministrativeProfessionals> <http://www.w3.org/2004/02/skos/core#notation> "OtherOperationsAdministrativeProfessionals" .
+<https://codelist.commonapproach.org/StaffGroups#OtherOperationsAdministrativeProfessionals> <http://www.w3.org/2004/02/skos/core#broader> <https://codelist.commonapproach.org/StaffGroups#GPNonInvestmentProfessionals> .
+<https://codelist.commonapproach.org/StaffGroups#OtherOperationsAdministrativeProfessionals> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/StaffGroups#OtherOperationsAdministrativeProfessionals> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#ac> .
+<https://codelist.commonapproach.org/StaffGroups#OtherOperationsAdministrativeProfessionals> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/StaffGroups> .
+<https://codelist.commonapproach.org/StaffGroups#OtherOperationsAdministrativeProfessionals> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/StaffGroups> .
+<https://codelist.commonapproach.org/StaffGroups#OtherOperationsAdministrativeProfessionals> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/StaffGroups> .
+<https://codelist.commonapproach.org/StaffGroups#Hires> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/StaffGroups#Hires> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Code> .
+<https://codelist.commonapproach.org/StaffGroups#Hires> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Hires" .
+<https://codelist.commonapproach.org/StaffGroups#Hires> <http://www.w3.org/2004/02/skos/core#prefLabel> "Hires"@en .
+<https://codelist.commonapproach.org/StaffGroups#Hires> <https://ontology.commonapproach.org/cids#hasDescription> "People who joined the firm in the 12 months to period end." .
+<https://codelist.commonapproach.org/StaffGroups#Hires> <http://www.w3.org/2004/02/skos/core#definition> "People who joined the firm in the 12 months to period end."@en .
+<https://codelist.commonapproach.org/StaffGroups#Hires> <http://www.w3.org/2004/02/skos/core#scopeNote> "Row heading in the BDC DEI reporting template (tab GP - Quantitative, cell B69): Staff Movement (last 12 months)."@en .
+<https://codelist.commonapproach.org/StaffGroups#Hires> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "Hires" .
+<https://codelist.commonapproach.org/StaffGroups#Hires> <http://www.w3.org/2004/02/skos/core#notation> "Hires" .
+<https://codelist.commonapproach.org/StaffGroups#Hires> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/StaffGroups#Hires> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#ac> .
+<https://codelist.commonapproach.org/StaffGroups#Hires> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/StaffGroups> .
+<https://codelist.commonapproach.org/StaffGroups#Hires> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/StaffGroups> .
+<https://codelist.commonapproach.org/StaffGroups#Hires> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/StaffGroups> .
+<https://codelist.commonapproach.org/StaffGroups#Promotions> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/StaffGroups#Promotions> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Code> .
+<https://codelist.commonapproach.org/StaffGroups#Promotions> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Promotions" .
+<https://codelist.commonapproach.org/StaffGroups#Promotions> <http://www.w3.org/2004/02/skos/core#prefLabel> "Promotions"@en .
+<https://codelist.commonapproach.org/StaffGroups#Promotions> <https://ontology.commonapproach.org/cids#hasDescription> "People promoted within the firm in the 12 months to period end." .
+<https://codelist.commonapproach.org/StaffGroups#Promotions> <http://www.w3.org/2004/02/skos/core#definition> "People promoted within the firm in the 12 months to period end."@en .
+<https://codelist.commonapproach.org/StaffGroups#Promotions> <http://www.w3.org/2004/02/skos/core#scopeNote> "Row heading in the BDC DEI reporting template (tab GP - Quantitative, cell B69): Staff Movement (last 12 months)."@en .
+<https://codelist.commonapproach.org/StaffGroups#Promotions> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "Promotions" .
+<https://codelist.commonapproach.org/StaffGroups#Promotions> <http://www.w3.org/2004/02/skos/core#notation> "Promotions" .
+<https://codelist.commonapproach.org/StaffGroups#Promotions> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/StaffGroups#Promotions> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#ac> .
+<https://codelist.commonapproach.org/StaffGroups#Promotions> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/StaffGroups> .
+<https://codelist.commonapproach.org/StaffGroups#Promotions> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/StaffGroups> .
+<https://codelist.commonapproach.org/StaffGroups#Promotions> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/StaffGroups> .
+<https://codelist.commonapproach.org/StaffGroups#Departures> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/StaffGroups#Departures> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Code> .
+<https://codelist.commonapproach.org/StaffGroups#Departures> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Departures" .
+<https://codelist.commonapproach.org/StaffGroups#Departures> <http://www.w3.org/2004/02/skos/core#prefLabel> "Departures"@en .
+<https://codelist.commonapproach.org/StaffGroups#Departures> <https://ontology.commonapproach.org/cids#hasDescription> "People who left the firm in the 12 months to period end." .
+<https://codelist.commonapproach.org/StaffGroups#Departures> <http://www.w3.org/2004/02/skos/core#definition> "People who left the firm in the 12 months to period end."@en .
+<https://codelist.commonapproach.org/StaffGroups#Departures> <http://www.w3.org/2004/02/skos/core#scopeNote> "Row heading in the BDC DEI reporting template (tab GP - Quantitative, cell B69): Staff Movement (last 12 months)."@en .
+<https://codelist.commonapproach.org/StaffGroups#Departures> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "Departures" .
+<https://codelist.commonapproach.org/StaffGroups#Departures> <http://www.w3.org/2004/02/skos/core#notation> "Departures" .
+<https://codelist.commonapproach.org/StaffGroups#Departures> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/StaffGroups#Departures> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#ac> .
+<https://codelist.commonapproach.org/StaffGroups#Departures> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/StaffGroups> .
+<https://codelist.commonapproach.org/StaffGroups#Departures> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/StaffGroups> .
+<https://codelist.commonapproach.org/StaffGroups#Departures> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/StaffGroups> .

@@ -106,6 +106,7 @@ $codelists = [
   'SDGImpacts' => 'The United Nations Sustainable Development Goals (SDGs).',
   'SELI-GLI' => 'The Social Equity and Gender-Lens Investment Assessment (SELI-GLI) questionnaire for use by Canada\'s Social Finance Fund.',
   'SELI-GLI-SFI' => 'The Funder-specific version of the Social Equity and Gender-Lens Investment Assessment (SELI-GLI) questionnaire for use by Canada\'s Social Finance Fund.',  
+  'StaffGroups' => 'A list of the groups of people counted in fund and firm headcount reporting: stakeholder groups, general partner (GP) role groups and staff movement.',
   'StatsCanSector' => 'A list of economic sectors defined by Statistics Canada.' ,
   'UnitsOfMeasureList' => 'A list of units of measure for with the Common Impact Data Standard (CIDS).',
 ];
