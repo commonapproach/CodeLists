@@ -1,0 +1,23 @@
+<https://codelist.commonapproach.org/BDCPopulationServedCrosswalk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/vocommons/voaf#Vocabulary> .
+<https://codelist.commonapproach.org/BDCPopulationServedCrosswalk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
+<https://codelist.commonapproach.org/BDCPopulationServedCrosswalk> <http://purl.org/dc/terms/creator> <https://ontology.commonapproach.org/cids#ac> .
+<https://codelist.commonapproach.org/BDCPopulationServedCrosswalk> <http://purl.org/dc/terms/date> "2026-12-09"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://codelist.commonapproach.org/BDCPopulationServedCrosswalk> <http://www.w3.org/2002/07/owl#versionInfo> "0.1 (draft)" .
+<https://codelist.commonapproach.org/BDCPopulationServedCrosswalk> <http://purl.org/dc/terms/title> "BDC Demographic Categories to PopulationServed Crosswalk (draft)"@en .
+<https://codelist.commonapproach.org/BDCPopulationServedCrosswalk> <http://purl.org/dc/terms/description> "A crosswalk linking the Business Development Bank of Canada (BDC) demographic categories to the PopulationServed codelist with SKOS mapping properties."@en .
+<https://codelist.commonapproach.org/BDCPopulationServedCrosswalk> <http://www.w3.org/2004/02/skos/core#note> "Draft: this crosswalk has not yet been confirmed by BDC and the Social Finance Fund (SFF). Until it is, values converted with it should be marked as derived."@en .
+<https://codelist.commonapproach.org/BDCPopulationServedCrosswalk> <http://www.w3.org/2000/01/rdf-schema#comment> "Read “A skos:narrowMatch B” as “B is narrower than A”. Conversion rules that SKOS cannot express, such as summing ps6, ps7 and ps8 into Indigenous Peoples, are kept in the BDC mapping specification. Veterans, Man and the two not-collected categories have no PopulationServed equivalent and are not linked."@en .
+<https://codelist.commonapproach.org/BDCPopulationServedCrosswalk> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://codelist.commonapproach.org/BDCDemographicCategories> .
+<https://codelist.commonapproach.org/BDCPopulationServedCrosswalk> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://codelist.commonapproach.org/PopulationServed> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Women> <http://www.w3.org/2004/02/skos/core#exactMatch> <https://codelist.commonapproach.org/PopulationServed#ps22> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Black> <http://www.w3.org/2004/02/skos/core#exactMatch> <https://codelist.commonapproach.org/PopulationServed#ps5> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#RacializedExclBlack> <http://www.w3.org/2004/02/skos/core#exactMatch> <https://codelist.commonapproach.org/PopulationServed#ps9> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#IndigenousPeoples> <http://www.w3.org/2004/02/skos/core#narrowMatch> <https://codelist.commonapproach.org/PopulationServed#ps6> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#IndigenousPeoples> <http://www.w3.org/2004/02/skos/core#narrowMatch> <https://codelist.commonapproach.org/PopulationServed#ps7> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#IndigenousPeoples> <http://www.w3.org/2004/02/skos/core#narrowMatch> <https://codelist.commonapproach.org/PopulationServed#ps8> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#IndigenousPeoples> <http://www.w3.org/2004/02/skos/core#narrowMatch> <https://codelist.commonapproach.org/PopulationServed#ps26> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Nonbinary> <http://www.w3.org/2004/02/skos/core#narrowMatch> <https://codelist.commonapproach.org/PopulationServed#ps2> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Nonbinary> <http://www.w3.org/2004/02/skos/core#narrowMatch> <https://codelist.commonapproach.org/PopulationServed#ps3> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Nonbinary> <http://www.w3.org/2004/02/skos/core#narrowMatch> <https://codelist.commonapproach.org/PopulationServed#ps4> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#LGBTQ2Plus> <http://www.w3.org/2004/02/skos/core#closeMatch> <https://codelist.commonapproach.org/PopulationServed#ps1> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#PersonsWithDisabilities> <http://www.w3.org/2004/02/skos/core#closeMatch> <https://codelist.commonapproach.org/PopulationServed#ps27> .
