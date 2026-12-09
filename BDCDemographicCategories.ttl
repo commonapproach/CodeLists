@@ -1,0 +1,200 @@
+@base <https://codelist.commonapproach.org/BDCDemographicCategories> .
+@prefix : <#> .
+
+@prefix cids: <https://ontology.commonapproach.org/cids#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix org: <http://ontology.eil.utoronto.ca/tove/organization#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix voaf: <http://purl.org/vocommons/voaf#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<>
+    a voaf:Vocabulary, owl:Ontology, skos:ConceptScheme ;
+    owl:imports <https://ontology.commonapproach.org/cids> ;
+
+    dcterms:creator cids:ac ;
+    dcterms:date "2026-12-09"^^xsd:date ;
+    owl:versionInfo "1.0" ;
+
+    skos:prefLabel "BDC Demographic Categories"@en ;
+    dcterms:title "BDC Demographic Categories"@en ;
+    dcterms:description "A codelist vocabulary of the demographic categories used in the Business Development Bank of Canada (BDC) diversity, equity and inclusion (DEI) reporting template."@en ;
+    dcterms:source <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+    rdfs:seeAlso <https://www.bdc.ca/en/articles-tools/entrepreneur-toolkit/templates-business-guides/dei-reporting-template-canadian-gps> ;
+    rdfs:comment "Labels follow the column headers on the “Portfolio - Diversity” tab (row 9, without the leading “#”) and, for Man, Nonbinary and the two not-collected categories, the “Definitions” tab. Definitions are from the “Definitions” tab (cells C5 to C24). Source: BDC workbook 34251-diversity-equity-inclusion-reporting-template.xlsx (workbook last modified 2026-02-26), downloaded 2026-12-09 (sha256 39bc2f5b55b1bec2326c20f676022bd39a90b0cc9756867a4bfbbfaf22c59fd3)."@en .
+
+:RacializedExclBlack
+    a skos:Concept, cids:Code ;
+    org:hasName "Racialized Groups excl. Black" ;
+    skos:prefLabel "Racialized Groups excl. Black"@en ;
+    cids:hasDescription "Persons, other than Aboriginal peoples, who are non-Caucasian in race or non-white in color. This consists mainly of the following groups: Arab, Chinese, Filipino, Japanese, Korean, Latin American, South Asian, Southeast Asian, West Asian.\n\nTo maintain accuracy and prevent overlap, individuals who identify as Black are reported in a distinct category rather than within “Racialized Group.” This approach ensures reliable data for each group and supports meaningful insights for equity and inclusion initiatives." ;
+    skos:definition "Persons, other than Aboriginal peoples, who are non-Caucasian in race or non-white in color. This consists mainly of the following groups: Arab, Chinese, Filipino, Japanese, Korean, Latin American, South Asian, Southeast Asian, West Asian.\n\nTo maintain accuracy and prevent overlap, individuals who identify as Black are reported in a distinct category rather than within “Racialized Group.” This approach ensures reliable data for each group and supports meaningful insights for equity and inclusion initiatives."@en ;
+    org:hasIdentifier "RacializedExclBlack" ;
+    skos:notation "RacializedExclBlack" ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:Black
+    a skos:Concept, cids:Code ;
+    org:hasName "Black" ;
+    skos:prefLabel "Black"@en ;
+    cids:hasDescription "Refers to the Black populations in Canada, notably the following four groups: (1) Canadian-born individuals descending from historic Black communities, (2) Canadian-born individuals who are the descendants of contemporary Black immigrants, (3) Caribbean-born individuals and (4) African-born individuals. The term “Black population” recognizes the plurality of the ethnicities, nationalities and geographic groups that the race-based concept of “Black” encompasses." ;
+    skos:definition "Refers to the Black populations in Canada, notably the following four groups: (1) Canadian-born individuals descending from historic Black communities, (2) Canadian-born individuals who are the descendants of contemporary Black immigrants, (3) Caribbean-born individuals and (4) African-born individuals. The term “Black population” recognizes the plurality of the ethnicities, nationalities and geographic groups that the race-based concept of “Black” encompasses."@en ;
+    org:hasIdentifier "Black" ;
+    skos:notation "Black" ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:IndigenousPeoples
+    a skos:Concept, cids:Code ;
+    org:hasName "Indigenous Peoples" ;
+    skos:prefLabel "Indigenous Peoples"@en ;
+    cids:hasDescription "First Nations, Métis, and Inuit." ;
+    skos:definition "First Nations, Métis, and Inuit."@en ;
+    org:hasIdentifier "IndigenousPeoples" ;
+    skos:notation "IndigenousPeoples" ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:RaceNotCollected
+    a skos:Concept, cids:Code ;
+    org:hasName "Information Not Collected / Prefer Not to Provide (race)" ;
+    skos:prefLabel "Information Not Collected / Prefer Not to Provide (race)"@en ;
+    cids:hasDescription "Information on racial identity has not been collected or individuals have elected not to provide." ;
+    skos:definition "Information on racial identity has not been collected or individuals have elected not to provide."@en ;
+    org:hasIdentifier "RaceNotCollected" ;
+    skos:notation "RaceNotCollected" ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:Women
+    a skos:Concept, cids:Code ;
+    org:hasName "Women" ;
+    skos:prefLabel "Women"@en ;
+    skos:altLabel "Woman"@en ;
+    cids:hasDescription "An individual self-identifying as a woman, not exclusively cisgender individuals." ;
+    skos:definition "An individual self-identifying as a woman, not exclusively cisgender individuals."@en ;
+    org:hasIdentifier "Women" ;
+    skos:notation "Women" ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:Man
+    a skos:Concept, cids:Code ;
+    org:hasName "Man" ;
+    skos:prefLabel "Man"@en ;
+    cids:hasDescription "An individual self-identifying as a man, not exclusively cisgender individuals." ;
+    skos:definition "An individual self-identifying as a man, not exclusively cisgender individuals."@en ;
+    org:hasIdentifier "Man" ;
+    skos:notation "Man" ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:Nonbinary
+    a skos:Concept, cids:Code ;
+    org:hasName "Nonbinary" ;
+    skos:prefLabel "Nonbinary"@en ;
+    cids:hasDescription "Relating to or being a person who identifies with or expresses a gender identity that is neither entirely male nor entirely female." ;
+    skos:definition "Relating to or being a person who identifies with or expresses a gender identity that is neither entirely male nor entirely female."@en ;
+    org:hasIdentifier "Nonbinary" ;
+    skos:notation "Nonbinary" ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GenderNotCollected
+    a skos:Concept, cids:Code ;
+    org:hasName "Information Not Collected / Prefer Not to Provide (gender)" ;
+    skos:prefLabel "Information Not Collected / Prefer Not to Provide (gender)"@en ;
+    cids:hasDescription "Information on gender identity has not been collected or individuals have elected not to provide." ;
+    skos:definition "Information on gender identity has not been collected or individuals have elected not to provide."@en ;
+    org:hasIdentifier "GenderNotCollected" ;
+    skos:notation "GenderNotCollected" ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:LGBTQ2Plus
+    a skos:Concept, cids:Code ;
+    org:hasName "LGBTQ2+" ;
+    skos:prefLabel "LGBTQ2+"@en ;
+    cids:hasDescription "A person who identifies as a member of the LGBTQ2+ community." ;
+    skos:definition "A person who identifies as a member of the LGBTQ2+ community."@en ;
+    org:hasIdentifier "LGBTQ2Plus" ;
+    skos:notation "LGBTQ2Plus" ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:Veterans
+    a skos:Concept, cids:Code ;
+    org:hasName "Veterans" ;
+    skos:prefLabel "Veterans"@en ;
+    skos:altLabel "Veteran Status"@en ;
+    cids:hasDescription "A person who has been honorably discharged following service in any branch of the military." ;
+    skos:definition "A person who has been honorably discharged following service in any branch of the military."@en ;
+    org:hasIdentifier "Veterans" ;
+    skos:notation "Veterans" ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:PersonsWithDisabilities
+    a skos:Concept, cids:Code ;
+    org:hasName "Persons with disabilities" ;
+    skos:prefLabel "Persons with disabilities"@en ;
+    cids:hasDescription "A person with long-term physical, mental, intellectual or sensory impairment(s) which in interaction with various barriers may hinder their full and effective participation in society on an equal basis with others." ;
+    skos:definition "A person with long-term physical, mental, intellectual or sensory impairment(s) which in interaction with various barriers may hinder their full and effective participation in society on an equal basis with others."@en ;
+    org:hasIdentifier "PersonsWithDisabilities" ;
+    skos:notation "PersonsWithDisabilities" ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+cids:bdc
+    a cids:Organization ;
+    org:hasLegalName "Business Development Bank of Canada" .

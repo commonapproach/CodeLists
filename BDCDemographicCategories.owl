@@ -1,0 +1,204 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:org="http://ontology.eil.utoronto.ca/tove/organization#"
+    xmlns="https://codelist.commonapproach.org/BDCDemographicCategories#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:prov="http://www.w3.org/ns/prov#"
+    xmlns:cids="https://ontology.commonapproach.org/cids#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:voaf="http://purl.org/vocommons/voaf#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="#Man">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <skos:notation>Man</skos:notation>
+    <org:hasIdentifier>Man</org:hasIdentifier>
+    <skos:definition xml:lang="en">An individual self-identifying as a man, not exclusively cisgender individuals.</skos:definition>
+    <cids:hasDescription>An individual self-identifying as a man, not exclusively cisgender individuals.</cids:hasDescription>
+    <skos:prefLabel xml:lang="en">Man</skos:prefLabel>
+    <org:hasName>Man</org:hasName>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Code"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="">
+    <rdfs:comment xml:lang="en">Labels follow the column headers on the “Portfolio - Diversity” tab (row 9, without the leading “#”) and, for Man, Nonbinary and the two not-collected categories, the “Definitions” tab. Definitions are from the “Definitions” tab (cells C5 to C24). Source: BDC workbook 34251-diversity-equity-inclusion-reporting-template.xlsx (workbook last modified 2026-02-26), downloaded 2026-12-09 (sha256 39bc2f5b55b1bec2326c20f676022bd39a90b0cc9756867a4bfbbfaf22c59fd3).</rdfs:comment>
+    <rdfs:seeAlso rdf:resource="https://www.bdc.ca/en/articles-tools/entrepreneur-toolkit/templates-business-guides/dei-reporting-template-canadian-gps"/>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <dcterms:source rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <dcterms:description xml:lang="en">A codelist vocabulary of the demographic categories used in the Business Development Bank of Canada (BDC) diversity, equity and inclusion (DEI) reporting template.</dcterms:description>
+    <dcterms:title xml:lang="en">BDC Demographic Categories</dcterms:title>
+    <skos:prefLabel xml:lang="en">BDC Demographic Categories</skos:prefLabel>
+    <owl:versionInfo>1.0</owl:versionInfo>
+    <dcterms:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-09</dcterms:date>
+    <dcterms:creator rdf:resource="https://ontology.commonapproach.org/cids#ac"/>
+    <owl:imports rdf:resource="https://ontology.commonapproach.org/cids"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdf:type rdf:resource="http://purl.org/vocommons/voaf#Vocabulary"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GenderNotCollected">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <skos:notation>GenderNotCollected</skos:notation>
+    <org:hasIdentifier>GenderNotCollected</org:hasIdentifier>
+    <skos:definition xml:lang="en">Information on gender identity has not been collected or individuals have elected not to provide.</skos:definition>
+    <cids:hasDescription>Information on gender identity has not been collected or individuals have elected not to provide.</cids:hasDescription>
+    <skos:prefLabel xml:lang="en">Information Not Collected / Prefer Not to Provide (gender)</skos:prefLabel>
+    <org:hasName>Information Not Collected / Prefer Not to Provide (gender)</org:hasName>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Code"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#IndigenousPeoples">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <skos:notation>IndigenousPeoples</skos:notation>
+    <org:hasIdentifier>IndigenousPeoples</org:hasIdentifier>
+    <skos:definition xml:lang="en">First Nations, Métis, and Inuit.</skos:definition>
+    <cids:hasDescription>First Nations, Métis, and Inuit.</cids:hasDescription>
+    <skos:prefLabel xml:lang="en">Indigenous Peoples</skos:prefLabel>
+    <org:hasName>Indigenous Peoples</org:hasName>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Code"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#Black">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <skos:notation>Black</skos:notation>
+    <org:hasIdentifier>Black</org:hasIdentifier>
+    <skos:definition xml:lang="en">Refers to the Black populations in Canada, notably the following four groups: (1) Canadian-born individuals descending from historic Black communities, (2) Canadian-born individuals who are the descendants of contemporary Black immigrants, (3) Caribbean-born individuals and (4) African-born individuals. The term “Black population” recognizes the plurality of the ethnicities, nationalities and geographic groups that the race-based concept of “Black” encompasses.</skos:definition>
+    <cids:hasDescription>Refers to the Black populations in Canada, notably the following four groups: (1) Canadian-born individuals descending from historic Black communities, (2) Canadian-born individuals who are the descendants of contemporary Black immigrants, (3) Caribbean-born individuals and (4) African-born individuals. The term “Black population” recognizes the plurality of the ethnicities, nationalities and geographic groups that the race-based concept of “Black” encompasses.</cids:hasDescription>
+    <skos:prefLabel xml:lang="en">Black</skos:prefLabel>
+    <org:hasName>Black</org:hasName>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Code"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#Nonbinary">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <skos:notation>Nonbinary</skos:notation>
+    <org:hasIdentifier>Nonbinary</org:hasIdentifier>
+    <skos:definition xml:lang="en">Relating to or being a person who identifies with or expresses a gender identity that is neither entirely male nor entirely female.</skos:definition>
+    <cids:hasDescription>Relating to or being a person who identifies with or expresses a gender identity that is neither entirely male nor entirely female.</cids:hasDescription>
+    <skos:prefLabel xml:lang="en">Nonbinary</skos:prefLabel>
+    <org:hasName>Nonbinary</org:hasName>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Code"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#Veterans">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <skos:notation>Veterans</skos:notation>
+    <org:hasIdentifier>Veterans</org:hasIdentifier>
+    <skos:definition xml:lang="en">A person who has been honorably discharged following service in any branch of the military.</skos:definition>
+    <cids:hasDescription>A person who has been honorably discharged following service in any branch of the military.</cids:hasDescription>
+    <skos:altLabel xml:lang="en">Veteran Status</skos:altLabel>
+    <skos:prefLabel xml:lang="en">Veterans</skos:prefLabel>
+    <org:hasName>Veterans</org:hasName>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Code"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://ontology.commonapproach.org/cids#bdc">
+    <org:hasLegalName>Business Development Bank of Canada</org:hasLegalName>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Organization"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#RacializedExclBlack">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <skos:notation>RacializedExclBlack</skos:notation>
+    <org:hasIdentifier>RacializedExclBlack</org:hasIdentifier>
+    <skos:definition xml:lang="en">Persons, other than Aboriginal peoples, who are non-Caucasian in race or non-white in color. This consists mainly of the following groups: Arab, Chinese, Filipino, Japanese, Korean, Latin American, South Asian, Southeast Asian, West Asian.
+
+To maintain accuracy and prevent overlap, individuals who identify as Black are reported in a distinct category rather than within “Racialized Group.” This approach ensures reliable data for each group and supports meaningful insights for equity and inclusion initiatives.</skos:definition>
+    <cids:hasDescription>Persons, other than Aboriginal peoples, who are non-Caucasian in race or non-white in color. This consists mainly of the following groups: Arab, Chinese, Filipino, Japanese, Korean, Latin American, South Asian, Southeast Asian, West Asian.
+
+To maintain accuracy and prevent overlap, individuals who identify as Black are reported in a distinct category rather than within “Racialized Group.” This approach ensures reliable data for each group and supports meaningful insights for equity and inclusion initiatives.</cids:hasDescription>
+    <skos:prefLabel xml:lang="en">Racialized Groups excl. Black</skos:prefLabel>
+    <org:hasName>Racialized Groups excl. Black</org:hasName>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Code"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#LGBTQ2Plus">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <skos:notation>LGBTQ2Plus</skos:notation>
+    <org:hasIdentifier>LGBTQ2Plus</org:hasIdentifier>
+    <skos:definition xml:lang="en">A person who identifies as a member of the LGBTQ2+ community.</skos:definition>
+    <cids:hasDescription>A person who identifies as a member of the LGBTQ2+ community.</cids:hasDescription>
+    <skos:prefLabel xml:lang="en">LGBTQ2+</skos:prefLabel>
+    <org:hasName>LGBTQ2+</org:hasName>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Code"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#Women">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <skos:notation>Women</skos:notation>
+    <org:hasIdentifier>Women</org:hasIdentifier>
+    <skos:definition xml:lang="en">An individual self-identifying as a woman, not exclusively cisgender individuals.</skos:definition>
+    <cids:hasDescription>An individual self-identifying as a woman, not exclusively cisgender individuals.</cids:hasDescription>
+    <skos:altLabel xml:lang="en">Woman</skos:altLabel>
+    <skos:prefLabel xml:lang="en">Women</skos:prefLabel>
+    <org:hasName>Women</org:hasName>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Code"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#PersonsWithDisabilities">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <skos:notation>PersonsWithDisabilities</skos:notation>
+    <org:hasIdentifier>PersonsWithDisabilities</org:hasIdentifier>
+    <skos:definition xml:lang="en">A person with long-term physical, mental, intellectual or sensory impairment(s) which in interaction with various barriers may hinder their full and effective participation in society on an equal basis with others.</skos:definition>
+    <cids:hasDescription>A person with long-term physical, mental, intellectual or sensory impairment(s) which in interaction with various barriers may hinder their full and effective participation in society on an equal basis with others.</cids:hasDescription>
+    <skos:prefLabel xml:lang="en">Persons with disabilities</skos:prefLabel>
+    <org:hasName>Persons with disabilities</org:hasName>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Code"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#RaceNotCollected">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <skos:notation>RaceNotCollected</skos:notation>
+    <org:hasIdentifier>RaceNotCollected</org:hasIdentifier>
+    <skos:definition xml:lang="en">Information on racial identity has not been collected or individuals have elected not to provide.</skos:definition>
+    <cids:hasDescription>Information on racial identity has not been collected or individuals have elected not to provide.</cids:hasDescription>
+    <skos:prefLabel xml:lang="en">Information Not Collected / Prefer Not to Provide (race)</skos:prefLabel>
+    <org:hasName>Information Not Collected / Prefer Not to Provide (race)</org:hasName>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Code"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+  </rdf:Description>
+</rdf:RDF>

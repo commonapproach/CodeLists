@@ -1,0 +1,448 @@
+{
+    "@graph": [
+        {
+            "@id": "cids:bdc",
+            "org:hasLegalName": "Business Development Bank of Canada",
+            "@type": "cids:Organization"
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCDemographicCategories#PersonsWithDisabilities",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDemographicCategories"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCDemographicCategories"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCDemographicCategories"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "skos:notation": "PersonsWithDisabilities",
+            "org:hasIdentifier": "PersonsWithDisabilities",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "A person with long-term physical, mental, intellectual or sensory impairment(s) which in interaction with various barriers may hinder their full and effective participation in society on an equal basis with others."
+            },
+            "cids:hasDescription": "A person with long-term physical, mental, intellectual or sensory impairment(s) which in interaction with various barriers may hinder their full and effective participation in society on an equal basis with others.",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Persons with disabilities"
+            },
+            "org:hasName": "Persons with disabilities",
+            "@type": [
+                "cids:Code",
+                "skos:Concept"
+            ]
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCDemographicCategories",
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Labels follow the column headers on the “Portfolio - Diversity” tab (row 9, without the leading “#”) and, for Man, Nonbinary and the two not-collected categories, the “Definitions” tab. Definitions are from the “Definitions” tab (cells C5 to C24). Source: BDC workbook 34251-diversity-equity-inclusion-reporting-template.xlsx (workbook last modified 2026-02-26), downloaded 2026-12-09 (sha256 39bc2f5b55b1bec2326c20f676022bd39a90b0cc9756867a4bfbbfaf22c59fd3)."
+            },
+            "rdfs:seeAlso": {
+                "@id": "https://www.bdc.ca/en/articles-tools/entrepreneur-toolkit/templates-business-guides/dei-reporting-template-canadian-gps"
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "dcterms:source": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "dcterms:description": {
+                "@language": "en",
+                "@value": "A codelist vocabulary of the demographic categories used in the Business Development Bank of Canada (BDC) diversity, equity and inclusion (DEI) reporting template."
+            },
+            "dcterms:title": {
+                "@language": "en",
+                "@value": "BDC Demographic Categories"
+            },
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "BDC Demographic Categories"
+            },
+            "owl:versionInfo": "1.0",
+            "dcterms:date": {
+                "@value": "2026-12-09",
+                "@type": "xsd:date"
+            },
+            "dcterms:creator": {
+                "@id": "cids:ac"
+            },
+            "owl:imports": {
+                "@id": "https://ontology.commonapproach.org/cids"
+            },
+            "@type": [
+                "skos:ConceptScheme",
+                "owl:Ontology",
+                "voaf:Vocabulary"
+            ]
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCDemographicCategories#Veterans",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDemographicCategories"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCDemographicCategories"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCDemographicCategories"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "skos:notation": "Veterans",
+            "org:hasIdentifier": "Veterans",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "A person who has been honorably discharged following service in any branch of the military."
+            },
+            "cids:hasDescription": "A person who has been honorably discharged following service in any branch of the military.",
+            "skos:altLabel": {
+                "@language": "en",
+                "@value": "Veteran Status"
+            },
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Veterans"
+            },
+            "org:hasName": "Veterans",
+            "@type": [
+                "cids:Code",
+                "skos:Concept"
+            ]
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCDemographicCategories#LGBTQ2Plus",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDemographicCategories"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCDemographicCategories"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCDemographicCategories"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "skos:notation": "LGBTQ2Plus",
+            "org:hasIdentifier": "LGBTQ2Plus",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "A person who identifies as a member of the LGBTQ2+ community."
+            },
+            "cids:hasDescription": "A person who identifies as a member of the LGBTQ2+ community.",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "LGBTQ2+"
+            },
+            "org:hasName": "LGBTQ2+",
+            "@type": [
+                "cids:Code",
+                "skos:Concept"
+            ]
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCDemographicCategories#GenderNotCollected",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDemographicCategories"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCDemographicCategories"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCDemographicCategories"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "skos:notation": "GenderNotCollected",
+            "org:hasIdentifier": "GenderNotCollected",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Information on gender identity has not been collected or individuals have elected not to provide."
+            },
+            "cids:hasDescription": "Information on gender identity has not been collected or individuals have elected not to provide.",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Information Not Collected / Prefer Not to Provide (gender)"
+            },
+            "org:hasName": "Information Not Collected / Prefer Not to Provide (gender)",
+            "@type": [
+                "cids:Code",
+                "skos:Concept"
+            ]
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCDemographicCategories#Nonbinary",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDemographicCategories"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCDemographicCategories"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCDemographicCategories"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "skos:notation": "Nonbinary",
+            "org:hasIdentifier": "Nonbinary",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Relating to or being a person who identifies with or expresses a gender identity that is neither entirely male nor entirely female."
+            },
+            "cids:hasDescription": "Relating to or being a person who identifies with or expresses a gender identity that is neither entirely male nor entirely female.",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Nonbinary"
+            },
+            "org:hasName": "Nonbinary",
+            "@type": [
+                "cids:Code",
+                "skos:Concept"
+            ]
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCDemographicCategories#Man",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDemographicCategories"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCDemographicCategories"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCDemographicCategories"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "skos:notation": "Man",
+            "org:hasIdentifier": "Man",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "An individual self-identifying as a man, not exclusively cisgender individuals."
+            },
+            "cids:hasDescription": "An individual self-identifying as a man, not exclusively cisgender individuals.",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Man"
+            },
+            "org:hasName": "Man",
+            "@type": [
+                "cids:Code",
+                "skos:Concept"
+            ]
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCDemographicCategories#Women",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDemographicCategories"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCDemographicCategories"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCDemographicCategories"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "skos:notation": "Women",
+            "org:hasIdentifier": "Women",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "An individual self-identifying as a woman, not exclusively cisgender individuals."
+            },
+            "cids:hasDescription": "An individual self-identifying as a woman, not exclusively cisgender individuals.",
+            "skos:altLabel": {
+                "@language": "en",
+                "@value": "Woman"
+            },
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Women"
+            },
+            "org:hasName": "Women",
+            "@type": [
+                "cids:Code",
+                "skos:Concept"
+            ]
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCDemographicCategories#RaceNotCollected",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDemographicCategories"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCDemographicCategories"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCDemographicCategories"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "skos:notation": "RaceNotCollected",
+            "org:hasIdentifier": "RaceNotCollected",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Information on racial identity has not been collected or individuals have elected not to provide."
+            },
+            "cids:hasDescription": "Information on racial identity has not been collected or individuals have elected not to provide.",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Information Not Collected / Prefer Not to Provide (race)"
+            },
+            "org:hasName": "Information Not Collected / Prefer Not to Provide (race)",
+            "@type": [
+                "cids:Code",
+                "skos:Concept"
+            ]
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCDemographicCategories#IndigenousPeoples",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDemographicCategories"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCDemographicCategories"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCDemographicCategories"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "skos:notation": "IndigenousPeoples",
+            "org:hasIdentifier": "IndigenousPeoples",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "First Nations, Métis, and Inuit."
+            },
+            "cids:hasDescription": "First Nations, Métis, and Inuit.",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Indigenous Peoples"
+            },
+            "org:hasName": "Indigenous Peoples",
+            "@type": [
+                "cids:Code",
+                "skos:Concept"
+            ]
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCDemographicCategories#Black",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDemographicCategories"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCDemographicCategories"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCDemographicCategories"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "skos:notation": "Black",
+            "org:hasIdentifier": "Black",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Refers to the Black populations in Canada, notably the following four groups: (1) Canadian-born individuals descending from historic Black communities, (2) Canadian-born individuals who are the descendants of contemporary Black immigrants, (3) Caribbean-born individuals and (4) African-born individuals. The term “Black population” recognizes the plurality of the ethnicities, nationalities and geographic groups that the race-based concept of “Black” encompasses."
+            },
+            "cids:hasDescription": "Refers to the Black populations in Canada, notably the following four groups: (1) Canadian-born individuals descending from historic Black communities, (2) Canadian-born individuals who are the descendants of contemporary Black immigrants, (3) Caribbean-born individuals and (4) African-born individuals. The term “Black population” recognizes the plurality of the ethnicities, nationalities and geographic groups that the race-based concept of “Black” encompasses.",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Black"
+            },
+            "org:hasName": "Black",
+            "@type": [
+                "cids:Code",
+                "skos:Concept"
+            ]
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCDemographicCategories#RacializedExclBlack",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCDemographicCategories"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCDemographicCategories"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCDemographicCategories"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
+            },
+            "skos:notation": "RacializedExclBlack",
+            "org:hasIdentifier": "RacializedExclBlack",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Persons, other than Aboriginal peoples, who are non-Caucasian in race or non-white in color. This consists mainly of the following groups: Arab, Chinese, Filipino, Japanese, Korean, Latin American, South Asian, Southeast Asian, West Asian.\n\nTo maintain accuracy and prevent overlap, individuals who identify as Black are reported in a distinct category rather than within “Racialized Group.” This approach ensures reliable data for each group and supports meaningful insights for equity and inclusion initiatives."
+            },
+            "cids:hasDescription": "Persons, other than Aboriginal peoples, who are non-Caucasian in race or non-white in color. This consists mainly of the following groups: Arab, Chinese, Filipino, Japanese, Korean, Latin American, South Asian, Southeast Asian, West Asian.\n\nTo maintain accuracy and prevent overlap, individuals who identify as Black are reported in a distinct category rather than within “Racialized Group.” This approach ensures reliable data for each group and supports meaningful insights for equity and inclusion initiatives.",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Racialized Groups excl. Black"
+            },
+            "org:hasName": "Racialized Groups excl. Black",
+            "@type": [
+                "cids:Code",
+                "skos:Concept"
+            ]
+        }
+    ],
+    "@context": {
+        "org": "http://ontology.eil.utoronto.ca/tove/organization#",
+        "owl": "http://www.w3.org/2002/07/owl#",
+        "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+        "xsd": "http://www.w3.org/2001/XMLSchema#",
+        "dcterms": "http://purl.org/dc/terms/",
+        "skos": "http://www.w3.org/2004/02/skos/core#",
+        "voaf": "http://purl.org/vocommons/voaf#",
+        "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+        "cids": "https://ontology.commonapproach.org/cids#",
+        "prov": "http://www.w3.org/ns/prov#",
+        "@vocab": "https://codelist.commonapproach.org/BDCDemographicCategories#"
+    }
+}

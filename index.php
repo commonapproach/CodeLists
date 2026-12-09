@@ -89,6 +89,7 @@ td {
 # and a description, as defined below.
 
 $codelists = [
+  'BDCDemographicCategories' => 'A list of demographic categories defined by the Business Development Bank of Canada (BDC) for its diversity, equity and inclusion (DEI) reporting template.',
   'CanadianCorporateRegistries' => 'A list of Canadian corporate registries.',
   'EquityDeservingGroupsESDC' => 'A list of Equity Deserving Groups defined by Employment and Social Development Canada (ESDC) for use by Canada\'s Social Finance Fund.',
   'ESDCSector' => 'A list of sectors based on the IRIS+ Thematic Taxonomy adopted by Employment and Social Development Canada (ESDC) for use by Canada\'s Social Finance Fund.',
