@@ -1,0 +1,244 @@
+@base <https://codelist.commonapproach.org/StaffGroups> .
+@prefix : <#> .
+
+@prefix cids: <https://ontology.commonapproach.org/cids#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix org: <http://ontology.eil.utoronto.ca/tove/organization#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix voaf: <http://purl.org/vocommons/voaf#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<>
+    a voaf:Vocabulary, owl:Ontology, skos:ConceptScheme ;
+    owl:imports <https://ontology.commonapproach.org/cids> ;
+
+    dcterms:creator cids:ac ;
+    dcterms:date "2026-12-09"^^xsd:date ;
+    owl:versionInfo "1.0" ;
+
+    skos:prefLabel "Staff Groups"@en ;
+    dcterms:title "Staff Groups"@en ;
+    dcterms:description "A codelist vocabulary of the groups of people counted in fund and firm headcount reporting: stakeholder groups, general partner (GP) role groups and staff movement over the last 12 months."@en ;
+    dcterms:source <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+    rdfs:seeAlso <https://www.bdc.ca/en/articles-tools/entrepreneur-toolkit/templates-business-guides/dei-reporting-template-canadian-gps> ;
+    rdfs:comment "Labels and role definitions are taken from the “Definitions” and “GP - Quantitative” tabs of the Business Development Bank of Canada (BDC) workbook 34251-diversity-equity-inclusion-reporting-template.xlsx (workbook last modified 2026-02-26), downloaded 2026-12-09 (sha256 39bc2f5b55b1bec2326c20f676022bd39a90b0cc9756867a4bfbbfaf22c59fd3). The template has no definitions for GP Owners, Investment Committee, Firm Employees or the two parent role groups. The definitions of Hires, Promotions and Departures are written by Common Approach."@en .
+
+:GPOwners
+    a skos:Concept, cids:Code ;
+    org:hasName "GP Owners" ;
+    skos:prefLabel "GP Owners"@en ;
+    skos:scopeNote "Heading in the BDC DEI reporting template (tab GP - Quantitative, cell B17): Ownership of the General Partner (“GP”) (%)."@en ;
+    org:hasIdentifier "GPOwners" ;
+    skos:notation "GPOwners" ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:definedBy cids:ac ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:InvestmentCommittee
+    a skos:Concept, cids:Code ;
+    org:hasName "Investment Committee" ;
+    skos:prefLabel "Investment Committee"@en ;
+    skos:scopeNote "Heading in the BDC DEI reporting template (tab GP - Quantitative, cell B24): Investment Committee Composition (“IC”) (#)."@en ;
+    org:hasIdentifier "InvestmentCommittee" ;
+    skos:notation "InvestmentCommittee" ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:definedBy cids:ac ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:FirmEmployees
+    a skos:Concept, cids:Code ;
+    org:hasName "Firm Employees" ;
+    skos:prefLabel "Firm Employees"@en ;
+    skos:scopeNote "Heading in the BDC DEI reporting template (tab GP - Quantitative, cell B33): Total Firm Employees (#)."@en ;
+    org:hasIdentifier "FirmEmployees" ;
+    skos:notation "FirmEmployees" ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:definedBy cids:ac ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:PortfolioCompanyEmployees
+    a skos:Concept, cids:Code ;
+    org:hasName "Portfolio Company Employees" ;
+    skos:prefLabel "Portfolio Company Employees"@en ;
+    cids:hasDescription "Includes full-time, permanent staff and consultants/contractors." ;
+    skos:definition "Includes full-time, permanent staff and consultants/contractors."@en ;
+    skos:scopeNote "Headings in the BDC DEI reporting template: Total Employees (tab Definitions, cell B26) and # Total Employees (tab Portfolio - Diversity, cell R9)."@en ;
+    org:hasIdentifier "PortfolioCompanyEmployees" ;
+    skos:notation "PortfolioCompanyEmployees" ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:definedBy cids:ac ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPInvestmentProfessionals
+    a skos:Concept, cids:Code ;
+    org:hasName "(GP) Investment Professionals" ;
+    skos:prefLabel "(GP) Investment Professionals"@en ;
+    skos:scopeNote "Heading in the BDC DEI reporting template (tab Definitions, cell B14): (GP) Investment Professionals."@en ;
+    org:hasIdentifier "GPInvestmentProfessionals" ;
+    skos:notation "GPInvestmentProfessionals" ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:definedBy cids:ac ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:FirmInvestmentLeadership
+    a skos:Concept, cids:Code ;
+    org:hasName "Firm and Investment Leadership (Partners and C-Level Executives)" ;
+    skos:prefLabel "Firm and Investment Leadership (Partners and C-Level Executives)"@en ;
+    cids:hasDescription "For example, CEO, President, Managing Partners, Partners and Managing Directors with primary responsibility for overall leadership of the management company and oversight of the investment team, sometimes defined as the Executive Committee. May or may not be directly involved in sourcing, evaluating, executing, and managing deals. Typically responsible for final deal decisions, including exits. Typically participates in any carried interest earned from exited deals and/or profits of the management company. Does not include Operations Leadership (defined below)." ;
+    skos:definition "For example, CEO, President, Managing Partners, Partners and Managing Directors with primary responsibility for overall leadership of the management company and oversight of the investment team, sometimes defined as the Executive Committee. May or may not be directly involved in sourcing, evaluating, executing, and managing deals. Typically responsible for final deal decisions, including exits. Typically participates in any carried interest earned from exited deals and/or profits of the management company. Does not include Operations Leadership (defined below)."@en ;
+    org:hasIdentifier "FirmInvestmentLeadership" ;
+    skos:notation "FirmInvestmentLeadership" ;
+    skos:broader :GPInvestmentProfessionals ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:definedBy cids:ac ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:SeniorInvestmentProfessionals
+    a skos:Concept, cids:Code ;
+    org:hasName "Senior Investment Professionals" ;
+    skos:prefLabel "Senior Investment Professionals"@en ;
+    cids:hasDescription "Investment professionals who serve in a decision-making capacity but are not part of firm leadership, e.g., may include Managing Directors, Senior Directors, Directors with a meaningful role in sourcing, recommending and leading investments and contributing to firm investment decision-making. May include dedicated portfolio company Operating Partners that work closely alongside deal professionals in managing investments." ;
+    skos:definition "Investment professionals who serve in a decision-making capacity but are not part of firm leadership, e.g., may include Managing Directors, Senior Directors, Directors with a meaningful role in sourcing, recommending and leading investments and contributing to firm investment decision-making. May include dedicated portfolio company Operating Partners that work closely alongside deal professionals in managing investments."@en ;
+    org:hasIdentifier "SeniorInvestmentProfessionals" ;
+    skos:notation "SeniorInvestmentProfessionals" ;
+    skos:broader :GPInvestmentProfessionals ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:definedBy cids:ac ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:OtherInvestmentProfessionals
+    a skos:Concept, cids:Code ;
+    org:hasName "Other Investment Professionals" ;
+    skos:prefLabel "Other Investment Professionals"@en ;
+    cids:hasDescription "For example, Principals, Vice Presidents, Associates, Analysts. Primarily responsible for sourcing, evaluating, executing, managing and supporting deals. May or may not participate in carried interest earned from exited deals and/or profits of the management company." ;
+    skos:definition "For example, Principals, Vice Presidents, Associates, Analysts. Primarily responsible for sourcing, evaluating, executing, managing and supporting deals. May or may not participate in carried interest earned from exited deals and/or profits of the management company."@en ;
+    org:hasIdentifier "OtherInvestmentProfessionals" ;
+    skos:notation "OtherInvestmentProfessionals" ;
+    skos:broader :GPInvestmentProfessionals ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:definedBy cids:ac ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPNonInvestmentProfessionals
+    a skos:Concept, cids:Code ;
+    org:hasName "(GP) Non-Investment Professionals" ;
+    skos:prefLabel "(GP) Non-Investment Professionals"@en ;
+    skos:scopeNote "Heading in the BDC DEI reporting template (tab Definitions, cell B18): (GP) Non-Investment Professionals."@en ;
+    org:hasIdentifier "GPNonInvestmentProfessionals" ;
+    skos:notation "GPNonInvestmentProfessionals" ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:definedBy cids:ac ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:OperationsAdministrationLeadership
+    a skos:Concept, cids:Code ;
+    org:hasName "Operations and Administration Leadership (Partners and C-Level Executives)" ;
+    skos:prefLabel "Operations and Administration Leadership (Partners and C-Level Executives)"@en ;
+    cids:hasDescription "For example, CFO, COO, CAO, CCO, General Counsel, CHRO, IR Partner, Managing Directors or partners on a non-investment team. Primarily responsible for leadership of the finance, marketing, investor relations, legal, and administrative teams (and any other unit detailed below). May or may not have input on final investment decisions (typically operational improvements). Typically participates in any carried interest earned from exited deals. May or may not participate in any profits of the management company." ;
+    skos:definition "For example, CFO, COO, CAO, CCO, General Counsel, CHRO, IR Partner, Managing Directors or partners on a non-investment team. Primarily responsible for leadership of the finance, marketing, investor relations, legal, and administrative teams (and any other unit detailed below). May or may not have input on final investment decisions (typically operational improvements). Typically participates in any carried interest earned from exited deals. May or may not participate in any profits of the management company."@en ;
+    org:hasIdentifier "OperationsAdministrationLeadership" ;
+    skos:notation "OperationsAdministrationLeadership" ;
+    skos:broader :GPNonInvestmentProfessionals ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:definedBy cids:ac ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:OtherOperationsAdministrativeProfessionals
+    a skos:Concept, cids:Code ;
+    org:hasName "Other Operations and Administrative Professionals" ;
+    skos:prefLabel "Other Operations and Administrative Professionals"@en ;
+    skos:altLabel "Other Operations and Administration Professionals"@en ;
+    cids:hasDescription "Operating Professionals / Entrepreneurs in Residence, Marketing / Investor Relations / Communications, Financial / Accounting, Legal / Compliance, Administrative, Other Operations / Administration Team Members" ;
+    skos:definition "Operating Professionals / Entrepreneurs in Residence, Marketing / Investor Relations / Communications, Financial / Accounting, Legal / Compliance, Administrative, Other Operations / Administration Team Members"@en ;
+    org:hasIdentifier "OtherOperationsAdministrativeProfessionals" ;
+    skos:notation "OtherOperationsAdministrativeProfessionals" ;
+    skos:broader :GPNonInvestmentProfessionals ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:definedBy cids:ac ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:Hires
+    a skos:Concept, cids:Code ;
+    org:hasName "Hires" ;
+    skos:prefLabel "Hires"@en ;
+    cids:hasDescription "People who joined the firm in the 12 months to period end." ;
+    skos:definition "People who joined the firm in the 12 months to period end."@en ;
+    skos:scopeNote "Row heading in the BDC DEI reporting template (tab GP - Quantitative, cell B69): Staff Movement (last 12 months)."@en ;
+    org:hasIdentifier "Hires" ;
+    skos:notation "Hires" ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:definedBy cids:ac ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:Promotions
+    a skos:Concept, cids:Code ;
+    org:hasName "Promotions" ;
+    skos:prefLabel "Promotions"@en ;
+    cids:hasDescription "People promoted within the firm in the 12 months to period end." ;
+    skos:definition "People promoted within the firm in the 12 months to period end."@en ;
+    skos:scopeNote "Row heading in the BDC DEI reporting template (tab GP - Quantitative, cell B69): Staff Movement (last 12 months)."@en ;
+    org:hasIdentifier "Promotions" ;
+    skos:notation "Promotions" ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:definedBy cids:ac ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:Departures
+    a skos:Concept, cids:Code ;
+    org:hasName "Departures" ;
+    skos:prefLabel "Departures"@en ;
+    cids:hasDescription "People who left the firm in the 12 months to period end." ;
+    skos:definition "People who left the firm in the 12 months to period end."@en ;
+    skos:scopeNote "Row heading in the BDC DEI reporting template (tab GP - Quantitative, cell B69): Staff Movement (last 12 months)."@en ;
+    org:hasIdentifier "Departures" ;
+    skos:notation "Departures" ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
+
+    cids:definedBy cids:ac ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .

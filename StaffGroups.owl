@@ -1,0 +1,244 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:org="http://ontology.eil.utoronto.ca/tove/organization#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:prov="http://www.w3.org/ns/prov#"
+    xmlns:cids="https://ontology.commonapproach.org/cids#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns="https://codelist.commonapproach.org/StaffGroups#"
+    xmlns:voaf="http://purl.org/vocommons/voaf#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="#GPOwners">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#ac"/>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <skos:notation>GPOwners</skos:notation>
+    <org:hasIdentifier>GPOwners</org:hasIdentifier>
+    <skos:scopeNote xml:lang="en">Heading in the BDC DEI reporting template (tab GP - Quantitative, cell B17): Ownership of the General Partner (“GP”) (%).</skos:scopeNote>
+    <skos:prefLabel xml:lang="en">GP Owners</skos:prefLabel>
+    <org:hasName>GP Owners</org:hasName>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Code"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPInvestmentProfessionals">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#ac"/>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <skos:notation>GPInvestmentProfessionals</skos:notation>
+    <org:hasIdentifier>GPInvestmentProfessionals</org:hasIdentifier>
+    <skos:scopeNote xml:lang="en">Heading in the BDC DEI reporting template (tab Definitions, cell B14): (GP) Investment Professionals.</skos:scopeNote>
+    <skos:prefLabel xml:lang="en">(GP) Investment Professionals</skos:prefLabel>
+    <org:hasName>(GP) Investment Professionals</org:hasName>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Code"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#SeniorInvestmentProfessionals">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#ac"/>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <skos:broader rdf:resource="#GPInvestmentProfessionals"/>
+    <skos:notation>SeniorInvestmentProfessionals</skos:notation>
+    <org:hasIdentifier>SeniorInvestmentProfessionals</org:hasIdentifier>
+    <skos:definition xml:lang="en">Investment professionals who serve in a decision-making capacity but are not part of firm leadership, e.g., may include Managing Directors, Senior Directors, Directors with a meaningful role in sourcing, recommending and leading investments and contributing to firm investment decision-making. May include dedicated portfolio company Operating Partners that work closely alongside deal professionals in managing investments.</skos:definition>
+    <cids:hasDescription>Investment professionals who serve in a decision-making capacity but are not part of firm leadership, e.g., may include Managing Directors, Senior Directors, Directors with a meaningful role in sourcing, recommending and leading investments and contributing to firm investment decision-making. May include dedicated portfolio company Operating Partners that work closely alongside deal professionals in managing investments.</cids:hasDescription>
+    <skos:prefLabel xml:lang="en">Senior Investment Professionals</skos:prefLabel>
+    <org:hasName>Senior Investment Professionals</org:hasName>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Code"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#OperationsAdministrationLeadership">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#ac"/>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <skos:broader rdf:resource="#GPNonInvestmentProfessionals"/>
+    <skos:notation>OperationsAdministrationLeadership</skos:notation>
+    <org:hasIdentifier>OperationsAdministrationLeadership</org:hasIdentifier>
+    <skos:definition xml:lang="en">For example, CFO, COO, CAO, CCO, General Counsel, CHRO, IR Partner, Managing Directors or partners on a non-investment team. Primarily responsible for leadership of the finance, marketing, investor relations, legal, and administrative teams (and any other unit detailed below). May or may not have input on final investment decisions (typically operational improvements). Typically participates in any carried interest earned from exited deals. May or may not participate in any profits of the management company.</skos:definition>
+    <cids:hasDescription>For example, CFO, COO, CAO, CCO, General Counsel, CHRO, IR Partner, Managing Directors or partners on a non-investment team. Primarily responsible for leadership of the finance, marketing, investor relations, legal, and administrative teams (and any other unit detailed below). May or may not have input on final investment decisions (typically operational improvements). Typically participates in any carried interest earned from exited deals. May or may not participate in any profits of the management company.</cids:hasDescription>
+    <skos:prefLabel xml:lang="en">Operations and Administration Leadership (Partners and C-Level Executives)</skos:prefLabel>
+    <org:hasName>Operations and Administration Leadership (Partners and C-Level Executives)</org:hasName>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Code"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#OtherOperationsAdministrativeProfessionals">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#ac"/>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <skos:broader rdf:resource="#GPNonInvestmentProfessionals"/>
+    <skos:notation>OtherOperationsAdministrativeProfessionals</skos:notation>
+    <org:hasIdentifier>OtherOperationsAdministrativeProfessionals</org:hasIdentifier>
+    <skos:definition xml:lang="en">Operating Professionals / Entrepreneurs in Residence, Marketing / Investor Relations / Communications, Financial / Accounting, Legal / Compliance, Administrative, Other Operations / Administration Team Members</skos:definition>
+    <cids:hasDescription>Operating Professionals / Entrepreneurs in Residence, Marketing / Investor Relations / Communications, Financial / Accounting, Legal / Compliance, Administrative, Other Operations / Administration Team Members</cids:hasDescription>
+    <skos:altLabel xml:lang="en">Other Operations and Administration Professionals</skos:altLabel>
+    <skos:prefLabel xml:lang="en">Other Operations and Administrative Professionals</skos:prefLabel>
+    <org:hasName>Other Operations and Administrative Professionals</org:hasName>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Code"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#FirmEmployees">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#ac"/>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <skos:notation>FirmEmployees</skos:notation>
+    <org:hasIdentifier>FirmEmployees</org:hasIdentifier>
+    <skos:scopeNote xml:lang="en">Heading in the BDC DEI reporting template (tab GP - Quantitative, cell B33): Total Firm Employees (#).</skos:scopeNote>
+    <skos:prefLabel xml:lang="en">Firm Employees</skos:prefLabel>
+    <org:hasName>Firm Employees</org:hasName>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Code"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="">
+    <rdfs:comment xml:lang="en">Labels and role definitions are taken from the “Definitions” and “GP - Quantitative” tabs of the Business Development Bank of Canada (BDC) workbook 34251-diversity-equity-inclusion-reporting-template.xlsx (workbook last modified 2026-02-26), downloaded 2026-12-09 (sha256 39bc2f5b55b1bec2326c20f676022bd39a90b0cc9756867a4bfbbfaf22c59fd3). The template has no definitions for GP Owners, Investment Committee, Firm Employees or the two parent role groups. The definitions of Hires, Promotions and Departures are written by Common Approach.</rdfs:comment>
+    <rdfs:seeAlso rdf:resource="https://www.bdc.ca/en/articles-tools/entrepreneur-toolkit/templates-business-guides/dei-reporting-template-canadian-gps"/>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <dcterms:source rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <dcterms:description xml:lang="en">A codelist vocabulary of the groups of people counted in fund and firm headcount reporting: stakeholder groups, general partner (GP) role groups and staff movement over the last 12 months.</dcterms:description>
+    <dcterms:title xml:lang="en">Staff Groups</dcterms:title>
+    <skos:prefLabel xml:lang="en">Staff Groups</skos:prefLabel>
+    <owl:versionInfo>1.0</owl:versionInfo>
+    <dcterms:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-09</dcterms:date>
+    <dcterms:creator rdf:resource="https://ontology.commonapproach.org/cids#ac"/>
+    <owl:imports rdf:resource="https://ontology.commonapproach.org/cids"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdf:type rdf:resource="http://purl.org/vocommons/voaf#Vocabulary"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#InvestmentCommittee">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#ac"/>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <skos:notation>InvestmentCommittee</skos:notation>
+    <org:hasIdentifier>InvestmentCommittee</org:hasIdentifier>
+    <skos:scopeNote xml:lang="en">Heading in the BDC DEI reporting template (tab GP - Quantitative, cell B24): Investment Committee Composition (“IC”) (#).</skos:scopeNote>
+    <skos:prefLabel xml:lang="en">Investment Committee</skos:prefLabel>
+    <org:hasName>Investment Committee</org:hasName>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Code"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#Promotions">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#ac"/>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <skos:notation>Promotions</skos:notation>
+    <org:hasIdentifier>Promotions</org:hasIdentifier>
+    <skos:scopeNote xml:lang="en">Row heading in the BDC DEI reporting template (tab GP - Quantitative, cell B69): Staff Movement (last 12 months).</skos:scopeNote>
+    <skos:definition xml:lang="en">People promoted within the firm in the 12 months to period end.</skos:definition>
+    <cids:hasDescription>People promoted within the firm in the 12 months to period end.</cids:hasDescription>
+    <skos:prefLabel xml:lang="en">Promotions</skos:prefLabel>
+    <org:hasName>Promotions</org:hasName>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Code"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#Departures">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#ac"/>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <skos:notation>Departures</skos:notation>
+    <org:hasIdentifier>Departures</org:hasIdentifier>
+    <skos:scopeNote xml:lang="en">Row heading in the BDC DEI reporting template (tab GP - Quantitative, cell B69): Staff Movement (last 12 months).</skos:scopeNote>
+    <skos:definition xml:lang="en">People who left the firm in the 12 months to period end.</skos:definition>
+    <cids:hasDescription>People who left the firm in the 12 months to period end.</cids:hasDescription>
+    <skos:prefLabel xml:lang="en">Departures</skos:prefLabel>
+    <org:hasName>Departures</org:hasName>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Code"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#Hires">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#ac"/>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <skos:notation>Hires</skos:notation>
+    <org:hasIdentifier>Hires</org:hasIdentifier>
+    <skos:scopeNote xml:lang="en">Row heading in the BDC DEI reporting template (tab GP - Quantitative, cell B69): Staff Movement (last 12 months).</skos:scopeNote>
+    <skos:definition xml:lang="en">People who joined the firm in the 12 months to period end.</skos:definition>
+    <cids:hasDescription>People who joined the firm in the 12 months to period end.</cids:hasDescription>
+    <skos:prefLabel xml:lang="en">Hires</skos:prefLabel>
+    <org:hasName>Hires</org:hasName>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Code"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPNonInvestmentProfessionals">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#ac"/>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <skos:notation>GPNonInvestmentProfessionals</skos:notation>
+    <org:hasIdentifier>GPNonInvestmentProfessionals</org:hasIdentifier>
+    <skos:scopeNote xml:lang="en">Heading in the BDC DEI reporting template (tab Definitions, cell B18): (GP) Non-Investment Professionals.</skos:scopeNote>
+    <skos:prefLabel xml:lang="en">(GP) Non-Investment Professionals</skos:prefLabel>
+    <org:hasName>(GP) Non-Investment Professionals</org:hasName>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Code"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#OtherInvestmentProfessionals">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#ac"/>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <skos:broader rdf:resource="#GPInvestmentProfessionals"/>
+    <skos:notation>OtherInvestmentProfessionals</skos:notation>
+    <org:hasIdentifier>OtherInvestmentProfessionals</org:hasIdentifier>
+    <skos:definition xml:lang="en">For example, Principals, Vice Presidents, Associates, Analysts. Primarily responsible for sourcing, evaluating, executing, managing and supporting deals. May or may not participate in carried interest earned from exited deals and/or profits of the management company.</skos:definition>
+    <cids:hasDescription>For example, Principals, Vice Presidents, Associates, Analysts. Primarily responsible for sourcing, evaluating, executing, managing and supporting deals. May or may not participate in carried interest earned from exited deals and/or profits of the management company.</cids:hasDescription>
+    <skos:prefLabel xml:lang="en">Other Investment Professionals</skos:prefLabel>
+    <org:hasName>Other Investment Professionals</org:hasName>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Code"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#FirmInvestmentLeadership">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#ac"/>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <skos:broader rdf:resource="#GPInvestmentProfessionals"/>
+    <skos:notation>FirmInvestmentLeadership</skos:notation>
+    <org:hasIdentifier>FirmInvestmentLeadership</org:hasIdentifier>
+    <skos:definition xml:lang="en">For example, CEO, President, Managing Partners, Partners and Managing Directors with primary responsibility for overall leadership of the management company and oversight of the investment team, sometimes defined as the Executive Committee. May or may not be directly involved in sourcing, evaluating, executing, and managing deals. Typically responsible for final deal decisions, including exits. Typically participates in any carried interest earned from exited deals and/or profits of the management company. Does not include Operations Leadership (defined below).</skos:definition>
+    <cids:hasDescription>For example, CEO, President, Managing Partners, Partners and Managing Directors with primary responsibility for overall leadership of the management company and oversight of the investment team, sometimes defined as the Executive Committee. May or may not be directly involved in sourcing, evaluating, executing, and managing deals. Typically responsible for final deal decisions, including exits. Typically participates in any carried interest earned from exited deals and/or profits of the management company. Does not include Operations Leadership (defined below).</cids:hasDescription>
+    <skos:prefLabel xml:lang="en">Firm and Investment Leadership (Partners and C-Level Executives)</skos:prefLabel>
+    <org:hasName>Firm and Investment Leadership (Partners and C-Level Executives)</org:hasName>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Code"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#PortfolioCompanyEmployees">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#ac"/>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <skos:notation>PortfolioCompanyEmployees</skos:notation>
+    <org:hasIdentifier>PortfolioCompanyEmployees</org:hasIdentifier>
+    <skos:scopeNote xml:lang="en">Headings in the BDC DEI reporting template: Total Employees (tab Definitions, cell B26) and # Total Employees (tab Portfolio - Diversity, cell R9).</skos:scopeNote>
+    <skos:definition xml:lang="en">Includes full-time, permanent staff and consultants/contractors.</skos:definition>
+    <cids:hasDescription>Includes full-time, permanent staff and consultants/contractors.</cids:hasDescription>
+    <skos:prefLabel xml:lang="en">Portfolio Company Employees</skos:prefLabel>
+    <org:hasName>Portfolio Company Employees</org:hasName>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Code"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+  </rdf:Description>
+</rdf:RDF>
