@@ -1,0 +1,1470 @@
+<rdf:RDF
+    xmlns="https://codelist.commonapproach.org/BDCESG#"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:org="http://ontology.eil.utoronto.ca/tove/organization#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:prov="http://www.w3.org/ns/prov#"
+    xmlns:cids="https://ontology.commonapproach.org/cids#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:voaf="http://purl.org/vocommons/voaf#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="#GPQual_D26">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Procedures and systems in place to protect against cybersecurity and data privacy risks</org:hasName>
+    <skos:prefLabel xml:lang="en">Procedures and systems in place to protect against cybersecurity and data privacy risks</skos:prefLabel>
+    <rdfs:label xml:lang="en">Procedures and systems in place to protect against cybersecurity and data privacy risks</rdfs:label>
+    <cids:hasDescription>Indicate whether the Firm has any of the following in place: Procedures and systems in place to protect against cybersecurity and data privacy risks</cids:hasDescription>
+    <skos:definition xml:lang="en">Indicate whether the Firm has any of the following in place: Procedures and systems in place to protect against cybersecurity and data privacy risks</skos:definition>
+    <rdfs:comment xml:lang="en">Indicate whether the Firm has any of the following in place: Procedures and systems in place to protect against cybersecurity and data privacy risks</rdfs:comment>
+    <org:hasIdentifier>GPQual_D26</org:hasIdentifier>
+    <skos:notation>GPQual_D26</skos:notation>
+    <cids:forOutcome rdf:resource="#GPQual_C17"/>
+    <skos:note xml:lang="en">Answer: one of “Yes” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I).</skos:note>
+    <dcterms:subject xml:lang="en">Governance</dcterms:subject>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D26.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_D27">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Training for staff on material ESG risks and opportunities</org:hasName>
+    <skos:prefLabel xml:lang="en">Training for staff on material ESG risks and opportunities</skos:prefLabel>
+    <rdfs:label xml:lang="en">Training for staff on material ESG risks and opportunities</rdfs:label>
+    <cids:hasDescription>Indicate whether the Firm has any of the following in place: Training for staff on material ESG risks and opportunities</cids:hasDescription>
+    <skos:definition xml:lang="en">Indicate whether the Firm has any of the following in place: Training for staff on material ESG risks and opportunities</skos:definition>
+    <rdfs:comment xml:lang="en">Indicate whether the Firm has any of the following in place: Training for staff on material ESG risks and opportunities</rdfs:comment>
+    <org:hasIdentifier>GPQual_D27</org:hasIdentifier>
+    <skos:notation>GPQual_D27</skos:notation>
+    <cids:forOutcome rdf:resource="#GPQual_C17"/>
+    <skos:note xml:lang="en">Answer: one of “Yes” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I).</skos:note>
+    <dcterms:subject xml:lang="en">Governance</dcterms:subject>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D27.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQuant">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Quantitative.</skos:historyNote>
+    <skos:notation>GPQuant</skos:notation>
+    <org:hasIdentifier>GPQuant</org:hasIdentifier>
+    <rdfs:label xml:lang="en">GP - Quantitative</rdfs:label>
+    <skos:prefLabel xml:lang="en">GP - Quantitative</skos:prefLabel>
+    <org:hasName>GP - Quantitative</org:hasName>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Theme"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#Portfolio_E9">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>What is the primary reason your company engages in ESG practices?</org:hasName>
+    <skos:prefLabel xml:lang="en">What is the primary reason your company engages in ESG practices?</skos:prefLabel>
+    <rdfs:label xml:lang="en">What is the primary reason your company engages in ESG practices?</rdfs:label>
+    <cids:hasDescription>What is the primary reason your company engages in ESG practices?</cids:hasDescription>
+    <skos:definition xml:lang="en">What is the primary reason your company engages in ESG practices?</skos:definition>
+    <rdfs:comment xml:lang="en">What is the primary reason your company engages in ESG practices?</rdfs:comment>
+    <org:hasIdentifier>Portfolio_E9</org:hasIdentifier>
+    <skos:notation>Portfolio_E9</skos:notation>
+    <cids:forOutcome rdf:resource="#Portfolio_General"/>
+    <skos:note xml:lang="en">Answer, once per portfolio company (rows 11 to 43): one of “LP/Investor or other stakeholder expectations”, “Talent attraction and retention”, “Risk management”, “Competitive differentiation”, “Improved decision-making and innovation”, “N/A” (column E).</skos:note>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell E9.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_D28">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Whistleblower policy and/or protection</org:hasName>
+    <skos:prefLabel xml:lang="en">Whistleblower policy and/or protection</skos:prefLabel>
+    <rdfs:label xml:lang="en">Whistleblower policy and/or protection</rdfs:label>
+    <cids:hasDescription>Indicate whether the Firm has any of the following in place: Whistleblower policy and/or protection</cids:hasDescription>
+    <skos:definition xml:lang="en">Indicate whether the Firm has any of the following in place: Whistleblower policy and/or protection</skos:definition>
+    <rdfs:comment xml:lang="en">Indicate whether the Firm has any of the following in place: Whistleblower policy and/or protection</rdfs:comment>
+    <org:hasIdentifier>GPQual_D28</org:hasIdentifier>
+    <skos:notation>GPQual_D28</skos:notation>
+    <cids:forOutcome rdf:resource="#GPQual_C17"/>
+    <skos:note xml:lang="en">Answer: one of “Yes - Whistleblowing Policy”, “Yes - Whistleblowing Protection”, “Yes - Both” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I).</skos:note>
+    <dcterms:subject xml:lang="en">Social</dcterms:subject>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D28.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_D29">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Annual employee engagement survey</org:hasName>
+    <skos:prefLabel xml:lang="en">Annual employee engagement survey</skos:prefLabel>
+    <rdfs:label xml:lang="en">Annual employee engagement survey</rdfs:label>
+    <cids:hasDescription>Indicate whether the Firm has any of the following in place: Annual employee engagement survey</cids:hasDescription>
+    <skos:definition xml:lang="en">Indicate whether the Firm has any of the following in place: Annual employee engagement survey</skos:definition>
+    <rdfs:comment xml:lang="en">Indicate whether the Firm has any of the following in place: Annual employee engagement survey</rdfs:comment>
+    <org:hasIdentifier>GPQual_D29</org:hasIdentifier>
+    <skos:notation>GPQual_D29</skos:notation>
+    <cids:forOutcome rdf:resource="#GPQual_C17"/>
+    <skos:note xml:lang="en">Answer: one of “Yes” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I).</skos:note>
+    <dcterms:subject xml:lang="en">Social</dcterms:subject>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D29.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_D66">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Measures and reports GHG emissions across portfolio companies.</org:hasName>
+    <skos:prefLabel xml:lang="en">Measures and reports GHG emissions across portfolio companies.</skos:prefLabel>
+    <rdfs:label xml:lang="en">Measures and reports GHG emissions across portfolio companies.</rdfs:label>
+    <cids:hasDescription>Indicate whether the Firm: Measures and reports GHG emissions across portfolio companies.</cids:hasDescription>
+    <skos:definition xml:lang="en">Indicate whether the Firm: Measures and reports GHG emissions across portfolio companies.</skos:definition>
+    <rdfs:comment xml:lang="en">Indicate whether the Firm: Measures and reports GHG emissions across portfolio companies.</rdfs:comment>
+    <org:hasIdentifier>GPQual_D66</org:hasIdentifier>
+    <skos:notation>GPQual_D66</skos:notation>
+    <cids:forOutcome rdf:resource="#GPQual_C63"/>
+    <skos:note xml:lang="en">Answer: one of “Yes - Measures”, “Yes - Measures and Reports” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I).</skos:note>
+    <dcterms:subject xml:lang="en">Environment</dcterms:subject>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D66.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_D22">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>ESG objectives incorporated into management's performance reviews and compensation mechanisms</org:hasName>
+    <skos:prefLabel xml:lang="en">ESG objectives incorporated into management's performance reviews and compensation mechanisms</skos:prefLabel>
+    <rdfs:label xml:lang="en">ESG objectives incorporated into management's performance reviews and compensation mechanisms</rdfs:label>
+    <cids:hasDescription>Indicate whether the Firm has any of the following in place: ESG objectives incorporated into management's performance reviews and compensation mechanisms</cids:hasDescription>
+    <skos:definition xml:lang="en">Indicate whether the Firm has any of the following in place: ESG objectives incorporated into management's performance reviews and compensation mechanisms</skos:definition>
+    <rdfs:comment xml:lang="en">Indicate whether the Firm has any of the following in place: ESG objectives incorporated into management's performance reviews and compensation mechanisms</rdfs:comment>
+    <org:hasIdentifier>GPQual_D22</org:hasIdentifier>
+    <skos:notation>GPQual_D22</skos:notation>
+    <cids:forOutcome rdf:resource="#GPQual_C17"/>
+    <skos:note xml:lang="en">Answer: one of “Yes” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I).</skos:note>
+    <dcterms:subject xml:lang="en">Governance</dcterms:subject>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D22.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#Portfolio_AB9">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Do you assess if operations pose risks to ecologically sensitive land, local communities, or natural resources, and implement measures to mitigate any identified impacts?</org:hasName>
+    <skos:prefLabel xml:lang="en">Do you assess if operations pose risks to ecologically sensitive land, local communities, or natural resources, and implement measures to mitigate any identified impacts?</skos:prefLabel>
+    <rdfs:label xml:lang="en">Do you assess if operations pose risks to ecologically sensitive land, local communities, or natural resources, and implement measures to mitigate any identified impacts?</rdfs:label>
+    <cids:hasDescription>Do you assess if operations pose risks to ecologically sensitive land, local communities, or natural resources, and implement measures to mitigate any identified impacts?</cids:hasDescription>
+    <skos:definition xml:lang="en">Do you assess if operations pose risks to ecologically sensitive land, local communities, or natural resources, and implement measures to mitigate any identified impacts?</skos:definition>
+    <rdfs:comment xml:lang="en">Do you assess if operations pose risks to ecologically sensitive land, local communities, or natural resources, and implement measures to mitigate any identified impacts?</rdfs:comment>
+    <org:hasIdentifier>Portfolio_AB9</org:hasIdentifier>
+    <skos:notation>Portfolio_AB9</skos:notation>
+    <cids:forOutcome rdf:resource="#Portfolio_AB8"/>
+    <skos:note xml:lang="en">Answer, once per portfolio company (rows 11 to 43): one of “Yes”, “No”, “Not applicable” (column AB).</skos:note>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell AB9.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_D67">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Assists portfolio companies in implementing emission-reduction goals</org:hasName>
+    <skos:prefLabel xml:lang="en">Assists portfolio companies in implementing emission-reduction goals</skos:prefLabel>
+    <rdfs:label xml:lang="en">Assists portfolio companies in implementing emission-reduction goals</rdfs:label>
+    <cids:hasDescription>Indicate whether the Firm: Assists portfolio companies in implementing emission-reduction goals</cids:hasDescription>
+    <skos:definition xml:lang="en">Indicate whether the Firm: Assists portfolio companies in implementing emission-reduction goals</skos:definition>
+    <rdfs:comment xml:lang="en">Indicate whether the Firm: Assists portfolio companies in implementing emission-reduction goals</rdfs:comment>
+    <org:hasIdentifier>GPQual_D67</org:hasIdentifier>
+    <skos:notation>GPQual_D67</skos:notation>
+    <cids:forOutcome rdf:resource="#GPQual_C63"/>
+    <skos:note xml:lang="en">Answer: one of “Yes” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I).</skos:note>
+    <dcterms:subject xml:lang="en">Environment</dcterms:subject>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D67.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_D23">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Regular coverage of ESG topics at AGMs, LPAC meetings, and in regular communications with investors</org:hasName>
+    <skos:prefLabel xml:lang="en">Regular coverage of ESG topics at AGMs, LPAC meetings, and in regular communications with investors</skos:prefLabel>
+    <rdfs:label xml:lang="en">Regular coverage of ESG topics at AGMs, LPAC meetings, and in regular communications with investors</rdfs:label>
+    <cids:hasDescription>Indicate whether the Firm has any of the following in place: Regular coverage of ESG topics at AGMs, LPAC meetings, and in regular communications with investors</cids:hasDescription>
+    <skos:definition xml:lang="en">Indicate whether the Firm has any of the following in place: Regular coverage of ESG topics at AGMs, LPAC meetings, and in regular communications with investors</skos:definition>
+    <rdfs:comment xml:lang="en">Indicate whether the Firm has any of the following in place: Regular coverage of ESG topics at AGMs, LPAC meetings, and in regular communications with investors</rdfs:comment>
+    <org:hasIdentifier>GPQual_D23</org:hasIdentifier>
+    <skos:notation>GPQual_D23</skos:notation>
+    <cids:forOutcome rdf:resource="#GPQual_C17"/>
+    <skos:note xml:lang="en">Answer: one of “Yes - AGM”, “Yes - AGM &amp; LPAC”, “Yes - Regular Communication”, “Yes - All” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I).</skos:note>
+    <dcterms:subject xml:lang="en">Governance</dcterms:subject>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D23.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_D24">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Annual ESG reporting requirement in most recent LPA or side letters</org:hasName>
+    <skos:prefLabel xml:lang="en">Annual ESG reporting requirement in most recent LPA or side letters</skos:prefLabel>
+    <rdfs:label xml:lang="en">Annual ESG reporting requirement in most recent LPA or side letters</rdfs:label>
+    <cids:hasDescription>Indicate whether the Firm has any of the following in place: Annual ESG reporting requirement in most recent LPA or side letters</cids:hasDescription>
+    <skos:definition xml:lang="en">Indicate whether the Firm has any of the following in place: Annual ESG reporting requirement in most recent LPA or side letters</skos:definition>
+    <rdfs:comment xml:lang="en">Indicate whether the Firm has any of the following in place: Annual ESG reporting requirement in most recent LPA or side letters</rdfs:comment>
+    <org:hasIdentifier>GPQual_D24</org:hasIdentifier>
+    <skos:notation>GPQual_D24</skos:notation>
+    <cids:forOutcome rdf:resource="#GPQual_C17"/>
+    <skos:note xml:lang="en">Answer: one of “Yes - LPA”, “Yes - Side Letter”, “Yes - Both” (column G) or “No - Will Develop in Next Fund”, “No - Not Present” (column H), plus a description (column I).</skos:note>
+    <dcterms:subject xml:lang="en">Governance</dcterms:subject>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D24.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#Portfolio_AB8">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell AB8.</skos:historyNote>
+    <cids:hasIndicator rdf:resource="#Portfolio_AB9"/>
+    <cids:forTheme rdf:resource="#Portfolio"/>
+    <skos:notation>Portfolio_AB8</skos:notation>
+    <org:hasIdentifier>Portfolio_AB8</org:hasIdentifier>
+    <rdfs:label xml:lang="en">Biodiversity</rdfs:label>
+    <skos:prefLabel xml:lang="en">Biodiversity</skos:prefLabel>
+    <org:hasName>Biodiversity</org:hasName>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Outcome"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_D25">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Exclusion list to identify clear areas of investment restrictions (e.g., gambling, etc.)</org:hasName>
+    <skos:prefLabel xml:lang="en">Exclusion list to identify clear areas of investment restrictions (e.g., gambling, etc.)</skos:prefLabel>
+    <rdfs:label xml:lang="en">Exclusion list to identify clear areas of investment restrictions (e.g., gambling, etc.)</rdfs:label>
+    <cids:hasDescription>Indicate whether the Firm has any of the following in place: Exclusion list to identify clear areas of investment restrictions (e.g., gambling, etc.)</cids:hasDescription>
+    <skos:definition xml:lang="en">Indicate whether the Firm has any of the following in place: Exclusion list to identify clear areas of investment restrictions (e.g., gambling, etc.)</skos:definition>
+    <rdfs:comment xml:lang="en">Indicate whether the Firm has any of the following in place: Exclusion list to identify clear areas of investment restrictions (e.g., gambling, etc.)</rdfs:comment>
+    <org:hasIdentifier>GPQual_D25</org:hasIdentifier>
+    <skos:notation>GPQual_D25</skos:notation>
+    <cids:forOutcome rdf:resource="#GPQual_C17"/>
+    <skos:note xml:lang="en">Answer: one of “Yes” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I).</skos:note>
+    <dcterms:subject xml:lang="en">Governance</dcterms:subject>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D25.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_C6">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Prepared By</org:hasName>
+    <skos:prefLabel xml:lang="en">Prepared By</skos:prefLabel>
+    <rdfs:label xml:lang="en">Prepared By</rdfs:label>
+    <cids:hasDescription>Prepared By</cids:hasDescription>
+    <skos:definition xml:lang="en">Prepared By</skos:definition>
+    <rdfs:comment xml:lang="en">Prepared By</rdfs:comment>
+    <org:hasIdentifier>GPQual_C6</org:hasIdentifier>
+    <skos:notation>GPQual_C6</skos:notation>
+    <cids:forOutcome rdf:resource="#GPQual_General"/>
+    <skos:note xml:lang="en">Answer: free text (cell E6, placeholder “Name, Title”).</skos:note>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell C6.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_D20">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>A Sustainability Policy or ESG Policy in place that includes scope, commitments, oversight and management.</org:hasName>
+    <skos:prefLabel xml:lang="en">A Sustainability Policy or ESG Policy in place that includes scope, commitments, oversight and management.</skos:prefLabel>
+    <rdfs:label xml:lang="en">A Sustainability Policy or ESG Policy in place that includes scope, commitments, oversight and management.</rdfs:label>
+    <cids:hasDescription>Indicate whether the Firm has any of the following in place: A Sustainability Policy or ESG Policy in place that includes scope, commitments, oversight and management.</cids:hasDescription>
+    <skos:definition xml:lang="en">Indicate whether the Firm has any of the following in place: A Sustainability Policy or ESG Policy in place that includes scope, commitments, oversight and management.</skos:definition>
+    <rdfs:comment xml:lang="en">Indicate whether the Firm has any of the following in place: A Sustainability Policy or ESG Policy in place that includes scope, commitments, oversight and management.</rdfs:comment>
+    <org:hasIdentifier>GPQual_D20</org:hasIdentifier>
+    <skos:notation>GPQual_D20</skos:notation>
+    <cids:forOutcome rdf:resource="#GPQual_C17"/>
+    <skos:note xml:lang="en">Answer: one of “Yes - all”, “Yes - only the scope of our policy”, “Yes - only the scope and commitments”, “Yes - only the scope and who is responsible” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I).</skos:note>
+    <dcterms:subject xml:lang="en">Governance</dcterms:subject>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D20.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_C43">
+    <skos:inScheme rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Outcome"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>ESG – Risk (Historical ESG Incidents)</org:hasName>
+    <skos:prefLabel xml:lang="en">ESG – Risk (Historical ESG Incidents)</skos:prefLabel>
+    <rdfs:label xml:lang="en">ESG – Risk (Historical ESG Incidents)</rdfs:label>
+    <org:hasIdentifier>GPQual_C43</org:hasIdentifier>
+    <skos:notation>GPQual_C43</skos:notation>
+    <cids:forTheme rdf:resource="#GPQual"/>
+    <cids:hasIndicator rdf:resource="#GPQual_D46"/>
+    <cids:hasIndicator rdf:resource="#GPQual_D47"/>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell C43.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_D21">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>ESG oversight responsibility that lies with key investment decision maker</org:hasName>
+    <skos:prefLabel xml:lang="en">ESG oversight responsibility that lies with key investment decision maker</skos:prefLabel>
+    <rdfs:label xml:lang="en">ESG oversight responsibility that lies with key investment decision maker</rdfs:label>
+    <cids:hasDescription>Indicate whether the Firm has any of the following in place: ESG oversight responsibility that lies with key investment decision maker</cids:hasDescription>
+    <skos:definition xml:lang="en">Indicate whether the Firm has any of the following in place: ESG oversight responsibility that lies with key investment decision maker</skos:definition>
+    <rdfs:comment xml:lang="en">Indicate whether the Firm has any of the following in place: ESG oversight responsibility that lies with key investment decision maker</rdfs:comment>
+    <org:hasIdentifier>GPQual_D21</org:hasIdentifier>
+    <skos:notation>GPQual_D21</skos:notation>
+    <cids:forOutcome rdf:resource="#GPQual_C17"/>
+    <skos:note xml:lang="en">Answer: one of “Yes” (column G) or “No - we don't have oversight established” (column H), plus a description (column I).</skos:note>
+    <dcterms:subject xml:lang="en">Governance</dcterms:subject>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D21.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#Portfolio_R8">
+    <skos:inScheme rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Outcome"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Employee Engagement &amp; Protection</org:hasName>
+    <skos:prefLabel xml:lang="en">Employee Engagement &amp; Protection</skos:prefLabel>
+    <rdfs:label xml:lang="en">Employee Engagement &amp; Protection</rdfs:label>
+    <org:hasIdentifier>Portfolio_R8</org:hasIdentifier>
+    <skos:notation>Portfolio_R8</skos:notation>
+    <cids:forTheme rdf:resource="#Portfolio"/>
+    <cids:hasIndicator rdf:resource="#Portfolio_R9"/>
+    <cids:hasIndicator rdf:resource="#Portfolio_S9"/>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell R8.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#Portfolio_R9">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Employee engagement survey conducted</org:hasName>
+    <skos:prefLabel xml:lang="en">Employee engagement survey conducted</skos:prefLabel>
+    <rdfs:label xml:lang="en">Employee engagement survey conducted</rdfs:label>
+    <cids:hasDescription>Employee engagement survey conducted</cids:hasDescription>
+    <skos:definition xml:lang="en">Employee engagement survey conducted</skos:definition>
+    <rdfs:comment xml:lang="en">Employee engagement survey conducted</rdfs:comment>
+    <org:hasIdentifier>Portfolio_R9</org:hasIdentifier>
+    <skos:notation>Portfolio_R9</skos:notation>
+    <cids:forOutcome rdf:resource="#Portfolio_R8"/>
+    <skos:note xml:lang="en">Answer, once per portfolio company (rows 11 to 43): one of “Yes”, “No” (column R).</skos:note>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell R9.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_D60">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Corporate policy or guidelines that promote alternatives to air travel for business purposes?</org:hasName>
+    <skos:prefLabel xml:lang="en">Corporate policy or guidelines that promote alternatives to air travel for business purposes?</skos:prefLabel>
+    <rdfs:label xml:lang="en">Corporate policy or guidelines that promote alternatives to air travel for business purposes?</rdfs:label>
+    <cids:hasDescription>Indicate whether the Firm has any of the following in place: Corporate policy or guidelines that promote alternatives to air travel for business purposes?</cids:hasDescription>
+    <skos:definition xml:lang="en">Indicate whether the Firm has any of the following in place: Corporate policy or guidelines that promote alternatives to air travel for business purposes?</skos:definition>
+    <rdfs:comment xml:lang="en">Indicate whether the Firm has any of the following in place: Corporate policy or guidelines that promote alternatives to air travel for business purposes?</rdfs:comment>
+    <org:hasIdentifier>GPQual_D60</org:hasIdentifier>
+    <skos:notation>GPQual_D60</skos:notation>
+    <cids:forOutcome rdf:resource="#GPQual_C54"/>
+    <skos:note xml:lang="en">Answer: one of “Yes” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I).</skos:note>
+    <dcterms:subject xml:lang="en">Environment</dcterms:subject>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D60.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_D61">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>A third party or expert that tracks carbon emissions</org:hasName>
+    <skos:prefLabel xml:lang="en">A third party or expert that tracks carbon emissions</skos:prefLabel>
+    <rdfs:label xml:lang="en">A third party or expert that tracks carbon emissions</rdfs:label>
+    <cids:hasDescription>Indicate whether the Firm has any of the following in place: A third party or expert that tracks carbon emissions</cids:hasDescription>
+    <skos:definition xml:lang="en">Indicate whether the Firm has any of the following in place: A third party or expert that tracks carbon emissions</skos:definition>
+    <rdfs:comment xml:lang="en">Indicate whether the Firm has any of the following in place: A third party or expert that tracks carbon emissions</rdfs:comment>
+    <org:hasIdentifier>GPQual_D61</org:hasIdentifier>
+    <skos:notation>GPQual_D61</skos:notation>
+    <cids:forOutcome rdf:resource="#GPQual_C54"/>
+    <skos:note xml:lang="en">Answer: one of “Yes” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I).</skos:note>
+    <dcterms:subject xml:lang="en">Environment</dcterms:subject>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D61.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#Portfolio_J9">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Measures and reports greenhouse gas (GHG) emissions</org:hasName>
+    <skos:prefLabel xml:lang="en">Measures and reports greenhouse gas (GHG) emissions</skos:prefLabel>
+    <rdfs:label xml:lang="en">Measures and reports greenhouse gas (GHG) emissions</rdfs:label>
+    <cids:hasDescription>Measures and reports greenhouse gas (GHG) emissions</cids:hasDescription>
+    <skos:definition xml:lang="en">Measures and reports greenhouse gas (GHG) emissions</skos:definition>
+    <rdfs:comment xml:lang="en">Measures and reports greenhouse gas (GHG) emissions</rdfs:comment>
+    <org:hasIdentifier>Portfolio_J9</org:hasIdentifier>
+    <skos:notation>Portfolio_J9</skos:notation>
+    <cids:forOutcome rdf:resource="#Portfolio_General"/>
+    <skos:note xml:lang="en">Answer, once per portfolio company (rows 11 to 43): one of “Yes”, “No” (column J).</skos:note>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell J9.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#Portfolio_N8">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell N8.</skos:historyNote>
+    <cids:hasIndicator rdf:resource="#Portfolio_N9"/>
+    <cids:forTheme rdf:resource="#Portfolio"/>
+    <skos:notation>Portfolio_N8</skos:notation>
+    <org:hasIdentifier>Portfolio_N8</org:hasIdentifier>
+    <rdfs:label xml:lang="en">Supply Chain</rdfs:label>
+    <skos:prefLabel xml:lang="en">Supply Chain</skos:prefLabel>
+    <org:hasName>Supply Chain</org:hasName>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Outcome"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#Portfolio_N9">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Due diligence on supply chain conducted against risks and human rights violations</org:hasName>
+    <skos:prefLabel xml:lang="en">Due diligence on supply chain conducted against risks and human rights violations</skos:prefLabel>
+    <rdfs:label xml:lang="en">Due diligence on supply chain conducted against risks and human rights violations</rdfs:label>
+    <cids:hasDescription>Due diligence on supply chain conducted against risks and human rights violations</cids:hasDescription>
+    <skos:definition xml:lang="en">Due diligence on supply chain conducted against risks and human rights violations</skos:definition>
+    <rdfs:comment xml:lang="en">Due diligence on supply chain conducted against risks and human rights violations</rdfs:comment>
+    <org:hasIdentifier>Portfolio_N9</org:hasIdentifier>
+    <skos:notation>Portfolio_N9</skos:notation>
+    <cids:forOutcome rdf:resource="#Portfolio_N8"/>
+    <skos:note xml:lang="en">Answer, once per portfolio company (rows 11 to 43): one of “Yes”, “No” (column N).</skos:note>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell N9.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_D59">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Commitment or initiative to offset carbon emissions</org:hasName>
+    <skos:prefLabel xml:lang="en">Commitment or initiative to offset carbon emissions</skos:prefLabel>
+    <rdfs:label xml:lang="en">Commitment or initiative to offset carbon emissions</rdfs:label>
+    <cids:hasDescription>Indicate whether the Firm has any of the following in place: Commitment or initiative to offset carbon emissions</cids:hasDescription>
+    <skos:definition xml:lang="en">Indicate whether the Firm has any of the following in place: Commitment or initiative to offset carbon emissions</skos:definition>
+    <rdfs:comment xml:lang="en">Indicate whether the Firm has any of the following in place: Commitment or initiative to offset carbon emissions</rdfs:comment>
+    <org:hasIdentifier>GPQual_D59</org:hasIdentifier>
+    <skos:notation>GPQual_D59</skos:notation>
+    <cids:forOutcome rdf:resource="#GPQual_C54"/>
+    <skos:note xml:lang="en">Answer: one of “Yes” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I).</skos:note>
+    <dcterms:subject xml:lang="en">Environment</dcterms:subject>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D59.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_D15">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>To what extent has adopting ESG practices had an impact on your firm or portfolio companies?</org:hasName>
+    <skos:prefLabel xml:lang="en">To what extent has adopting ESG practices had an impact on your firm or portfolio companies?</skos:prefLabel>
+    <rdfs:label xml:lang="en">To what extent has adopting ESG practices had an impact on your firm or portfolio companies?</rdfs:label>
+    <cids:hasDescription>To what extent has adopting ESG practices had an impact on your firm or portfolio companies?
+
+Please use a 1 to 5 scale where 1 means very negative impact, 3 means no impact/neutral impact, and 5 means very positive impact. “Impact” may include financial performance, talent attraction/retention, risk management, decision making and innovation, reporting, reputation, or LP relationships.</cids:hasDescription>
+    <skos:definition xml:lang="en">To what extent has adopting ESG practices had an impact on your firm or portfolio companies?
+
+Please use a 1 to 5 scale where 1 means very negative impact, 3 means no impact/neutral impact, and 5 means very positive impact. “Impact” may include financial performance, talent attraction/retention, risk management, decision making and innovation, reporting, reputation, or LP relationships.</skos:definition>
+    <rdfs:comment xml:lang="en">To what extent has adopting ESG practices had an impact on your firm or portfolio companies?
+
+Please use a 1 to 5 scale where 1 means very negative impact, 3 means no impact/neutral impact, and 5 means very positive impact. “Impact” may include financial performance, talent attraction/retention, risk management, decision making and innovation, reporting, reputation, or LP relationships.</rdfs:comment>
+    <org:hasIdentifier>GPQual_D15</org:hasIdentifier>
+    <skos:notation>GPQual_D15</skos:notation>
+    <cids:forOutcome rdf:resource="#GPQual_C13"/>
+    <skos:note xml:lang="en">Answer: a score from 1 to 5 (column G), plus a description (column I).</skos:note>
+    <dcterms:subject xml:lang="en">Governance</dcterms:subject>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D15.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#Portfolio_AA9">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Do you assess if water-related risks—such as scarcity, quality issues, or overuse—could affect your operations or supply chain, and implement measures to manage any identified risks?</org:hasName>
+    <skos:prefLabel xml:lang="en">Do you assess if water-related risks—such as scarcity, quality issues, or overuse—could affect your operations or supply chain, and implement measures to manage any identified risks?</skos:prefLabel>
+    <rdfs:label xml:lang="en">Do you assess if water-related risks—such as scarcity, quality issues, or overuse—could affect your operations or supply chain, and implement measures to manage any identified risks?</rdfs:label>
+    <cids:hasDescription>Do you assess if water-related risks—such as scarcity, quality issues, or overuse—could affect your operations or supply chain, and implement measures to manage any identified risks?</cids:hasDescription>
+    <skos:definition xml:lang="en">Do you assess if water-related risks—such as scarcity, quality issues, or overuse—could affect your operations or supply chain, and implement measures to manage any identified risks?</skos:definition>
+    <rdfs:comment xml:lang="en">Do you assess if water-related risks—such as scarcity, quality issues, or overuse—could affect your operations or supply chain, and implement measures to manage any identified risks?</rdfs:comment>
+    <org:hasIdentifier>Portfolio_AA9</org:hasIdentifier>
+    <skos:notation>Portfolio_AA9</skos:notation>
+    <cids:forOutcome rdf:resource="#Portfolio_AA8"/>
+    <skos:note xml:lang="en">Answer, once per portfolio company (rows 11 to 43): one of “Yes”, “No”, “Not applicable” (column AA).</skos:note>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell AA9.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#Portfolio_AA8">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell AA8.</skos:historyNote>
+    <cids:hasIndicator rdf:resource="#Portfolio_AA9"/>
+    <cids:forTheme rdf:resource="#Portfolio"/>
+    <skos:notation>Portfolio_AA8</skos:notation>
+    <org:hasIdentifier>Portfolio_AA8</org:hasIdentifier>
+    <rdfs:label xml:lang="en">Water</rdfs:label>
+    <skos:prefLabel xml:lang="en">Water</skos:prefLabel>
+    <org:hasName>Water</org:hasName>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Outcome"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_D57">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Measures and reports greenhouse gas (GHG) emissions</org:hasName>
+    <skos:prefLabel xml:lang="en">Measures and reports greenhouse gas (GHG) emissions</skos:prefLabel>
+    <rdfs:label xml:lang="en">Measures and reports greenhouse gas (GHG) emissions</rdfs:label>
+    <cids:hasDescription>Indicate whether the Firm has any of the following in place: Measures and reports greenhouse gas (GHG) emissions</cids:hasDescription>
+    <skos:definition xml:lang="en">Indicate whether the Firm has any of the following in place: Measures and reports greenhouse gas (GHG) emissions</skos:definition>
+    <rdfs:comment xml:lang="en">Indicate whether the Firm has any of the following in place: Measures and reports greenhouse gas (GHG) emissions</rdfs:comment>
+    <org:hasIdentifier>GPQual_D57</org:hasIdentifier>
+    <skos:notation>GPQual_D57</skos:notation>
+    <cids:forOutcome rdf:resource="#GPQual_C54"/>
+    <skos:note xml:lang="en">Answer: one of “Yes - Measures”, “Yes - Measures and Reports” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I).</skos:note>
+    <dcterms:subject xml:lang="en">Environment</dcterms:subject>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D57.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_D58">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Measurable target and timeline for GHG emissions reduction</org:hasName>
+    <skos:prefLabel xml:lang="en">Measurable target and timeline for GHG emissions reduction</skos:prefLabel>
+    <rdfs:label xml:lang="en">Measurable target and timeline for GHG emissions reduction</rdfs:label>
+    <cids:hasDescription>Indicate whether the Firm has any of the following in place: Measurable target and timeline for GHG emissions reduction</cids:hasDescription>
+    <skos:definition xml:lang="en">Indicate whether the Firm has any of the following in place: Measurable target and timeline for GHG emissions reduction</skos:definition>
+    <rdfs:comment xml:lang="en">Indicate whether the Firm has any of the following in place: Measurable target and timeline for GHG emissions reduction</rdfs:comment>
+    <org:hasIdentifier>GPQual_D58</org:hasIdentifier>
+    <skos:notation>GPQual_D58</skos:notation>
+    <cids:forOutcome rdf:resource="#GPQual_C54"/>
+    <skos:note xml:lang="en">Answer: one of “Yes (Please Specify)” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I).</skos:note>
+    <dcterms:subject xml:lang="en">Environment</dcterms:subject>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D58.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_D14">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>What is the primary reason your firm engages in ESG practices?</org:hasName>
+    <skos:prefLabel xml:lang="en">What is the primary reason your firm engages in ESG practices?</skos:prefLabel>
+    <rdfs:label xml:lang="en">What is the primary reason your firm engages in ESG practices?</rdfs:label>
+    <cids:hasDescription>What is the primary reason your firm engages in ESG practices?</cids:hasDescription>
+    <skos:definition xml:lang="en">What is the primary reason your firm engages in ESG practices?</skos:definition>
+    <rdfs:comment xml:lang="en">What is the primary reason your firm engages in ESG practices?</rdfs:comment>
+    <org:hasIdentifier>GPQual_D14</org:hasIdentifier>
+    <skos:notation>GPQual_D14</skos:notation>
+    <cids:forOutcome rdf:resource="#GPQual_C13"/>
+    <skos:note xml:lang="en">Answer: one of “LP/Investor or other stakeholder expectations”, “Talent attraction and retention”, “Risk management”, “Competitive differentiation”, “Improved decision-making and innovation”, “N/A” (column G), plus a description (column I).</skos:note>
+    <dcterms:subject xml:lang="en">Governance</dcterms:subject>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D14.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_C32">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Outcome"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>ESG – Portfolio (Investing &amp; Monitoring)</org:hasName>
+    <skos:prefLabel xml:lang="en">ESG – Portfolio (Investing &amp; Monitoring)</skos:prefLabel>
+    <rdfs:label xml:lang="en">ESG – Portfolio (Investing &amp; Monitoring)</rdfs:label>
+    <org:hasIdentifier>GPQual_C32</org:hasIdentifier>
+    <skos:notation>GPQual_C32</skos:notation>
+    <cids:forTheme rdf:resource="#GPQual"/>
+    <cids:hasIndicator rdf:resource="#GPQual_D35"/>
+    <cids:hasIndicator rdf:resource="#GPQual_D36"/>
+    <cids:hasIndicator rdf:resource="#GPQual_D37"/>
+    <cids:hasIndicator rdf:resource="#GPQual_D38"/>
+    <cids:hasIndicator rdf:resource="#GPQual_D39"/>
+    <cids:hasIndicator rdf:resource="#GPQual_D40"/>
+    <cids:hasIndicator rdf:resource="#GPQual_D41"/>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell C32.</skos:historyNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_C71">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Please provide any additional information relevant to the Firm's ESG and Climate initiatives beyond the detail captured above.</org:hasName>
+    <skos:prefLabel xml:lang="en">Please provide any additional information relevant to the Firm's ESG and Climate initiatives beyond the detail captured above.</skos:prefLabel>
+    <rdfs:label xml:lang="en">Please provide any additional information relevant to the Firm's ESG and Climate initiatives beyond the detail captured above.</rdfs:label>
+    <cids:hasDescription>Please provide any additional information relevant to the Firm's ESG and Climate initiatives beyond the detail captured above.</cids:hasDescription>
+    <skos:definition xml:lang="en">Please provide any additional information relevant to the Firm's ESG and Climate initiatives beyond the detail captured above.</skos:definition>
+    <rdfs:comment xml:lang="en">Please provide any additional information relevant to the Firm's ESG and Climate initiatives beyond the detail captured above.</rdfs:comment>
+    <org:hasIdentifier>GPQual_C71</org:hasIdentifier>
+    <skos:notation>GPQual_C71</skos:notation>
+    <cids:forOutcome rdf:resource="#GPQual_General"/>
+    <skos:note xml:lang="en">Answer: free text (cell C72).</skos:note>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell C71.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://ontology.commonapproach.org/cids#bdc">
+    <org:hasLegalName>Business Development Bank of Canada</org:hasLegalName>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Organization"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#Portfolio_Q9">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Data/cybersecurity incidents reported to board (if applicable)</org:hasName>
+    <skos:prefLabel xml:lang="en">Data/cybersecurity incidents reported to board (if applicable)</skos:prefLabel>
+    <rdfs:label xml:lang="en">Data/cybersecurity incidents reported to board (if applicable)</rdfs:label>
+    <cids:hasDescription>Data/cybersecurity incidents reported to board (if applicable)</cids:hasDescription>
+    <skos:definition xml:lang="en">Data/cybersecurity incidents reported to board (if applicable)</skos:definition>
+    <rdfs:comment xml:lang="en">Data/cybersecurity incidents reported to board (if applicable)</rdfs:comment>
+    <org:hasIdentifier>Portfolio_Q9</org:hasIdentifier>
+    <skos:notation>Portfolio_Q9</skos:notation>
+    <cids:forOutcome rdf:resource="#Portfolio_P8"/>
+    <skos:note xml:lang="en">Answer, once per portfolio company (rows 11 to 43): one of “Yes”, “No” (column Q).</skos:note>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell Q9.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#Portfolio_I9">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Rationale for Non-Disclosure, if Applicable</org:hasName>
+    <skos:prefLabel xml:lang="en">Rationale for Non-Disclosure, if Applicable</skos:prefLabel>
+    <rdfs:label xml:lang="en">Rationale for Non-Disclosure, if Applicable</rdfs:label>
+    <cids:hasDescription>Rationale for Non-Disclosure, if Applicable</cids:hasDescription>
+    <skos:definition xml:lang="en">Rationale for Non-Disclosure, if Applicable</skos:definition>
+    <rdfs:comment xml:lang="en">Rationale for Non-Disclosure, if Applicable</rdfs:comment>
+    <org:hasIdentifier>Portfolio_I9</org:hasIdentifier>
+    <skos:notation>Portfolio_I9</skos:notation>
+    <cids:forOutcome rdf:resource="#Portfolio_General"/>
+    <skos:note xml:lang="en">Answer, once per portfolio company (rows 11 to 43): one of “Data not requested”, “Data requested, no response from Company”, “Data requested, Company refused to comply”, “Data requested, no data available”, “Exited company as of December 31” (column I).</skos:note>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell I9.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#Portfolio_M9">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>ESG oversight committee or ESG responsibility at the board level in place</org:hasName>
+    <skos:prefLabel xml:lang="en">ESG oversight committee or ESG responsibility at the board level in place</skos:prefLabel>
+    <rdfs:label xml:lang="en">ESG oversight committee or ESG responsibility at the board level in place</rdfs:label>
+    <cids:hasDescription>ESG oversight committee or ESG responsibility at the board level in place</cids:hasDescription>
+    <skos:definition xml:lang="en">ESG oversight committee or ESG responsibility at the board level in place</skos:definition>
+    <rdfs:comment xml:lang="en">ESG oversight committee or ESG responsibility at the board level in place</rdfs:comment>
+    <org:hasIdentifier>Portfolio_M9</org:hasIdentifier>
+    <skos:notation>Portfolio_M9</skos:notation>
+    <cids:forOutcome rdf:resource="#Portfolio_L8"/>
+    <skos:note xml:lang="en">Answer, once per portfolio company (rows 11 to 43): one of “Yes”, “No” (column M).</skos:note>
+    <cids:hasCode rdf:resource="IrisMetric53#OI1984"/>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell M9.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#Portfolio_G9">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>ESG Policy / Sustainability policy in place</org:hasName>
+    <skos:prefLabel xml:lang="en">ESG Policy / Sustainability policy in place</skos:prefLabel>
+    <rdfs:label xml:lang="en">ESG Policy / Sustainability policy in place</rdfs:label>
+    <cids:hasDescription>ESG Policy / Sustainability policy in place</cids:hasDescription>
+    <skos:definition xml:lang="en">ESG Policy / Sustainability policy in place</skos:definition>
+    <rdfs:comment xml:lang="en">ESG Policy / Sustainability policy in place</rdfs:comment>
+    <org:hasIdentifier>Portfolio_G9</org:hasIdentifier>
+    <skos:notation>Portfolio_G9</skos:notation>
+    <cids:forOutcome rdf:resource="#Portfolio_General"/>
+    <skos:note xml:lang="en">Answer, once per portfolio company (rows 11 to 43): one of “Yes”, “No” (column G).</skos:note>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell G9.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_D46">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Data related breaches or cybersecurity incidents within the last 3 years</org:hasName>
+    <skos:prefLabel xml:lang="en">Data related breaches or cybersecurity incidents within the last 3 years</skos:prefLabel>
+    <rdfs:label xml:lang="en">Data related breaches or cybersecurity incidents within the last 3 years</rdfs:label>
+    <cids:hasDescription>Indicate whether the Firm has experienced: Data related breaches or cybersecurity incidents within the last 3 years</cids:hasDescription>
+    <skos:definition xml:lang="en">Indicate whether the Firm has experienced: Data related breaches or cybersecurity incidents within the last 3 years</skos:definition>
+    <rdfs:comment xml:lang="en">Indicate whether the Firm has experienced: Data related breaches or cybersecurity incidents within the last 3 years</rdfs:comment>
+    <org:hasIdentifier>GPQual_D46</org:hasIdentifier>
+    <skos:notation>GPQual_D46</skos:notation>
+    <cids:forOutcome rdf:resource="#GPQual_C43"/>
+    <skos:note xml:lang="en">Answer: one of “Yes (Please Describe)” (column G) or “No Incidents”, “No - Do Not Track” (column H), plus a description (column I).</skos:note>
+    <dcterms:subject xml:lang="en">Governance</dcterms:subject>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D46.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_D47">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Other ESG-related incidents within the last 3 years (e.g., reputational risk, regulatory investigation, ethical breaches, etc.)</org:hasName>
+    <skos:prefLabel xml:lang="en">Other ESG-related incidents within the last 3 years (e.g., reputational risk, regulatory investigation, ethical breaches, etc.)</skos:prefLabel>
+    <rdfs:label xml:lang="en">Other ESG-related incidents within the last 3 years (e.g., reputational risk, regulatory investigation, ethical breaches, etc.)</rdfs:label>
+    <cids:hasDescription>Indicate whether the Firm has experienced: Other ESG-related incidents within the last 3 years (e.g., reputational risk, regulatory investigation, ethical breaches, etc.)</cids:hasDescription>
+    <skos:definition xml:lang="en">Indicate whether the Firm has experienced: Other ESG-related incidents within the last 3 years (e.g., reputational risk, regulatory investigation, ethical breaches, etc.)</skos:definition>
+    <rdfs:comment xml:lang="en">Indicate whether the Firm has experienced: Other ESG-related incidents within the last 3 years (e.g., reputational risk, regulatory investigation, ethical breaches, etc.)</rdfs:comment>
+    <org:hasIdentifier>GPQual_D47</org:hasIdentifier>
+    <skos:notation>GPQual_D47</skos:notation>
+    <cids:forOutcome rdf:resource="#GPQual_C43"/>
+    <skos:note xml:lang="en">Answer: one of “Yes (Please Describe)” (column G) or “No - No Incidents”, “No - Do Not Track” (column H), plus a description (column I).</skos:note>
+    <dcterms:subject xml:lang="en">Governance</dcterms:subject>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D47.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_D40">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Cybersecurity and data privacy risk management systems are in place and actively monitored</org:hasName>
+    <skos:prefLabel xml:lang="en">Cybersecurity and data privacy risk management systems are in place and actively monitored</skos:prefLabel>
+    <rdfs:label xml:lang="en">Cybersecurity and data privacy risk management systems are in place and actively monitored</rdfs:label>
+    <cids:hasDescription>Indicate whether the Firm: Cybersecurity and data privacy risk management systems are in place and actively monitored</cids:hasDescription>
+    <skos:definition xml:lang="en">Indicate whether the Firm: Cybersecurity and data privacy risk management systems are in place and actively monitored</skos:definition>
+    <rdfs:comment xml:lang="en">Indicate whether the Firm: Cybersecurity and data privacy risk management systems are in place and actively monitored</rdfs:comment>
+    <org:hasIdentifier>GPQual_D40</org:hasIdentifier>
+    <skos:notation>GPQual_D40</skos:notation>
+    <cids:forOutcome rdf:resource="#GPQual_C32"/>
+    <skos:note xml:lang="en">Answer: one of “Yes” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I).</skos:note>
+    <dcterms:subject xml:lang="en">Governance</dcterms:subject>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D40.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_C63">
+    <skos:inScheme rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Outcome"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Climate – Portfolio (Investing &amp; Monitoring)</org:hasName>
+    <skos:prefLabel xml:lang="en">Climate – Portfolio (Investing &amp; Monitoring)</skos:prefLabel>
+    <rdfs:label xml:lang="en">Climate – Portfolio (Investing &amp; Monitoring)</rdfs:label>
+    <org:hasIdentifier>GPQual_C63</org:hasIdentifier>
+    <skos:notation>GPQual_C63</skos:notation>
+    <cids:forTheme rdf:resource="#GPQual"/>
+    <cids:hasIndicator rdf:resource="#GPQual_D66"/>
+    <cids:hasIndicator rdf:resource="#GPQual_D67"/>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell C63.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_D41">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Conducts training and/or provides resources on ESG related issues to support portfolio companies</org:hasName>
+    <skos:prefLabel xml:lang="en">Conducts training and/or provides resources on ESG related issues to support portfolio companies</skos:prefLabel>
+    <rdfs:label xml:lang="en">Conducts training and/or provides resources on ESG related issues to support portfolio companies</rdfs:label>
+    <cids:hasDescription>Indicate whether the Firm: Conducts training and/or provides resources on ESG related issues to support portfolio companies</cids:hasDescription>
+    <skos:definition xml:lang="en">Indicate whether the Firm: Conducts training and/or provides resources on ESG related issues to support portfolio companies</skos:definition>
+    <rdfs:comment xml:lang="en">Indicate whether the Firm: Conducts training and/or provides resources on ESG related issues to support portfolio companies</rdfs:comment>
+    <org:hasIdentifier>GPQual_D41</org:hasIdentifier>
+    <skos:notation>GPQual_D41</skos:notation>
+    <cids:forOutcome rdf:resource="#GPQual_C32"/>
+    <skos:note xml:lang="en">Answer: one of “Yes (Please Describe)” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I).</skos:note>
+    <dcterms:subject xml:lang="en">Governance</dcterms:subject>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D41.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative.</skos:historyNote>
+    <skos:notation>GPQual</skos:notation>
+    <org:hasIdentifier>GPQual</org:hasIdentifier>
+    <rdfs:label xml:lang="en">GP - Qualitative</rdfs:label>
+    <skos:prefLabel xml:lang="en">GP - Qualitative</skos:prefLabel>
+    <org:hasName>GP - Qualitative</org:hasName>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Theme"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#Portfolio_P8">
+    <skos:inScheme rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Outcome"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Cybersecurity</org:hasName>
+    <skos:prefLabel xml:lang="en">Cybersecurity</skos:prefLabel>
+    <rdfs:label xml:lang="en">Cybersecurity</rdfs:label>
+    <org:hasIdentifier>Portfolio_P8</org:hasIdentifier>
+    <skos:notation>Portfolio_P8</skos:notation>
+    <cids:forTheme rdf:resource="#Portfolio"/>
+    <cids:hasIndicator rdf:resource="#Portfolio_P9"/>
+    <cids:hasIndicator rdf:resource="#Portfolio_Q9"/>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell P8.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#Portfolio">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG.</skos:historyNote>
+    <skos:notation>Portfolio</skos:notation>
+    <org:hasIdentifier>Portfolio</org:hasIdentifier>
+    <rdfs:label xml:lang="en">Portfolio - ESG</rdfs:label>
+    <skos:prefLabel xml:lang="en">Portfolio - ESG</skos:prefLabel>
+    <org:hasName>Portfolio - ESG</org:hasName>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Theme"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#Portfolio_P9">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Procedures in place to protect against cybersecurity and data privacy risks</org:hasName>
+    <skos:prefLabel xml:lang="en">Procedures in place to protect against cybersecurity and data privacy risks</skos:prefLabel>
+    <rdfs:label xml:lang="en">Procedures in place to protect against cybersecurity and data privacy risks</rdfs:label>
+    <cids:hasDescription>Procedures in place to protect against cybersecurity and data privacy risks</cids:hasDescription>
+    <skos:definition xml:lang="en">Procedures in place to protect against cybersecurity and data privacy risks</skos:definition>
+    <rdfs:comment xml:lang="en">Procedures in place to protect against cybersecurity and data privacy risks</rdfs:comment>
+    <org:hasIdentifier>Portfolio_P9</org:hasIdentifier>
+    <skos:notation>Portfolio_P9</skos:notation>
+    <cids:forOutcome rdf:resource="#Portfolio_P8"/>
+    <skos:note xml:lang="en">Answer, once per portfolio company (rows 11 to 43): one of “Yes”, “No” (column P).</skos:note>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell P9.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#Portfolio_General">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Outcome"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>General</org:hasName>
+    <skos:prefLabel xml:lang="en">General</skos:prefLabel>
+    <rdfs:label xml:lang="en">General</rdfs:label>
+    <org:hasIdentifier>Portfolio_General</org:hasIdentifier>
+    <skos:notation>Portfolio_General</skos:notation>
+    <cids:forTheme rdf:resource="#Portfolio"/>
+    <cids:hasIndicator rdf:resource="#Portfolio_E9"/>
+    <cids:hasIndicator rdf:resource="#Portfolio_F9"/>
+    <cids:hasIndicator rdf:resource="#Portfolio_G9"/>
+    <cids:hasIndicator rdf:resource="#Portfolio_H9"/>
+    <cids:hasIndicator rdf:resource="#Portfolio_I9"/>
+    <cids:hasIndicator rdf:resource="#Portfolio_J9"/>
+    <cids:hasIndicator rdf:resource="#Portfolio_K9"/>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#Portfolio_H9">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>ESG Metrics Tracked &amp; Reported</org:hasName>
+    <skos:prefLabel xml:lang="en">ESG Metrics Tracked &amp; Reported</skos:prefLabel>
+    <rdfs:label xml:lang="en">ESG Metrics Tracked &amp; Reported</rdfs:label>
+    <cids:hasDescription>ESG Metrics Tracked &amp; Reported</cids:hasDescription>
+    <skos:definition xml:lang="en">ESG Metrics Tracked &amp; Reported</skos:definition>
+    <rdfs:comment xml:lang="en">ESG Metrics Tracked &amp; Reported</rdfs:comment>
+    <org:hasIdentifier>Portfolio_H9</org:hasIdentifier>
+    <skos:notation>Portfolio_H9</skos:notation>
+    <cids:forOutcome rdf:resource="#Portfolio_General"/>
+    <skos:note xml:lang="en">Answer, once per portfolio company (rows 11 to 43): one of “Yes”, “No” (column H).</skos:note>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell H9.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#Portfolio_L8">
+    <skos:inScheme rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Outcome"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Board</org:hasName>
+    <skos:prefLabel xml:lang="en">Board</skos:prefLabel>
+    <rdfs:label xml:lang="en">Board</rdfs:label>
+    <org:hasIdentifier>Portfolio_L8</org:hasIdentifier>
+    <skos:notation>Portfolio_L8</skos:notation>
+    <cids:forTheme rdf:resource="#Portfolio"/>
+    <cids:hasIndicator rdf:resource="#Portfolio_L9"/>
+    <cids:hasIndicator rdf:resource="#Portfolio_M9"/>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell L8.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#Portfolio_L9">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Independent board member in place</org:hasName>
+    <skos:prefLabel xml:lang="en">Independent board member in place</skos:prefLabel>
+    <rdfs:label xml:lang="en">Independent board member in place</rdfs:label>
+    <cids:hasDescription>Independent board member in place</cids:hasDescription>
+    <skos:definition xml:lang="en">Independent board member in place</skos:definition>
+    <rdfs:comment xml:lang="en">Independent board member in place</rdfs:comment>
+    <org:hasIdentifier>Portfolio_L9</org:hasIdentifier>
+    <skos:notation>Portfolio_L9</skos:notation>
+    <cids:forOutcome rdf:resource="#Portfolio_L8"/>
+    <skos:note xml:lang="en">Answer, once per portfolio company (rows 11 to 43): one of “Yes”, “No” (column L).</skos:note>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell L9.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_D37">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Integrates ESG factors into due diligence through negative and/or positive screening (see definitions page for more information)</org:hasName>
+    <skos:prefLabel xml:lang="en">Integrates ESG factors into due diligence through negative and/or positive screening (see definitions page for more information)</skos:prefLabel>
+    <rdfs:label xml:lang="en">Integrates ESG factors into due diligence through negative and/or positive screening (see definitions page for more information)</rdfs:label>
+    <cids:hasDescription>Indicate whether the Firm: Integrates ESG factors into due diligence through negative and/or positive screening (see definitions page for more information)</cids:hasDescription>
+    <skos:definition xml:lang="en">Indicate whether the Firm: Integrates ESG factors into due diligence through negative and/or positive screening (see definitions page for more information)</skos:definition>
+    <rdfs:comment xml:lang="en">Indicate whether the Firm: Integrates ESG factors into due diligence through negative and/or positive screening (see definitions page for more information)</rdfs:comment>
+    <org:hasIdentifier>GPQual_D37</org:hasIdentifier>
+    <skos:notation>GPQual_D37</skos:notation>
+    <cids:forOutcome rdf:resource="#GPQual_C32"/>
+    <skos:note xml:lang="en">Answer: one of “Yes” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I).</skos:note>
+    <dcterms:subject xml:lang="en">Social</dcterms:subject>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D37.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#Portfolio_F9">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>To what extent have adopting ESG practices had an impact on your company?</org:hasName>
+    <skos:prefLabel xml:lang="en">To what extent have adopting ESG practices had an impact on your company?</skos:prefLabel>
+    <rdfs:label xml:lang="en">To what extent have adopting ESG practices had an impact on your company?</rdfs:label>
+    <cids:hasDescription>To what extent have adopting ESG practices had an impact on your company?
+
+Please use a 1 to 5 scale where 1 means very negative impact, 3 means no impact/neutral impact, and 5 means very positive impact. “Impact” may include financial performance, talent attraction/retention, risk management, decision making and innovation, reporting, reputation, or investor relationships.</cids:hasDescription>
+    <skos:definition xml:lang="en">To what extent have adopting ESG practices had an impact on your company?
+
+Please use a 1 to 5 scale where 1 means very negative impact, 3 means no impact/neutral impact, and 5 means very positive impact. “Impact” may include financial performance, talent attraction/retention, risk management, decision making and innovation, reporting, reputation, or investor relationships.</skos:definition>
+    <rdfs:comment xml:lang="en">To what extent have adopting ESG practices had an impact on your company?
+
+Please use a 1 to 5 scale where 1 means very negative impact, 3 means no impact/neutral impact, and 5 means very positive impact. “Impact” may include financial performance, talent attraction/retention, risk management, decision making and innovation, reporting, reputation, or investor relationships.</rdfs:comment>
+    <org:hasIdentifier>Portfolio_F9</org:hasIdentifier>
+    <skos:notation>Portfolio_F9</skos:notation>
+    <cids:forOutcome rdf:resource="#Portfolio_General"/>
+    <skos:note xml:lang="en">Answer, once per portfolio company (rows 11 to 43): a score from 1 to 5 (column F).</skos:note>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell F9.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_D38">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Identifies risks during due diligence, discusses them, and incorporates them into investment committee decision-making</org:hasName>
+    <skos:prefLabel xml:lang="en">Identifies risks during due diligence, discusses them, and incorporates them into investment committee decision-making</skos:prefLabel>
+    <rdfs:label xml:lang="en">Identifies risks during due diligence, discusses them, and incorporates them into investment committee decision-making</rdfs:label>
+    <cids:hasDescription>Indicate whether the Firm: Identifies risks during due diligence, discusses them, and incorporates them into investment committee decision-making</cids:hasDescription>
+    <skos:definition xml:lang="en">Indicate whether the Firm: Identifies risks during due diligence, discusses them, and incorporates them into investment committee decision-making</skos:definition>
+    <rdfs:comment xml:lang="en">Indicate whether the Firm: Identifies risks during due diligence, discusses them, and incorporates them into investment committee decision-making</rdfs:comment>
+    <org:hasIdentifier>GPQual_D38</org:hasIdentifier>
+    <skos:notation>GPQual_D38</skos:notation>
+    <cids:forOutcome rdf:resource="#GPQual_C32"/>
+    <skos:note xml:lang="en">Answer: one of “Yes” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I).</skos:note>
+    <dcterms:subject xml:lang="en">Governance</dcterms:subject>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D38.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_C17">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell C17.</skos:historyNote>
+    <cids:hasIndicator rdf:resource="#GPQual_D30"/>
+    <cids:hasIndicator rdf:resource="#GPQual_D29"/>
+    <cids:hasIndicator rdf:resource="#GPQual_D28"/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Outcome"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>ESG – Internal (Policies &amp; Practices)</org:hasName>
+    <skos:prefLabel xml:lang="en">ESG – Internal (Policies &amp; Practices)</skos:prefLabel>
+    <rdfs:label xml:lang="en">ESG – Internal (Policies &amp; Practices)</rdfs:label>
+    <org:hasIdentifier>GPQual_C17</org:hasIdentifier>
+    <skos:notation>GPQual_C17</skos:notation>
+    <cids:forTheme rdf:resource="#GPQual"/>
+    <cids:hasIndicator rdf:resource="#GPQual_D20"/>
+    <cids:hasIndicator rdf:resource="#GPQual_D21"/>
+    <cids:hasIndicator rdf:resource="#GPQual_D22"/>
+    <cids:hasIndicator rdf:resource="#GPQual_D23"/>
+    <cids:hasIndicator rdf:resource="#GPQual_D24"/>
+    <cids:hasIndicator rdf:resource="#GPQual_D25"/>
+    <cids:hasIndicator rdf:resource="#GPQual_D26"/>
+    <cids:hasIndicator rdf:resource="#GPQual_D27"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_D39">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Produces an annual portfolio report that includes ESG KPIs and performance against targets</org:hasName>
+    <skos:prefLabel xml:lang="en">Produces an annual portfolio report that includes ESG KPIs and performance against targets</skos:prefLabel>
+    <rdfs:label xml:lang="en">Produces an annual portfolio report that includes ESG KPIs and performance against targets</rdfs:label>
+    <cids:hasDescription>Indicate whether the Firm: Produces an annual portfolio report that includes ESG KPIs and performance against targets</cids:hasDescription>
+    <skos:definition xml:lang="en">Indicate whether the Firm: Produces an annual portfolio report that includes ESG KPIs and performance against targets</skos:definition>
+    <rdfs:comment xml:lang="en">Indicate whether the Firm: Produces an annual portfolio report that includes ESG KPIs and performance against targets</rdfs:comment>
+    <org:hasIdentifier>GPQual_D39</org:hasIdentifier>
+    <skos:notation>GPQual_D39</skos:notation>
+    <cids:forOutcome rdf:resource="#GPQual_C32"/>
+    <skos:note xml:lang="en">Answer: one of “Yes - ESG KPIs”, “Yes - Case Studies”, “Yes - Both” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I).</skos:note>
+    <dcterms:subject xml:lang="en">Governance</dcterms:subject>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D39.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_General">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <cids:hasIndicator rdf:resource="#GPQual_C71"/>
+    <cids:hasIndicator rdf:resource="#GPQual_C6"/>
+    <cids:forTheme rdf:resource="#GPQual"/>
+    <skos:notation>GPQual_General</skos:notation>
+    <org:hasIdentifier>GPQual_General</org:hasIdentifier>
+    <rdfs:label xml:lang="en">General</rdfs:label>
+    <skos:prefLabel xml:lang="en">General</skos:prefLabel>
+    <org:hasName>General</org:hasName>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Outcome"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_C13">
+    <skos:inScheme rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Outcome"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Motivation and Perceived Value</org:hasName>
+    <skos:prefLabel xml:lang="en">Motivation and Perceived Value</skos:prefLabel>
+    <rdfs:label xml:lang="en">Motivation and Perceived Value</rdfs:label>
+    <org:hasIdentifier>GPQual_C13</org:hasIdentifier>
+    <skos:notation>GPQual_C13</skos:notation>
+    <cids:forTheme rdf:resource="#GPQual"/>
+    <cids:hasIndicator rdf:resource="#GPQual_D14"/>
+    <cids:hasIndicator rdf:resource="#GPQual_D15"/>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell C13.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_D35">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Ensures there is board-level oversight of ESG-related issues</org:hasName>
+    <skos:prefLabel xml:lang="en">Ensures there is board-level oversight of ESG-related issues</skos:prefLabel>
+    <rdfs:label xml:lang="en">Ensures there is board-level oversight of ESG-related issues</rdfs:label>
+    <cids:hasDescription>Indicate whether the Firm: Ensures there is board-level oversight of ESG-related issues</cids:hasDescription>
+    <skos:definition xml:lang="en">Indicate whether the Firm: Ensures there is board-level oversight of ESG-related issues</skos:definition>
+    <rdfs:comment xml:lang="en">Indicate whether the Firm: Ensures there is board-level oversight of ESG-related issues</rdfs:comment>
+    <org:hasIdentifier>GPQual_D35</org:hasIdentifier>
+    <skos:notation>GPQual_D35</skos:notation>
+    <cids:forOutcome rdf:resource="#GPQual_C32"/>
+    <skos:note xml:lang="en">Answer: one of “Yes” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I).</skos:note>
+    <dcterms:subject xml:lang="en">Governance</dcterms:subject>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D35.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_D36">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Requests portfolio companies to report ESG-related issues to the board</org:hasName>
+    <skos:prefLabel xml:lang="en">Requests portfolio companies to report ESG-related issues to the board</skos:prefLabel>
+    <rdfs:label xml:lang="en">Requests portfolio companies to report ESG-related issues to the board</rdfs:label>
+    <cids:hasDescription>Indicate whether the Firm: Requests portfolio companies to report ESG-related issues to the board</cids:hasDescription>
+    <skos:definition xml:lang="en">Indicate whether the Firm: Requests portfolio companies to report ESG-related issues to the board</skos:definition>
+    <rdfs:comment xml:lang="en">Indicate whether the Firm: Requests portfolio companies to report ESG-related issues to the board</rdfs:comment>
+    <org:hasIdentifier>GPQual_D36</org:hasIdentifier>
+    <skos:notation>GPQual_D36</skos:notation>
+    <cids:forOutcome rdf:resource="#GPQual_C32"/>
+    <skos:note xml:lang="en">Answer: one of “Yes” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I).</skos:note>
+    <dcterms:subject xml:lang="en">Governance</dcterms:subject>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D36.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQuant_B34">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Please provide any additional information relevant to the ESG practices of the Firm beyond the metrics captured above</org:hasName>
+    <skos:prefLabel xml:lang="en">Please provide any additional information relevant to the ESG practices of the Firm beyond the metrics captured above</skos:prefLabel>
+    <rdfs:label xml:lang="en">Please provide any additional information relevant to the ESG practices of the Firm beyond the metrics captured above</rdfs:label>
+    <cids:hasDescription>Please provide any additional information relevant to the ESG practices of the Firm beyond the metrics captured above</cids:hasDescription>
+    <skos:definition xml:lang="en">Please provide any additional information relevant to the ESG practices of the Firm beyond the metrics captured above</skos:definition>
+    <rdfs:comment xml:lang="en">Please provide any additional information relevant to the ESG practices of the Firm beyond the metrics captured above</rdfs:comment>
+    <org:hasIdentifier>GPQuant_B34</org:hasIdentifier>
+    <skos:notation>GPQuant_B34</skos:notation>
+    <cids:forOutcome rdf:resource="#GPQuant_B33"/>
+    <skos:note xml:lang="en">Answer: free text (cell B35).</skos:note>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Quantitative, cell B34.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_D30">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>An employee wellness program (e.g., flexible hours, personal days for mental health, etc.)</org:hasName>
+    <skos:prefLabel xml:lang="en">An employee wellness program (e.g., flexible hours, personal days for mental health, etc.)</skos:prefLabel>
+    <rdfs:label xml:lang="en">An employee wellness program (e.g., flexible hours, personal days for mental health, etc.)</rdfs:label>
+    <cids:hasDescription>Indicate whether the Firm has any of the following in place: An employee wellness program (e.g., flexible hours, personal days for mental health, etc.)</cids:hasDescription>
+    <skos:definition xml:lang="en">Indicate whether the Firm has any of the following in place: An employee wellness program (e.g., flexible hours, personal days for mental health, etc.)</skos:definition>
+    <rdfs:comment xml:lang="en">Indicate whether the Firm has any of the following in place: An employee wellness program (e.g., flexible hours, personal days for mental health, etc.)</rdfs:comment>
+    <org:hasIdentifier>GPQual_D30</org:hasIdentifier>
+    <skos:notation>GPQual_D30</skos:notation>
+    <cids:forOutcome rdf:resource="#GPQual_C17"/>
+    <skos:note xml:lang="en">Answer: one of “Yes (Please Describe)” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I).</skos:note>
+    <dcterms:subject xml:lang="en">Social</dcterms:subject>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D30.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQuant_B33">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Quantitative, cell B33.</skos:historyNote>
+    <cids:hasIndicator rdf:resource="#GPQuant_B34"/>
+    <cids:forTheme rdf:resource="#GPQuant"/>
+    <skos:notation>GPQuant_B33</skos:notation>
+    <org:hasIdentifier>GPQuant_B33</org:hasIdentifier>
+    <rdfs:label xml:lang="en">Availability of information beyond metrics provided</rdfs:label>
+    <skos:prefLabel xml:lang="en">Availability of information beyond metrics provided</skos:prefLabel>
+    <org:hasName>Availability of information beyond metrics provided</org:hasName>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Outcome"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#GPQual_C54">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Outcome"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Climate – Internal (Policies &amp; Practices)</org:hasName>
+    <skos:prefLabel xml:lang="en">Climate – Internal (Policies &amp; Practices)</skos:prefLabel>
+    <rdfs:label xml:lang="en">Climate – Internal (Policies &amp; Practices)</rdfs:label>
+    <org:hasIdentifier>GPQual_C54</org:hasIdentifier>
+    <skos:notation>GPQual_C54</skos:notation>
+    <cids:forTheme rdf:resource="#GPQual"/>
+    <cids:hasIndicator rdf:resource="#GPQual_D57"/>
+    <cids:hasIndicator rdf:resource="#GPQual_D58"/>
+    <cids:hasIndicator rdf:resource="#GPQual_D59"/>
+    <cids:hasIndicator rdf:resource="#GPQual_D60"/>
+    <cids:hasIndicator rdf:resource="#GPQual_D61"/>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell C54.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#Portfolio_S9">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Whistleblowing Policy and/or protections in place</org:hasName>
+    <skos:prefLabel xml:lang="en">Whistleblowing Policy and/or protections in place</skos:prefLabel>
+    <rdfs:label xml:lang="en">Whistleblowing Policy and/or protections in place</rdfs:label>
+    <cids:hasDescription>Whistleblowing Policy and/or protections in place</cids:hasDescription>
+    <skos:definition xml:lang="en">Whistleblowing Policy and/or protections in place</skos:definition>
+    <rdfs:comment xml:lang="en">Whistleblowing Policy and/or protections in place</rdfs:comment>
+    <org:hasIdentifier>Portfolio_S9</org:hasIdentifier>
+    <skos:notation>Portfolio_S9</skos:notation>
+    <cids:forOutcome rdf:resource="#Portfolio_R8"/>
+    <skos:note xml:lang="en">Answer, once per portfolio company (rows 11 to 43): one of “Yes”, “No” (column S).</skos:note>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell S9.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#Portfolio_O8">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell O8.</skos:historyNote>
+    <cids:hasIndicator rdf:resource="#Portfolio_O9"/>
+    <cids:forTheme rdf:resource="#Portfolio"/>
+    <skos:notation>Portfolio_O8</skos:notation>
+    <org:hasIdentifier>Portfolio_O8</org:hasIdentifier>
+    <rdfs:label xml:lang="en">Vendors</rdfs:label>
+    <skos:prefLabel xml:lang="en">Vendors</skos:prefLabel>
+    <org:hasName>Vendors</org:hasName>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Outcome"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="">
+    <rdfs:comment xml:lang="en">Codes are the template tab plus the cell holding the question text (for example GPQual_D20). Wording, allowed answers (skos:note), Focus Area (dcterms:subject, from column B of the GP - Qualitative tab) and cell references (skos:historyNote) are from BDC workbook 39294-bdc-capital-esg-reporting-template.xlsx (workbook last modified 2026-03-05), downloaded 2026-12-09 (sha256 5e297ff28b65dc3cefaee2cd883f772208762d99a1e1747e8f4bc7f62fde7e7b). Left out: BDC ratings and weights, names, period end, country, metrics and formula cells.</rdfs:comment>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <dcterms:source rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <dcterms:description xml:lang="en">The questions in the Business Development Bank of Canada (BDC) Capital environmental, social and governance (ESG) and climate reporting template, as Indicators grouped under Outcomes taken from the template's section headings, with one Theme per tab. The ESG metrics (energy, emissions, incidents, survey respondents) are not included: they are in the ESG Metrics codelist.</dcterms:description>
+    <dcterms:title xml:lang="en">BDC ESG Reporting Template Questions</dcterms:title>
+    <skos:prefLabel xml:lang="en">BDC ESG Reporting Template Questions</skos:prefLabel>
+    <owl:versionInfo>1.0</owl:versionInfo>
+    <dcterms:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-09</dcterms:date>
+    <dcterms:creator rdf:resource="https://ontology.commonapproach.org/cids#ac"/>
+    <owl:imports rdf:resource="https://ontology.commonapproach.org/cids"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdf:type rdf:resource="http://purl.org/vocommons/voaf#Vocabulary"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#Portfolio_K9">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>Clear, measureable target and timeline associated with GHG emissions reductions.</org:hasName>
+    <skos:prefLabel xml:lang="en">Clear, measureable target and timeline associated with GHG emissions reductions.</skos:prefLabel>
+    <rdfs:label xml:lang="en">Clear, measureable target and timeline associated with GHG emissions reductions.</rdfs:label>
+    <cids:hasDescription>Clear, measureable target and timeline associated with GHG emissions reductions.</cids:hasDescription>
+    <skos:definition xml:lang="en">Clear, measureable target and timeline associated with GHG emissions reductions.</skos:definition>
+    <rdfs:comment xml:lang="en">Clear, measureable target and timeline associated with GHG emissions reductions.</rdfs:comment>
+    <org:hasIdentifier>Portfolio_K9</org:hasIdentifier>
+    <skos:notation>Portfolio_K9</skos:notation>
+    <cids:forOutcome rdf:resource="#Portfolio_General"/>
+    <skos:note xml:lang="en">Answer, once per portfolio company (rows 11 to 43): one of “Yes”, “No” (column K).</skos:note>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell K9.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#Portfolio_O9">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <org:hasName>KYC screening on vendors conducted to ensure sanctions compliance</org:hasName>
+    <skos:prefLabel xml:lang="en">KYC screening on vendors conducted to ensure sanctions compliance</skos:prefLabel>
+    <rdfs:label xml:lang="en">KYC screening on vendors conducted to ensure sanctions compliance</rdfs:label>
+    <cids:hasDescription>KYC screening on vendors conducted to ensure sanctions compliance</cids:hasDescription>
+    <skos:definition xml:lang="en">KYC screening on vendors conducted to ensure sanctions compliance</skos:definition>
+    <rdfs:comment xml:lang="en">KYC screening on vendors conducted to ensure sanctions compliance</rdfs:comment>
+    <org:hasIdentifier>Portfolio_O9</org:hasIdentifier>
+    <skos:notation>Portfolio_O9</skos:notation>
+    <cids:forOutcome rdf:resource="#Portfolio_O8"/>
+    <skos:note xml:lang="en">Answer, once per portfolio company (rows 11 to 43): one of “Yes”, “No” (column O).</skos:note>
+    <skos:historyNote xml:lang="en">BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell O9.</skos:historyNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <cids:forOrganization rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+  </rdf:Description>
+</rdf:RDF>

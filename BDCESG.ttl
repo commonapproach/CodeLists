@@ -1,0 +1,1431 @@
+@base <https://codelist.commonapproach.org/BDCESG> .
+@prefix : <#> .
+
+@prefix cids: <https://ontology.commonapproach.org/cids#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix org: <http://ontology.eil.utoronto.ca/tove/organization#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix voaf: <http://purl.org/vocommons/voaf#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<>
+    a voaf:Vocabulary, owl:Ontology, skos:ConceptScheme ;
+    owl:imports <https://ontology.commonapproach.org/cids> ;
+
+    dcterms:creator cids:ac ;
+    dcterms:date "2026-12-09"^^xsd:date ;
+    owl:versionInfo "1.0" ;
+
+    skos:prefLabel "BDC ESG Reporting Template Questions"@en ;
+    dcterms:title "BDC ESG Reporting Template Questions"@en ;
+    dcterms:description "The questions in the Business Development Bank of Canada (BDC) Capital environmental, social and governance (ESG) and climate reporting template, as Indicators grouped under Outcomes taken from the template's section headings, with one Theme per tab. The ESG metrics (energy, emissions, incidents, survey respondents) are not included: they are in the ESG Metrics codelist."@en ;
+    dcterms:source <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+    rdfs:comment "Codes are the template tab plus the cell holding the question text (for example GPQual_D20). Wording, allowed answers (skos:note), Focus Area (dcterms:subject, from column B of the GP - Qualitative tab) and cell references (skos:historyNote) are from BDC workbook 39294-bdc-capital-esg-reporting-template.xlsx (workbook last modified 2026-03-05), downloaded 2026-12-09 (sha256 5e297ff28b65dc3cefaee2cd883f772208762d99a1e1747e8f4bc7f62fde7e7b). Left out: BDC ratings and weights, names, period end, country, metrics and formula cells."@en .
+
+# -- Themes --
+
+:GPQual
+    a cids:Theme, skos:Concept ;
+    org:hasName "GP - Qualitative" ;
+    skos:prefLabel "GP - Qualitative"@en ;
+    rdfs:label "GP - Qualitative"@en ;
+    org:hasIdentifier "GPQual" ;
+    skos:notation "GPQual" ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQuant
+    a cids:Theme, skos:Concept ;
+    org:hasName "GP - Quantitative" ;
+    skos:prefLabel "GP - Quantitative"@en ;
+    rdfs:label "GP - Quantitative"@en ;
+    org:hasIdentifier "GPQuant" ;
+    skos:notation "GPQuant" ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Quantitative."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:Portfolio
+    a cids:Theme, skos:Concept ;
+    org:hasName "Portfolio - ESG" ;
+    skos:prefLabel "Portfolio - ESG"@en ;
+    rdfs:label "Portfolio - ESG"@en ;
+    org:hasIdentifier "Portfolio" ;
+    skos:notation "Portfolio" ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+# -- Outcomes --
+
+:GPQual_General
+    a cids:Outcome, skos:Concept ;
+    org:hasName "General" ;
+    skos:prefLabel "General"@en ;
+    rdfs:label "General"@en ;
+    org:hasIdentifier "GPQual_General" ;
+    skos:notation "GPQual_General" ;
+    cids:forTheme :GPQual ;
+    cids:hasIndicator :GPQual_C6, :GPQual_C71 ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_C13
+    a cids:Outcome, skos:Concept ;
+    org:hasName "Motivation and Perceived Value" ;
+    skos:prefLabel "Motivation and Perceived Value"@en ;
+    rdfs:label "Motivation and Perceived Value"@en ;
+    org:hasIdentifier "GPQual_C13" ;
+    skos:notation "GPQual_C13" ;
+    cids:forTheme :GPQual ;
+    cids:hasIndicator :GPQual_D14, :GPQual_D15 ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell C13."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_C17
+    a cids:Outcome, skos:Concept ;
+    org:hasName "ESG – Internal (Policies & Practices)" ;
+    skos:prefLabel "ESG – Internal (Policies & Practices)"@en ;
+    rdfs:label "ESG – Internal (Policies & Practices)"@en ;
+    org:hasIdentifier "GPQual_C17" ;
+    skos:notation "GPQual_C17" ;
+    cids:forTheme :GPQual ;
+    cids:hasIndicator :GPQual_D20, :GPQual_D21, :GPQual_D22, :GPQual_D23, :GPQual_D24, :GPQual_D25, :GPQual_D26, :GPQual_D27, :GPQual_D28, :GPQual_D29, :GPQual_D30 ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell C17."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_C32
+    a cids:Outcome, skos:Concept ;
+    org:hasName "ESG – Portfolio (Investing & Monitoring)" ;
+    skos:prefLabel "ESG – Portfolio (Investing & Monitoring)"@en ;
+    rdfs:label "ESG – Portfolio (Investing & Monitoring)"@en ;
+    org:hasIdentifier "GPQual_C32" ;
+    skos:notation "GPQual_C32" ;
+    cids:forTheme :GPQual ;
+    cids:hasIndicator :GPQual_D35, :GPQual_D36, :GPQual_D37, :GPQual_D38, :GPQual_D39, :GPQual_D40, :GPQual_D41 ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell C32."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_C43
+    a cids:Outcome, skos:Concept ;
+    org:hasName "ESG – Risk (Historical ESG Incidents)" ;
+    skos:prefLabel "ESG – Risk (Historical ESG Incidents)"@en ;
+    rdfs:label "ESG – Risk (Historical ESG Incidents)"@en ;
+    org:hasIdentifier "GPQual_C43" ;
+    skos:notation "GPQual_C43" ;
+    cids:forTheme :GPQual ;
+    cids:hasIndicator :GPQual_D46, :GPQual_D47 ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell C43."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_C54
+    a cids:Outcome, skos:Concept ;
+    org:hasName "Climate – Internal (Policies & Practices)" ;
+    skos:prefLabel "Climate – Internal (Policies & Practices)"@en ;
+    rdfs:label "Climate – Internal (Policies & Practices)"@en ;
+    org:hasIdentifier "GPQual_C54" ;
+    skos:notation "GPQual_C54" ;
+    cids:forTheme :GPQual ;
+    cids:hasIndicator :GPQual_D57, :GPQual_D58, :GPQual_D59, :GPQual_D60, :GPQual_D61 ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell C54."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_C63
+    a cids:Outcome, skos:Concept ;
+    org:hasName "Climate – Portfolio (Investing & Monitoring)" ;
+    skos:prefLabel "Climate – Portfolio (Investing & Monitoring)"@en ;
+    rdfs:label "Climate – Portfolio (Investing & Monitoring)"@en ;
+    org:hasIdentifier "GPQual_C63" ;
+    skos:notation "GPQual_C63" ;
+    cids:forTheme :GPQual ;
+    cids:hasIndicator :GPQual_D66, :GPQual_D67 ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell C63."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQuant_B33
+    a cids:Outcome, skos:Concept ;
+    org:hasName "Availability of information beyond metrics provided" ;
+    skos:prefLabel "Availability of information beyond metrics provided"@en ;
+    rdfs:label "Availability of information beyond metrics provided"@en ;
+    org:hasIdentifier "GPQuant_B33" ;
+    skos:notation "GPQuant_B33" ;
+    cids:forTheme :GPQuant ;
+    cids:hasIndicator :GPQuant_B34 ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Quantitative, cell B33."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:Portfolio_General
+    a cids:Outcome, skos:Concept ;
+    org:hasName "General" ;
+    skos:prefLabel "General"@en ;
+    rdfs:label "General"@en ;
+    org:hasIdentifier "Portfolio_General" ;
+    skos:notation "Portfolio_General" ;
+    cids:forTheme :Portfolio ;
+    cids:hasIndicator :Portfolio_E9, :Portfolio_F9, :Portfolio_G9, :Portfolio_H9, :Portfolio_I9, :Portfolio_J9, :Portfolio_K9 ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:Portfolio_L8
+    a cids:Outcome, skos:Concept ;
+    org:hasName "Board" ;
+    skos:prefLabel "Board"@en ;
+    rdfs:label "Board"@en ;
+    org:hasIdentifier "Portfolio_L8" ;
+    skos:notation "Portfolio_L8" ;
+    cids:forTheme :Portfolio ;
+    cids:hasIndicator :Portfolio_L9, :Portfolio_M9 ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell L8."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:Portfolio_N8
+    a cids:Outcome, skos:Concept ;
+    org:hasName "Supply Chain" ;
+    skos:prefLabel "Supply Chain"@en ;
+    rdfs:label "Supply Chain"@en ;
+    org:hasIdentifier "Portfolio_N8" ;
+    skos:notation "Portfolio_N8" ;
+    cids:forTheme :Portfolio ;
+    cids:hasIndicator :Portfolio_N9 ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell N8."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:Portfolio_O8
+    a cids:Outcome, skos:Concept ;
+    org:hasName "Vendors" ;
+    skos:prefLabel "Vendors"@en ;
+    rdfs:label "Vendors"@en ;
+    org:hasIdentifier "Portfolio_O8" ;
+    skos:notation "Portfolio_O8" ;
+    cids:forTheme :Portfolio ;
+    cids:hasIndicator :Portfolio_O9 ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell O8."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:Portfolio_P8
+    a cids:Outcome, skos:Concept ;
+    org:hasName "Cybersecurity" ;
+    skos:prefLabel "Cybersecurity"@en ;
+    rdfs:label "Cybersecurity"@en ;
+    org:hasIdentifier "Portfolio_P8" ;
+    skos:notation "Portfolio_P8" ;
+    cids:forTheme :Portfolio ;
+    cids:hasIndicator :Portfolio_P9, :Portfolio_Q9 ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell P8."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:Portfolio_R8
+    a cids:Outcome, skos:Concept ;
+    org:hasName "Employee Engagement & Protection" ;
+    skos:prefLabel "Employee Engagement & Protection"@en ;
+    rdfs:label "Employee Engagement & Protection"@en ;
+    org:hasIdentifier "Portfolio_R8" ;
+    skos:notation "Portfolio_R8" ;
+    cids:forTheme :Portfolio ;
+    cids:hasIndicator :Portfolio_R9, :Portfolio_S9 ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell R8."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:Portfolio_AA8
+    a cids:Outcome, skos:Concept ;
+    org:hasName "Water" ;
+    skos:prefLabel "Water"@en ;
+    rdfs:label "Water"@en ;
+    org:hasIdentifier "Portfolio_AA8" ;
+    skos:notation "Portfolio_AA8" ;
+    cids:forTheme :Portfolio ;
+    cids:hasIndicator :Portfolio_AA9 ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell AA8."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:Portfolio_AB8
+    a cids:Outcome, skos:Concept ;
+    org:hasName "Biodiversity" ;
+    skos:prefLabel "Biodiversity"@en ;
+    rdfs:label "Biodiversity"@en ;
+    org:hasIdentifier "Portfolio_AB8" ;
+    skos:notation "Portfolio_AB8" ;
+    cids:forTheme :Portfolio ;
+    cids:hasIndicator :Portfolio_AB9 ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell AB8."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+# -- Indicators --
+
+:GPQual_C6
+    a cids:Indicator, skos:Concept ;
+    org:hasName "Prepared By" ;
+    skos:prefLabel "Prepared By"@en ;
+    rdfs:label "Prepared By"@en ;
+    cids:hasDescription "Prepared By" ;
+    skos:definition "Prepared By"@en ;
+    rdfs:comment "Prepared By"@en ;
+    org:hasIdentifier "GPQual_C6" ;
+    skos:notation "GPQual_C6" ;
+    cids:forOutcome :GPQual_General ;
+    skos:note "Answer: free text (cell E6, placeholder “Name, Title”)."@en ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell C6."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_D14
+    a cids:Indicator, skos:Concept ;
+    org:hasName "What is the primary reason your firm engages in ESG practices?" ;
+    skos:prefLabel "What is the primary reason your firm engages in ESG practices?"@en ;
+    rdfs:label "What is the primary reason your firm engages in ESG practices?"@en ;
+    cids:hasDescription "What is the primary reason your firm engages in ESG practices?" ;
+    skos:definition "What is the primary reason your firm engages in ESG practices?"@en ;
+    rdfs:comment "What is the primary reason your firm engages in ESG practices?"@en ;
+    org:hasIdentifier "GPQual_D14" ;
+    skos:notation "GPQual_D14" ;
+    cids:forOutcome :GPQual_C13 ;
+    skos:note "Answer: one of “LP/Investor or other stakeholder expectations”, “Talent attraction and retention”, “Risk management”, “Competitive differentiation”, “Improved decision-making and innovation”, “N/A” (column G), plus a description (column I)."@en ;
+    dcterms:subject "Governance"@en ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D14."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_D15
+    a cids:Indicator, skos:Concept ;
+    org:hasName "To what extent has adopting ESG practices had an impact on your firm or portfolio companies?" ;
+    skos:prefLabel "To what extent has adopting ESG practices had an impact on your firm or portfolio companies?"@en ;
+    rdfs:label "To what extent has adopting ESG practices had an impact on your firm or portfolio companies?"@en ;
+    cids:hasDescription "To what extent has adopting ESG practices had an impact on your firm or portfolio companies?\n\nPlease use a 1 to 5 scale where 1 means very negative impact, 3 means no impact/neutral impact, and 5 means very positive impact. “Impact” may include financial performance, talent attraction/retention, risk management, decision making and innovation, reporting, reputation, or LP relationships." ;
+    skos:definition "To what extent has adopting ESG practices had an impact on your firm or portfolio companies?\n\nPlease use a 1 to 5 scale where 1 means very negative impact, 3 means no impact/neutral impact, and 5 means very positive impact. “Impact” may include financial performance, talent attraction/retention, risk management, decision making and innovation, reporting, reputation, or LP relationships."@en ;
+    rdfs:comment "To what extent has adopting ESG practices had an impact on your firm or portfolio companies?\n\nPlease use a 1 to 5 scale where 1 means very negative impact, 3 means no impact/neutral impact, and 5 means very positive impact. “Impact” may include financial performance, talent attraction/retention, risk management, decision making and innovation, reporting, reputation, or LP relationships."@en ;
+    org:hasIdentifier "GPQual_D15" ;
+    skos:notation "GPQual_D15" ;
+    cids:forOutcome :GPQual_C13 ;
+    skos:note "Answer: a score from 1 to 5 (column G), plus a description (column I)."@en ;
+    dcterms:subject "Governance"@en ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D15."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_D20
+    a cids:Indicator, skos:Concept ;
+    org:hasName "A Sustainability Policy or ESG Policy in place that includes scope, commitments, oversight and management." ;
+    skos:prefLabel "A Sustainability Policy or ESG Policy in place that includes scope, commitments, oversight and management."@en ;
+    rdfs:label "A Sustainability Policy or ESG Policy in place that includes scope, commitments, oversight and management."@en ;
+    cids:hasDescription "Indicate whether the Firm has any of the following in place: A Sustainability Policy or ESG Policy in place that includes scope, commitments, oversight and management." ;
+    skos:definition "Indicate whether the Firm has any of the following in place: A Sustainability Policy or ESG Policy in place that includes scope, commitments, oversight and management."@en ;
+    rdfs:comment "Indicate whether the Firm has any of the following in place: A Sustainability Policy or ESG Policy in place that includes scope, commitments, oversight and management."@en ;
+    org:hasIdentifier "GPQual_D20" ;
+    skos:notation "GPQual_D20" ;
+    cids:forOutcome :GPQual_C17 ;
+    skos:note "Answer: one of “Yes - all”, “Yes - only the scope of our policy”, “Yes - only the scope and commitments”, “Yes - only the scope and who is responsible” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I)."@en ;
+    dcterms:subject "Governance"@en ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D20."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_D21
+    a cids:Indicator, skos:Concept ;
+    org:hasName "ESG oversight responsibility that lies with key investment decision maker" ;
+    skos:prefLabel "ESG oversight responsibility that lies with key investment decision maker"@en ;
+    rdfs:label "ESG oversight responsibility that lies with key investment decision maker"@en ;
+    cids:hasDescription "Indicate whether the Firm has any of the following in place: ESG oversight responsibility that lies with key investment decision maker" ;
+    skos:definition "Indicate whether the Firm has any of the following in place: ESG oversight responsibility that lies with key investment decision maker"@en ;
+    rdfs:comment "Indicate whether the Firm has any of the following in place: ESG oversight responsibility that lies with key investment decision maker"@en ;
+    org:hasIdentifier "GPQual_D21" ;
+    skos:notation "GPQual_D21" ;
+    cids:forOutcome :GPQual_C17 ;
+    skos:note "Answer: one of “Yes” (column G) or “No - we don't have oversight established” (column H), plus a description (column I)."@en ;
+    dcterms:subject "Governance"@en ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D21."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_D22
+    a cids:Indicator, skos:Concept ;
+    org:hasName "ESG objectives incorporated into management's performance reviews and compensation mechanisms" ;
+    skos:prefLabel "ESG objectives incorporated into management's performance reviews and compensation mechanisms"@en ;
+    rdfs:label "ESG objectives incorporated into management's performance reviews and compensation mechanisms"@en ;
+    cids:hasDescription "Indicate whether the Firm has any of the following in place: ESG objectives incorporated into management's performance reviews and compensation mechanisms" ;
+    skos:definition "Indicate whether the Firm has any of the following in place: ESG objectives incorporated into management's performance reviews and compensation mechanisms"@en ;
+    rdfs:comment "Indicate whether the Firm has any of the following in place: ESG objectives incorporated into management's performance reviews and compensation mechanisms"@en ;
+    org:hasIdentifier "GPQual_D22" ;
+    skos:notation "GPQual_D22" ;
+    cids:forOutcome :GPQual_C17 ;
+    skos:note "Answer: one of “Yes” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I)."@en ;
+    dcterms:subject "Governance"@en ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D22."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_D23
+    a cids:Indicator, skos:Concept ;
+    org:hasName "Regular coverage of ESG topics at AGMs, LPAC meetings, and in regular communications with investors" ;
+    skos:prefLabel "Regular coverage of ESG topics at AGMs, LPAC meetings, and in regular communications with investors"@en ;
+    rdfs:label "Regular coverage of ESG topics at AGMs, LPAC meetings, and in regular communications with investors"@en ;
+    cids:hasDescription "Indicate whether the Firm has any of the following in place: Regular coverage of ESG topics at AGMs, LPAC meetings, and in regular communications with investors" ;
+    skos:definition "Indicate whether the Firm has any of the following in place: Regular coverage of ESG topics at AGMs, LPAC meetings, and in regular communications with investors"@en ;
+    rdfs:comment "Indicate whether the Firm has any of the following in place: Regular coverage of ESG topics at AGMs, LPAC meetings, and in regular communications with investors"@en ;
+    org:hasIdentifier "GPQual_D23" ;
+    skos:notation "GPQual_D23" ;
+    cids:forOutcome :GPQual_C17 ;
+    skos:note "Answer: one of “Yes - AGM”, “Yes - AGM & LPAC”, “Yes - Regular Communication”, “Yes - All” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I)."@en ;
+    dcterms:subject "Governance"@en ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D23."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_D24
+    a cids:Indicator, skos:Concept ;
+    org:hasName "Annual ESG reporting requirement in most recent LPA or side letters" ;
+    skos:prefLabel "Annual ESG reporting requirement in most recent LPA or side letters"@en ;
+    rdfs:label "Annual ESG reporting requirement in most recent LPA or side letters"@en ;
+    cids:hasDescription "Indicate whether the Firm has any of the following in place: Annual ESG reporting requirement in most recent LPA or side letters" ;
+    skos:definition "Indicate whether the Firm has any of the following in place: Annual ESG reporting requirement in most recent LPA or side letters"@en ;
+    rdfs:comment "Indicate whether the Firm has any of the following in place: Annual ESG reporting requirement in most recent LPA or side letters"@en ;
+    org:hasIdentifier "GPQual_D24" ;
+    skos:notation "GPQual_D24" ;
+    cids:forOutcome :GPQual_C17 ;
+    skos:note "Answer: one of “Yes - LPA”, “Yes - Side Letter”, “Yes - Both” (column G) or “No - Will Develop in Next Fund”, “No - Not Present” (column H), plus a description (column I)."@en ;
+    dcterms:subject "Governance"@en ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D24."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_D25
+    a cids:Indicator, skos:Concept ;
+    org:hasName "Exclusion list to identify clear areas of investment restrictions (e.g., gambling, etc.)" ;
+    skos:prefLabel "Exclusion list to identify clear areas of investment restrictions (e.g., gambling, etc.)"@en ;
+    rdfs:label "Exclusion list to identify clear areas of investment restrictions (e.g., gambling, etc.)"@en ;
+    cids:hasDescription "Indicate whether the Firm has any of the following in place: Exclusion list to identify clear areas of investment restrictions (e.g., gambling, etc.)" ;
+    skos:definition "Indicate whether the Firm has any of the following in place: Exclusion list to identify clear areas of investment restrictions (e.g., gambling, etc.)"@en ;
+    rdfs:comment "Indicate whether the Firm has any of the following in place: Exclusion list to identify clear areas of investment restrictions (e.g., gambling, etc.)"@en ;
+    org:hasIdentifier "GPQual_D25" ;
+    skos:notation "GPQual_D25" ;
+    cids:forOutcome :GPQual_C17 ;
+    skos:note "Answer: one of “Yes” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I)."@en ;
+    dcterms:subject "Governance"@en ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D25."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_D26
+    a cids:Indicator, skos:Concept ;
+    org:hasName "Procedures and systems in place to protect against cybersecurity and data privacy risks" ;
+    skos:prefLabel "Procedures and systems in place to protect against cybersecurity and data privacy risks"@en ;
+    rdfs:label "Procedures and systems in place to protect against cybersecurity and data privacy risks"@en ;
+    cids:hasDescription "Indicate whether the Firm has any of the following in place: Procedures and systems in place to protect against cybersecurity and data privacy risks" ;
+    skos:definition "Indicate whether the Firm has any of the following in place: Procedures and systems in place to protect against cybersecurity and data privacy risks"@en ;
+    rdfs:comment "Indicate whether the Firm has any of the following in place: Procedures and systems in place to protect against cybersecurity and data privacy risks"@en ;
+    org:hasIdentifier "GPQual_D26" ;
+    skos:notation "GPQual_D26" ;
+    cids:forOutcome :GPQual_C17 ;
+    skos:note "Answer: one of “Yes” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I)."@en ;
+    dcterms:subject "Governance"@en ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D26."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_D27
+    a cids:Indicator, skos:Concept ;
+    org:hasName "Training for staff on material ESG risks and opportunities" ;
+    skos:prefLabel "Training for staff on material ESG risks and opportunities"@en ;
+    rdfs:label "Training for staff on material ESG risks and opportunities"@en ;
+    cids:hasDescription "Indicate whether the Firm has any of the following in place: Training for staff on material ESG risks and opportunities" ;
+    skos:definition "Indicate whether the Firm has any of the following in place: Training for staff on material ESG risks and opportunities"@en ;
+    rdfs:comment "Indicate whether the Firm has any of the following in place: Training for staff on material ESG risks and opportunities"@en ;
+    org:hasIdentifier "GPQual_D27" ;
+    skos:notation "GPQual_D27" ;
+    cids:forOutcome :GPQual_C17 ;
+    skos:note "Answer: one of “Yes” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I)."@en ;
+    dcterms:subject "Governance"@en ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D27."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_D28
+    a cids:Indicator, skos:Concept ;
+    org:hasName "Whistleblower policy and/or protection" ;
+    skos:prefLabel "Whistleblower policy and/or protection"@en ;
+    rdfs:label "Whistleblower policy and/or protection"@en ;
+    cids:hasDescription "Indicate whether the Firm has any of the following in place: Whistleblower policy and/or protection" ;
+    skos:definition "Indicate whether the Firm has any of the following in place: Whistleblower policy and/or protection"@en ;
+    rdfs:comment "Indicate whether the Firm has any of the following in place: Whistleblower policy and/or protection"@en ;
+    org:hasIdentifier "GPQual_D28" ;
+    skos:notation "GPQual_D28" ;
+    cids:forOutcome :GPQual_C17 ;
+    skos:note "Answer: one of “Yes - Whistleblowing Policy”, “Yes - Whistleblowing Protection”, “Yes - Both” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I)."@en ;
+    dcterms:subject "Social"@en ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D28."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_D29
+    a cids:Indicator, skos:Concept ;
+    org:hasName "Annual employee engagement survey" ;
+    skos:prefLabel "Annual employee engagement survey"@en ;
+    rdfs:label "Annual employee engagement survey"@en ;
+    cids:hasDescription "Indicate whether the Firm has any of the following in place: Annual employee engagement survey" ;
+    skos:definition "Indicate whether the Firm has any of the following in place: Annual employee engagement survey"@en ;
+    rdfs:comment "Indicate whether the Firm has any of the following in place: Annual employee engagement survey"@en ;
+    org:hasIdentifier "GPQual_D29" ;
+    skos:notation "GPQual_D29" ;
+    cids:forOutcome :GPQual_C17 ;
+    skos:note "Answer: one of “Yes” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I)."@en ;
+    dcterms:subject "Social"@en ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D29."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_D30
+    a cids:Indicator, skos:Concept ;
+    org:hasName "An employee wellness program (e.g., flexible hours, personal days for mental health, etc.)" ;
+    skos:prefLabel "An employee wellness program (e.g., flexible hours, personal days for mental health, etc.)"@en ;
+    rdfs:label "An employee wellness program (e.g., flexible hours, personal days for mental health, etc.)"@en ;
+    cids:hasDescription "Indicate whether the Firm has any of the following in place: An employee wellness program (e.g., flexible hours, personal days for mental health, etc.)" ;
+    skos:definition "Indicate whether the Firm has any of the following in place: An employee wellness program (e.g., flexible hours, personal days for mental health, etc.)"@en ;
+    rdfs:comment "Indicate whether the Firm has any of the following in place: An employee wellness program (e.g., flexible hours, personal days for mental health, etc.)"@en ;
+    org:hasIdentifier "GPQual_D30" ;
+    skos:notation "GPQual_D30" ;
+    cids:forOutcome :GPQual_C17 ;
+    skos:note "Answer: one of “Yes (Please Describe)” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I)."@en ;
+    dcterms:subject "Social"@en ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D30."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_D35
+    a cids:Indicator, skos:Concept ;
+    org:hasName "Ensures there is board-level oversight of ESG-related issues" ;
+    skos:prefLabel "Ensures there is board-level oversight of ESG-related issues"@en ;
+    rdfs:label "Ensures there is board-level oversight of ESG-related issues"@en ;
+    cids:hasDescription "Indicate whether the Firm: Ensures there is board-level oversight of ESG-related issues" ;
+    skos:definition "Indicate whether the Firm: Ensures there is board-level oversight of ESG-related issues"@en ;
+    rdfs:comment "Indicate whether the Firm: Ensures there is board-level oversight of ESG-related issues"@en ;
+    org:hasIdentifier "GPQual_D35" ;
+    skos:notation "GPQual_D35" ;
+    cids:forOutcome :GPQual_C32 ;
+    skos:note "Answer: one of “Yes” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I)."@en ;
+    dcterms:subject "Governance"@en ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D35."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_D36
+    a cids:Indicator, skos:Concept ;
+    org:hasName "Requests portfolio companies to report ESG-related issues to the board" ;
+    skos:prefLabel "Requests portfolio companies to report ESG-related issues to the board"@en ;
+    rdfs:label "Requests portfolio companies to report ESG-related issues to the board"@en ;
+    cids:hasDescription "Indicate whether the Firm: Requests portfolio companies to report ESG-related issues to the board" ;
+    skos:definition "Indicate whether the Firm: Requests portfolio companies to report ESG-related issues to the board"@en ;
+    rdfs:comment "Indicate whether the Firm: Requests portfolio companies to report ESG-related issues to the board"@en ;
+    org:hasIdentifier "GPQual_D36" ;
+    skos:notation "GPQual_D36" ;
+    cids:forOutcome :GPQual_C32 ;
+    skos:note "Answer: one of “Yes” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I)."@en ;
+    dcterms:subject "Governance"@en ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D36."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_D37
+    a cids:Indicator, skos:Concept ;
+    org:hasName "Integrates ESG factors into due diligence through negative and/or positive screening (see definitions page for more information)" ;
+    skos:prefLabel "Integrates ESG factors into due diligence through negative and/or positive screening (see definitions page for more information)"@en ;
+    rdfs:label "Integrates ESG factors into due diligence through negative and/or positive screening (see definitions page for more information)"@en ;
+    cids:hasDescription "Indicate whether the Firm: Integrates ESG factors into due diligence through negative and/or positive screening (see definitions page for more information)" ;
+    skos:definition "Indicate whether the Firm: Integrates ESG factors into due diligence through negative and/or positive screening (see definitions page for more information)"@en ;
+    rdfs:comment "Indicate whether the Firm: Integrates ESG factors into due diligence through negative and/or positive screening (see definitions page for more information)"@en ;
+    org:hasIdentifier "GPQual_D37" ;
+    skos:notation "GPQual_D37" ;
+    cids:forOutcome :GPQual_C32 ;
+    skos:note "Answer: one of “Yes” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I)."@en ;
+    dcterms:subject "Social"@en ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D37."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_D38
+    a cids:Indicator, skos:Concept ;
+    org:hasName "Identifies risks during due diligence, discusses them, and incorporates them into investment committee decision-making" ;
+    skos:prefLabel "Identifies risks during due diligence, discusses them, and incorporates them into investment committee decision-making"@en ;
+    rdfs:label "Identifies risks during due diligence, discusses them, and incorporates them into investment committee decision-making"@en ;
+    cids:hasDescription "Indicate whether the Firm: Identifies risks during due diligence, discusses them, and incorporates them into investment committee decision-making" ;
+    skos:definition "Indicate whether the Firm: Identifies risks during due diligence, discusses them, and incorporates them into investment committee decision-making"@en ;
+    rdfs:comment "Indicate whether the Firm: Identifies risks during due diligence, discusses them, and incorporates them into investment committee decision-making"@en ;
+    org:hasIdentifier "GPQual_D38" ;
+    skos:notation "GPQual_D38" ;
+    cids:forOutcome :GPQual_C32 ;
+    skos:note "Answer: one of “Yes” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I)."@en ;
+    dcterms:subject "Governance"@en ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D38."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_D39
+    a cids:Indicator, skos:Concept ;
+    org:hasName "Produces an annual portfolio report that includes ESG KPIs and performance against targets" ;
+    skos:prefLabel "Produces an annual portfolio report that includes ESG KPIs and performance against targets"@en ;
+    rdfs:label "Produces an annual portfolio report that includes ESG KPIs and performance against targets"@en ;
+    cids:hasDescription "Indicate whether the Firm: Produces an annual portfolio report that includes ESG KPIs and performance against targets" ;
+    skos:definition "Indicate whether the Firm: Produces an annual portfolio report that includes ESG KPIs and performance against targets"@en ;
+    rdfs:comment "Indicate whether the Firm: Produces an annual portfolio report that includes ESG KPIs and performance against targets"@en ;
+    org:hasIdentifier "GPQual_D39" ;
+    skos:notation "GPQual_D39" ;
+    cids:forOutcome :GPQual_C32 ;
+    skos:note "Answer: one of “Yes - ESG KPIs”, “Yes - Case Studies”, “Yes - Both” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I)."@en ;
+    dcterms:subject "Governance"@en ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D39."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_D40
+    a cids:Indicator, skos:Concept ;
+    org:hasName "Cybersecurity and data privacy risk management systems are in place and actively monitored" ;
+    skos:prefLabel "Cybersecurity and data privacy risk management systems are in place and actively monitored"@en ;
+    rdfs:label "Cybersecurity and data privacy risk management systems are in place and actively monitored"@en ;
+    cids:hasDescription "Indicate whether the Firm: Cybersecurity and data privacy risk management systems are in place and actively monitored" ;
+    skos:definition "Indicate whether the Firm: Cybersecurity and data privacy risk management systems are in place and actively monitored"@en ;
+    rdfs:comment "Indicate whether the Firm: Cybersecurity and data privacy risk management systems are in place and actively monitored"@en ;
+    org:hasIdentifier "GPQual_D40" ;
+    skos:notation "GPQual_D40" ;
+    cids:forOutcome :GPQual_C32 ;
+    skos:note "Answer: one of “Yes” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I)."@en ;
+    dcterms:subject "Governance"@en ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D40."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_D41
+    a cids:Indicator, skos:Concept ;
+    org:hasName "Conducts training and/or provides resources on ESG related issues to support portfolio companies" ;
+    skos:prefLabel "Conducts training and/or provides resources on ESG related issues to support portfolio companies"@en ;
+    rdfs:label "Conducts training and/or provides resources on ESG related issues to support portfolio companies"@en ;
+    cids:hasDescription "Indicate whether the Firm: Conducts training and/or provides resources on ESG related issues to support portfolio companies" ;
+    skos:definition "Indicate whether the Firm: Conducts training and/or provides resources on ESG related issues to support portfolio companies"@en ;
+    rdfs:comment "Indicate whether the Firm: Conducts training and/or provides resources on ESG related issues to support portfolio companies"@en ;
+    org:hasIdentifier "GPQual_D41" ;
+    skos:notation "GPQual_D41" ;
+    cids:forOutcome :GPQual_C32 ;
+    skos:note "Answer: one of “Yes (Please Describe)” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I)."@en ;
+    dcterms:subject "Governance"@en ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D41."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_D46
+    a cids:Indicator, skos:Concept ;
+    org:hasName "Data related breaches or cybersecurity incidents within the last 3 years" ;
+    skos:prefLabel "Data related breaches or cybersecurity incidents within the last 3 years"@en ;
+    rdfs:label "Data related breaches or cybersecurity incidents within the last 3 years"@en ;
+    cids:hasDescription "Indicate whether the Firm has experienced: Data related breaches or cybersecurity incidents within the last 3 years" ;
+    skos:definition "Indicate whether the Firm has experienced: Data related breaches or cybersecurity incidents within the last 3 years"@en ;
+    rdfs:comment "Indicate whether the Firm has experienced: Data related breaches or cybersecurity incidents within the last 3 years"@en ;
+    org:hasIdentifier "GPQual_D46" ;
+    skos:notation "GPQual_D46" ;
+    cids:forOutcome :GPQual_C43 ;
+    skos:note "Answer: one of “Yes (Please Describe)” (column G) or “No Incidents”, “No - Do Not Track” (column H), plus a description (column I)."@en ;
+    dcterms:subject "Governance"@en ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D46."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_D47
+    a cids:Indicator, skos:Concept ;
+    org:hasName "Other ESG-related incidents within the last 3 years (e.g., reputational risk, regulatory investigation, ethical breaches, etc.)" ;
+    skos:prefLabel "Other ESG-related incidents within the last 3 years (e.g., reputational risk, regulatory investigation, ethical breaches, etc.)"@en ;
+    rdfs:label "Other ESG-related incidents within the last 3 years (e.g., reputational risk, regulatory investigation, ethical breaches, etc.)"@en ;
+    cids:hasDescription "Indicate whether the Firm has experienced: Other ESG-related incidents within the last 3 years (e.g., reputational risk, regulatory investigation, ethical breaches, etc.)" ;
+    skos:definition "Indicate whether the Firm has experienced: Other ESG-related incidents within the last 3 years (e.g., reputational risk, regulatory investigation, ethical breaches, etc.)"@en ;
+    rdfs:comment "Indicate whether the Firm has experienced: Other ESG-related incidents within the last 3 years (e.g., reputational risk, regulatory investigation, ethical breaches, etc.)"@en ;
+    org:hasIdentifier "GPQual_D47" ;
+    skos:notation "GPQual_D47" ;
+    cids:forOutcome :GPQual_C43 ;
+    skos:note "Answer: one of “Yes (Please Describe)” (column G) or “No - No Incidents”, “No - Do Not Track” (column H), plus a description (column I)."@en ;
+    dcterms:subject "Governance"@en ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D47."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_D57
+    a cids:Indicator, skos:Concept ;
+    org:hasName "Measures and reports greenhouse gas (GHG) emissions" ;
+    skos:prefLabel "Measures and reports greenhouse gas (GHG) emissions"@en ;
+    rdfs:label "Measures and reports greenhouse gas (GHG) emissions"@en ;
+    cids:hasDescription "Indicate whether the Firm has any of the following in place: Measures and reports greenhouse gas (GHG) emissions" ;
+    skos:definition "Indicate whether the Firm has any of the following in place: Measures and reports greenhouse gas (GHG) emissions"@en ;
+    rdfs:comment "Indicate whether the Firm has any of the following in place: Measures and reports greenhouse gas (GHG) emissions"@en ;
+    org:hasIdentifier "GPQual_D57" ;
+    skos:notation "GPQual_D57" ;
+    cids:forOutcome :GPQual_C54 ;
+    skos:note "Answer: one of “Yes - Measures”, “Yes - Measures and Reports” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I)."@en ;
+    dcterms:subject "Environment"@en ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D57."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_D58
+    a cids:Indicator, skos:Concept ;
+    org:hasName "Measurable target and timeline for GHG emissions reduction" ;
+    skos:prefLabel "Measurable target and timeline for GHG emissions reduction"@en ;
+    rdfs:label "Measurable target and timeline for GHG emissions reduction"@en ;
+    cids:hasDescription "Indicate whether the Firm has any of the following in place: Measurable target and timeline for GHG emissions reduction" ;
+    skos:definition "Indicate whether the Firm has any of the following in place: Measurable target and timeline for GHG emissions reduction"@en ;
+    rdfs:comment "Indicate whether the Firm has any of the following in place: Measurable target and timeline for GHG emissions reduction"@en ;
+    org:hasIdentifier "GPQual_D58" ;
+    skos:notation "GPQual_D58" ;
+    cids:forOutcome :GPQual_C54 ;
+    skos:note "Answer: one of “Yes (Please Specify)” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I)."@en ;
+    dcterms:subject "Environment"@en ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D58."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_D59
+    a cids:Indicator, skos:Concept ;
+    org:hasName "Commitment or initiative to offset carbon emissions" ;
+    skos:prefLabel "Commitment or initiative to offset carbon emissions"@en ;
+    rdfs:label "Commitment or initiative to offset carbon emissions"@en ;
+    cids:hasDescription "Indicate whether the Firm has any of the following in place: Commitment or initiative to offset carbon emissions" ;
+    skos:definition "Indicate whether the Firm has any of the following in place: Commitment or initiative to offset carbon emissions"@en ;
+    rdfs:comment "Indicate whether the Firm has any of the following in place: Commitment or initiative to offset carbon emissions"@en ;
+    org:hasIdentifier "GPQual_D59" ;
+    skos:notation "GPQual_D59" ;
+    cids:forOutcome :GPQual_C54 ;
+    skos:note "Answer: one of “Yes” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I)."@en ;
+    dcterms:subject "Environment"@en ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D59."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_D60
+    a cids:Indicator, skos:Concept ;
+    org:hasName "Corporate policy or guidelines that promote alternatives to air travel for business purposes?" ;
+    skos:prefLabel "Corporate policy or guidelines that promote alternatives to air travel for business purposes?"@en ;
+    rdfs:label "Corporate policy or guidelines that promote alternatives to air travel for business purposes?"@en ;
+    cids:hasDescription "Indicate whether the Firm has any of the following in place: Corporate policy or guidelines that promote alternatives to air travel for business purposes?" ;
+    skos:definition "Indicate whether the Firm has any of the following in place: Corporate policy or guidelines that promote alternatives to air travel for business purposes?"@en ;
+    rdfs:comment "Indicate whether the Firm has any of the following in place: Corporate policy or guidelines that promote alternatives to air travel for business purposes?"@en ;
+    org:hasIdentifier "GPQual_D60" ;
+    skos:notation "GPQual_D60" ;
+    cids:forOutcome :GPQual_C54 ;
+    skos:note "Answer: one of “Yes” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I)."@en ;
+    dcterms:subject "Environment"@en ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D60."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_D61
+    a cids:Indicator, skos:Concept ;
+    org:hasName "A third party or expert that tracks carbon emissions" ;
+    skos:prefLabel "A third party or expert that tracks carbon emissions"@en ;
+    rdfs:label "A third party or expert that tracks carbon emissions"@en ;
+    cids:hasDescription "Indicate whether the Firm has any of the following in place: A third party or expert that tracks carbon emissions" ;
+    skos:definition "Indicate whether the Firm has any of the following in place: A third party or expert that tracks carbon emissions"@en ;
+    rdfs:comment "Indicate whether the Firm has any of the following in place: A third party or expert that tracks carbon emissions"@en ;
+    org:hasIdentifier "GPQual_D61" ;
+    skos:notation "GPQual_D61" ;
+    cids:forOutcome :GPQual_C54 ;
+    skos:note "Answer: one of “Yes” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I)."@en ;
+    dcterms:subject "Environment"@en ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D61."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_D66
+    a cids:Indicator, skos:Concept ;
+    org:hasName "Measures and reports GHG emissions across portfolio companies." ;
+    skos:prefLabel "Measures and reports GHG emissions across portfolio companies."@en ;
+    rdfs:label "Measures and reports GHG emissions across portfolio companies."@en ;
+    cids:hasDescription "Indicate whether the Firm: Measures and reports GHG emissions across portfolio companies." ;
+    skos:definition "Indicate whether the Firm: Measures and reports GHG emissions across portfolio companies."@en ;
+    rdfs:comment "Indicate whether the Firm: Measures and reports GHG emissions across portfolio companies."@en ;
+    org:hasIdentifier "GPQual_D66" ;
+    skos:notation "GPQual_D66" ;
+    cids:forOutcome :GPQual_C63 ;
+    skos:note "Answer: one of “Yes - Measures”, “Yes - Measures and Reports” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I)."@en ;
+    dcterms:subject "Environment"@en ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D66."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_D67
+    a cids:Indicator, skos:Concept ;
+    org:hasName "Assists portfolio companies in implementing emission-reduction goals" ;
+    skos:prefLabel "Assists portfolio companies in implementing emission-reduction goals"@en ;
+    rdfs:label "Assists portfolio companies in implementing emission-reduction goals"@en ;
+    cids:hasDescription "Indicate whether the Firm: Assists portfolio companies in implementing emission-reduction goals" ;
+    skos:definition "Indicate whether the Firm: Assists portfolio companies in implementing emission-reduction goals"@en ;
+    rdfs:comment "Indicate whether the Firm: Assists portfolio companies in implementing emission-reduction goals"@en ;
+    org:hasIdentifier "GPQual_D67" ;
+    skos:notation "GPQual_D67" ;
+    cids:forOutcome :GPQual_C63 ;
+    skos:note "Answer: one of “Yes” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I)."@en ;
+    dcterms:subject "Environment"@en ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D67."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQual_C71
+    a cids:Indicator, skos:Concept ;
+    org:hasName "Please provide any additional information relevant to the Firm's ESG and Climate initiatives beyond the detail captured above." ;
+    skos:prefLabel "Please provide any additional information relevant to the Firm's ESG and Climate initiatives beyond the detail captured above."@en ;
+    rdfs:label "Please provide any additional information relevant to the Firm's ESG and Climate initiatives beyond the detail captured above."@en ;
+    cids:hasDescription "Please provide any additional information relevant to the Firm's ESG and Climate initiatives beyond the detail captured above." ;
+    skos:definition "Please provide any additional information relevant to the Firm's ESG and Climate initiatives beyond the detail captured above."@en ;
+    rdfs:comment "Please provide any additional information relevant to the Firm's ESG and Climate initiatives beyond the detail captured above."@en ;
+    org:hasIdentifier "GPQual_C71" ;
+    skos:notation "GPQual_C71" ;
+    cids:forOutcome :GPQual_General ;
+    skos:note "Answer: free text (cell C72)."@en ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell C71."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:GPQuant_B34
+    a cids:Indicator, skos:Concept ;
+    org:hasName "Please provide any additional information relevant to the ESG practices of the Firm beyond the metrics captured above" ;
+    skos:prefLabel "Please provide any additional information relevant to the ESG practices of the Firm beyond the metrics captured above"@en ;
+    rdfs:label "Please provide any additional information relevant to the ESG practices of the Firm beyond the metrics captured above"@en ;
+    cids:hasDescription "Please provide any additional information relevant to the ESG practices of the Firm beyond the metrics captured above" ;
+    skos:definition "Please provide any additional information relevant to the ESG practices of the Firm beyond the metrics captured above"@en ;
+    rdfs:comment "Please provide any additional information relevant to the ESG practices of the Firm beyond the metrics captured above"@en ;
+    org:hasIdentifier "GPQuant_B34" ;
+    skos:notation "GPQuant_B34" ;
+    cids:forOutcome :GPQuant_B33 ;
+    skos:note "Answer: free text (cell B35)."@en ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Quantitative, cell B34."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:Portfolio_E9
+    a cids:Indicator, skos:Concept ;
+    org:hasName "What is the primary reason your company engages in ESG practices?" ;
+    skos:prefLabel "What is the primary reason your company engages in ESG practices?"@en ;
+    rdfs:label "What is the primary reason your company engages in ESG practices?"@en ;
+    cids:hasDescription "What is the primary reason your company engages in ESG practices?" ;
+    skos:definition "What is the primary reason your company engages in ESG practices?"@en ;
+    rdfs:comment "What is the primary reason your company engages in ESG practices?"@en ;
+    org:hasIdentifier "Portfolio_E9" ;
+    skos:notation "Portfolio_E9" ;
+    cids:forOutcome :Portfolio_General ;
+    skos:note "Answer, once per portfolio company (rows 11 to 43): one of “LP/Investor or other stakeholder expectations”, “Talent attraction and retention”, “Risk management”, “Competitive differentiation”, “Improved decision-making and innovation”, “N/A” (column E)."@en ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell E9."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:Portfolio_F9
+    a cids:Indicator, skos:Concept ;
+    org:hasName "To what extent have adopting ESG practices had an impact on your company?" ;
+    skos:prefLabel "To what extent have adopting ESG practices had an impact on your company?"@en ;
+    rdfs:label "To what extent have adopting ESG practices had an impact on your company?"@en ;
+    cids:hasDescription "To what extent have adopting ESG practices had an impact on your company?\n\nPlease use a 1 to 5 scale where 1 means very negative impact, 3 means no impact/neutral impact, and 5 means very positive impact. “Impact” may include financial performance, talent attraction/retention, risk management, decision making and innovation, reporting, reputation, or investor relationships." ;
+    skos:definition "To what extent have adopting ESG practices had an impact on your company?\n\nPlease use a 1 to 5 scale where 1 means very negative impact, 3 means no impact/neutral impact, and 5 means very positive impact. “Impact” may include financial performance, talent attraction/retention, risk management, decision making and innovation, reporting, reputation, or investor relationships."@en ;
+    rdfs:comment "To what extent have adopting ESG practices had an impact on your company?\n\nPlease use a 1 to 5 scale where 1 means very negative impact, 3 means no impact/neutral impact, and 5 means very positive impact. “Impact” may include financial performance, talent attraction/retention, risk management, decision making and innovation, reporting, reputation, or investor relationships."@en ;
+    org:hasIdentifier "Portfolio_F9" ;
+    skos:notation "Portfolio_F9" ;
+    cids:forOutcome :Portfolio_General ;
+    skos:note "Answer, once per portfolio company (rows 11 to 43): a score from 1 to 5 (column F)."@en ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell F9."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:Portfolio_G9
+    a cids:Indicator, skos:Concept ;
+    org:hasName "ESG Policy / Sustainability policy in place" ;
+    skos:prefLabel "ESG Policy / Sustainability policy in place"@en ;
+    rdfs:label "ESG Policy / Sustainability policy in place"@en ;
+    cids:hasDescription "ESG Policy / Sustainability policy in place" ;
+    skos:definition "ESG Policy / Sustainability policy in place"@en ;
+    rdfs:comment "ESG Policy / Sustainability policy in place"@en ;
+    org:hasIdentifier "Portfolio_G9" ;
+    skos:notation "Portfolio_G9" ;
+    cids:forOutcome :Portfolio_General ;
+    skos:note "Answer, once per portfolio company (rows 11 to 43): one of “Yes”, “No” (column G)."@en ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell G9."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:Portfolio_H9
+    a cids:Indicator, skos:Concept ;
+    org:hasName "ESG Metrics Tracked & Reported" ;
+    skos:prefLabel "ESG Metrics Tracked & Reported"@en ;
+    rdfs:label "ESG Metrics Tracked & Reported"@en ;
+    cids:hasDescription "ESG Metrics Tracked & Reported" ;
+    skos:definition "ESG Metrics Tracked & Reported"@en ;
+    rdfs:comment "ESG Metrics Tracked & Reported"@en ;
+    org:hasIdentifier "Portfolio_H9" ;
+    skos:notation "Portfolio_H9" ;
+    cids:forOutcome :Portfolio_General ;
+    skos:note "Answer, once per portfolio company (rows 11 to 43): one of “Yes”, “No” (column H)."@en ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell H9."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:Portfolio_I9
+    a cids:Indicator, skos:Concept ;
+    org:hasName "Rationale for Non-Disclosure, if Applicable" ;
+    skos:prefLabel "Rationale for Non-Disclosure, if Applicable"@en ;
+    rdfs:label "Rationale for Non-Disclosure, if Applicable"@en ;
+    cids:hasDescription "Rationale for Non-Disclosure, if Applicable" ;
+    skos:definition "Rationale for Non-Disclosure, if Applicable"@en ;
+    rdfs:comment "Rationale for Non-Disclosure, if Applicable"@en ;
+    org:hasIdentifier "Portfolio_I9" ;
+    skos:notation "Portfolio_I9" ;
+    cids:forOutcome :Portfolio_General ;
+    skos:note "Answer, once per portfolio company (rows 11 to 43): one of “Data not requested”, “Data requested, no response from Company”, “Data requested, Company refused to comply”, “Data requested, no data available”, “Exited company as of December 31” (column I)."@en ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell I9."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:Portfolio_J9
+    a cids:Indicator, skos:Concept ;
+    org:hasName "Measures and reports greenhouse gas (GHG) emissions" ;
+    skos:prefLabel "Measures and reports greenhouse gas (GHG) emissions"@en ;
+    rdfs:label "Measures and reports greenhouse gas (GHG) emissions"@en ;
+    cids:hasDescription "Measures and reports greenhouse gas (GHG) emissions" ;
+    skos:definition "Measures and reports greenhouse gas (GHG) emissions"@en ;
+    rdfs:comment "Measures and reports greenhouse gas (GHG) emissions"@en ;
+    org:hasIdentifier "Portfolio_J9" ;
+    skos:notation "Portfolio_J9" ;
+    cids:forOutcome :Portfolio_General ;
+    skos:note "Answer, once per portfolio company (rows 11 to 43): one of “Yes”, “No” (column J)."@en ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell J9."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:Portfolio_K9
+    a cids:Indicator, skos:Concept ;
+    org:hasName "Clear, measureable target and timeline associated with GHG emissions reductions." ;
+    skos:prefLabel "Clear, measureable target and timeline associated with GHG emissions reductions."@en ;
+    rdfs:label "Clear, measureable target and timeline associated with GHG emissions reductions."@en ;
+    cids:hasDescription "Clear, measureable target and timeline associated with GHG emissions reductions." ;
+    skos:definition "Clear, measureable target and timeline associated with GHG emissions reductions."@en ;
+    rdfs:comment "Clear, measureable target and timeline associated with GHG emissions reductions."@en ;
+    org:hasIdentifier "Portfolio_K9" ;
+    skos:notation "Portfolio_K9" ;
+    cids:forOutcome :Portfolio_General ;
+    skos:note "Answer, once per portfolio company (rows 11 to 43): one of “Yes”, “No” (column K)."@en ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell K9."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:Portfolio_L9
+    a cids:Indicator, skos:Concept ;
+    org:hasName "Independent board member in place" ;
+    skos:prefLabel "Independent board member in place"@en ;
+    rdfs:label "Independent board member in place"@en ;
+    cids:hasDescription "Independent board member in place" ;
+    skos:definition "Independent board member in place"@en ;
+    rdfs:comment "Independent board member in place"@en ;
+    org:hasIdentifier "Portfolio_L9" ;
+    skos:notation "Portfolio_L9" ;
+    cids:forOutcome :Portfolio_L8 ;
+    skos:note "Answer, once per portfolio company (rows 11 to 43): one of “Yes”, “No” (column L)."@en ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell L9."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:Portfolio_M9
+    a cids:Indicator, skos:Concept ;
+    org:hasName "ESG oversight committee or ESG responsibility at the board level in place" ;
+    skos:prefLabel "ESG oversight committee or ESG responsibility at the board level in place"@en ;
+    rdfs:label "ESG oversight committee or ESG responsibility at the board level in place"@en ;
+    cids:hasDescription "ESG oversight committee or ESG responsibility at the board level in place" ;
+    skos:definition "ESG oversight committee or ESG responsibility at the board level in place"@en ;
+    rdfs:comment "ESG oversight committee or ESG responsibility at the board level in place"@en ;
+    org:hasIdentifier "Portfolio_M9" ;
+    skos:notation "Portfolio_M9" ;
+    cids:forOutcome :Portfolio_L8 ;
+    skos:note "Answer, once per portfolio company (rows 11 to 43): one of “Yes”, “No” (column M)."@en ;
+    cids:hasCode <https://codelist.commonapproach.org/IrisMetric53#OI1984> ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell M9."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:Portfolio_N9
+    a cids:Indicator, skos:Concept ;
+    org:hasName "Due diligence on supply chain conducted against risks and human rights violations" ;
+    skos:prefLabel "Due diligence on supply chain conducted against risks and human rights violations"@en ;
+    rdfs:label "Due diligence on supply chain conducted against risks and human rights violations"@en ;
+    cids:hasDescription "Due diligence on supply chain conducted against risks and human rights violations" ;
+    skos:definition "Due diligence on supply chain conducted against risks and human rights violations"@en ;
+    rdfs:comment "Due diligence on supply chain conducted against risks and human rights violations"@en ;
+    org:hasIdentifier "Portfolio_N9" ;
+    skos:notation "Portfolio_N9" ;
+    cids:forOutcome :Portfolio_N8 ;
+    skos:note "Answer, once per portfolio company (rows 11 to 43): one of “Yes”, “No” (column N)."@en ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell N9."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:Portfolio_O9
+    a cids:Indicator, skos:Concept ;
+    org:hasName "KYC screening on vendors conducted to ensure sanctions compliance" ;
+    skos:prefLabel "KYC screening on vendors conducted to ensure sanctions compliance"@en ;
+    rdfs:label "KYC screening on vendors conducted to ensure sanctions compliance"@en ;
+    cids:hasDescription "KYC screening on vendors conducted to ensure sanctions compliance" ;
+    skos:definition "KYC screening on vendors conducted to ensure sanctions compliance"@en ;
+    rdfs:comment "KYC screening on vendors conducted to ensure sanctions compliance"@en ;
+    org:hasIdentifier "Portfolio_O9" ;
+    skos:notation "Portfolio_O9" ;
+    cids:forOutcome :Portfolio_O8 ;
+    skos:note "Answer, once per portfolio company (rows 11 to 43): one of “Yes”, “No” (column O)."@en ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell O9."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:Portfolio_P9
+    a cids:Indicator, skos:Concept ;
+    org:hasName "Procedures in place to protect against cybersecurity and data privacy risks" ;
+    skos:prefLabel "Procedures in place to protect against cybersecurity and data privacy risks"@en ;
+    rdfs:label "Procedures in place to protect against cybersecurity and data privacy risks"@en ;
+    cids:hasDescription "Procedures in place to protect against cybersecurity and data privacy risks" ;
+    skos:definition "Procedures in place to protect against cybersecurity and data privacy risks"@en ;
+    rdfs:comment "Procedures in place to protect against cybersecurity and data privacy risks"@en ;
+    org:hasIdentifier "Portfolio_P9" ;
+    skos:notation "Portfolio_P9" ;
+    cids:forOutcome :Portfolio_P8 ;
+    skos:note "Answer, once per portfolio company (rows 11 to 43): one of “Yes”, “No” (column P)."@en ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell P9."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:Portfolio_Q9
+    a cids:Indicator, skos:Concept ;
+    org:hasName "Data/cybersecurity incidents reported to board (if applicable)" ;
+    skos:prefLabel "Data/cybersecurity incidents reported to board (if applicable)"@en ;
+    rdfs:label "Data/cybersecurity incidents reported to board (if applicable)"@en ;
+    cids:hasDescription "Data/cybersecurity incidents reported to board (if applicable)" ;
+    skos:definition "Data/cybersecurity incidents reported to board (if applicable)"@en ;
+    rdfs:comment "Data/cybersecurity incidents reported to board (if applicable)"@en ;
+    org:hasIdentifier "Portfolio_Q9" ;
+    skos:notation "Portfolio_Q9" ;
+    cids:forOutcome :Portfolio_P8 ;
+    skos:note "Answer, once per portfolio company (rows 11 to 43): one of “Yes”, “No” (column Q)."@en ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell Q9."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:Portfolio_R9
+    a cids:Indicator, skos:Concept ;
+    org:hasName "Employee engagement survey conducted" ;
+    skos:prefLabel "Employee engagement survey conducted"@en ;
+    rdfs:label "Employee engagement survey conducted"@en ;
+    cids:hasDescription "Employee engagement survey conducted" ;
+    skos:definition "Employee engagement survey conducted"@en ;
+    rdfs:comment "Employee engagement survey conducted"@en ;
+    org:hasIdentifier "Portfolio_R9" ;
+    skos:notation "Portfolio_R9" ;
+    cids:forOutcome :Portfolio_R8 ;
+    skos:note "Answer, once per portfolio company (rows 11 to 43): one of “Yes”, “No” (column R)."@en ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell R9."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:Portfolio_S9
+    a cids:Indicator, skos:Concept ;
+    org:hasName "Whistleblowing Policy and/or protections in place" ;
+    skos:prefLabel "Whistleblowing Policy and/or protections in place"@en ;
+    rdfs:label "Whistleblowing Policy and/or protections in place"@en ;
+    cids:hasDescription "Whistleblowing Policy and/or protections in place" ;
+    skos:definition "Whistleblowing Policy and/or protections in place"@en ;
+    rdfs:comment "Whistleblowing Policy and/or protections in place"@en ;
+    org:hasIdentifier "Portfolio_S9" ;
+    skos:notation "Portfolio_S9" ;
+    cids:forOutcome :Portfolio_R8 ;
+    skos:note "Answer, once per portfolio company (rows 11 to 43): one of “Yes”, “No” (column S)."@en ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell S9."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:Portfolio_AA9
+    a cids:Indicator, skos:Concept ;
+    org:hasName "Do you assess if water-related risks—such as scarcity, quality issues, or overuse—could affect your operations or supply chain, and implement measures to manage any identified risks?" ;
+    skos:prefLabel "Do you assess if water-related risks—such as scarcity, quality issues, or overuse—could affect your operations or supply chain, and implement measures to manage any identified risks?"@en ;
+    rdfs:label "Do you assess if water-related risks—such as scarcity, quality issues, or overuse—could affect your operations or supply chain, and implement measures to manage any identified risks?"@en ;
+    cids:hasDescription "Do you assess if water-related risks—such as scarcity, quality issues, or overuse—could affect your operations or supply chain, and implement measures to manage any identified risks?" ;
+    skos:definition "Do you assess if water-related risks—such as scarcity, quality issues, or overuse—could affect your operations or supply chain, and implement measures to manage any identified risks?"@en ;
+    rdfs:comment "Do you assess if water-related risks—such as scarcity, quality issues, or overuse—could affect your operations or supply chain, and implement measures to manage any identified risks?"@en ;
+    org:hasIdentifier "Portfolio_AA9" ;
+    skos:notation "Portfolio_AA9" ;
+    cids:forOutcome :Portfolio_AA8 ;
+    skos:note "Answer, once per portfolio company (rows 11 to 43): one of “Yes”, “No”, “Not applicable” (column AA)."@en ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell AA9."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+:Portfolio_AB9
+    a cids:Indicator, skos:Concept ;
+    org:hasName "Do you assess if operations pose risks to ecologically sensitive land, local communities, or natural resources, and implement measures to mitigate any identified impacts?" ;
+    skos:prefLabel "Do you assess if operations pose risks to ecologically sensitive land, local communities, or natural resources, and implement measures to mitigate any identified impacts?"@en ;
+    rdfs:label "Do you assess if operations pose risks to ecologically sensitive land, local communities, or natural resources, and implement measures to mitigate any identified impacts?"@en ;
+    cids:hasDescription "Do you assess if operations pose risks to ecologically sensitive land, local communities, or natural resources, and implement measures to mitigate any identified impacts?" ;
+    skos:definition "Do you assess if operations pose risks to ecologically sensitive land, local communities, or natural resources, and implement measures to mitigate any identified impacts?"@en ;
+    rdfs:comment "Do you assess if operations pose risks to ecologically sensitive land, local communities, or natural resources, and implement measures to mitigate any identified impacts?"@en ;
+    org:hasIdentifier "Portfolio_AB9" ;
+    skos:notation "Portfolio_AB9" ;
+    cids:forOutcome :Portfolio_AB8 ;
+    skos:note "Answer, once per portfolio company (rows 11 to 43): one of “Yes”, “No”, “Not applicable” (column AB)."@en ;
+    skos:historyNote "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell AB9."@en ;
+    prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> ;
+
+    cids:forOrganization cids:bdc ;
+    cids:definedBy cids:bdc ;
+    cids:hasSpecification <> ;
+    rdfs:isDefinedBy <> ;
+    skos:inScheme <> .
+
+cids:bdc
+    a cids:Organization ;
+    org:hasLegalName "Business Development Bank of Canada" .

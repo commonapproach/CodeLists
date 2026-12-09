@@ -89,6 +89,7 @@ td {
 # and a description, as defined below.
 
 $codelists = [
+  'BDCESG' => 'The questions in the Business Development Bank of Canada (BDC) Capital environmental, social and governance (ESG) and climate reporting template.',
   'CanadianCorporateRegistries' => 'A list of Canadian corporate registries.',
   'EquityDeservingGroupsESDC' => 'A list of Equity Deserving Groups defined by Employment and Social Development Canada (ESDC) for use by Canada\'s Social Finance Fund.',
   'ESDCSector' => 'A list of sectors based on the IRIS+ Thematic Taxonomy adopted by Employment and Social Development Canada (ESDC) for use by Canada\'s Social Finance Fund.',
