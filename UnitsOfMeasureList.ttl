@@ -22,8 +22,8 @@
     owl:imports <https://ontology.commonapproach.org/cids> ;
 
     dcterms:creator cids:ac ;
-    dcterms:date "2025-10-31"^^xsd:date ;
-    owl:versionInfo "1.1" ;
+    dcterms:date "2026-12-09"^^xsd:date ;
+    owl:versionInfo "1.2" ;
 
     skos:prefLabel "Units of Measure List"@en ;
     dcterms:title "Units of Measure List"@en ;
@@ -49,6 +49,12 @@ cids:tonne rdf:type i72:Singular_unit ;
     rdfs:label "Tonne"@en ;
     i72:symbol "t"@en ;
     rdfs:comment "A unit of mass equivalent to 1,000 kilograms. Use for Indicators multi-typed as i72:Sum or i72:Mean. Pragmatically defined as a singular unit for ease of use."@en .
+
+# Pragmatic definition of Tonne of CO2 Equivalent as a singular unit, for greenhouse gas emissions.
+cids:tonneCO2e rdf:type i72:Singular_unit ;
+    rdfs:label "Tonne of CO2 Equivalent"@en ;
+    i72:symbol "tCO2e"@en ;
+    rdfs:comment "A unit of greenhouse gas emissions: one tonne (1,000 kilograms) of carbon dioxide, or the amount of another greenhouse gas with the same global warming potential. Some reporting templates write it “mtCO2e”, meaning metric tonnes, not megatonnes or millitonnes. Use for Indicators multi-typed as i72:Sum or i72:Mean. Pragmatically defined as a singular unit for ease of use."@en .
 
 #################################################################
 # 2. Monetary Units

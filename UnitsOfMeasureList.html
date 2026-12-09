@@ -17,7 +17,7 @@
 
 
 <!-- SCHEMA.ORG METADATA -->
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","url":"file:/home/dsl/src/cei/commonapproach/CodeLists.git/UnitsOfMeasureList.ttl","image":"http://vowl.visualdataweb.org/webvowl/#iri=file:/home/dsl/src/cei/commonapproach/CodeLists.git/UnitsOfMeasureList.ttl","name":"Units of Measure List", "headline":"Document describing the ontology file:/home/dsl/src/cei/commonapproach/CodeLists.git/UnitsOfMeasureList.ttl", "dateReleased":"Fri Feb 27 15:58:51 EST 2026", "version":"1.1", "author":[{"@type":"Person","name":"https://ontology.commonapproach.org/cids#ac","url":"https://ontology.commonapproach.org/cids#ac"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","url":"https://codelist.commonapproach.org/UnitsOfMeasureList","image":"http://vowl.visualdataweb.org/webvowl/#iri=https://codelist.commonapproach.org/UnitsOfMeasureList","name":"Units of Measure List", "headline":"Document describing the ontology https://codelist.commonapproach.org/UnitsOfMeasureList", "dateReleased":"Wed Dec 09 05:44:12 EST 2026", "version":"1.2", "author":[{"@type":"Person","name":"https://ontology.commonapproach.org/cids#ac","url":"https://ontology.commonapproach.org/cids#ac"}]}</script>
 
 <script src="https://ontology.commonapproach.org/resources/jquery.js"></script> 
 <script src="https://ontology.commonapproach.org/resources/marked.min.js"></script> 
@@ -70,7 +70,7 @@ $(function(){
 
 <dl>
 <dt>Revision:</dt>
-<dd>1.1</dd>
+<dd>1.2</dd>
 <dt>Authors:</dt>
 <dd><a href="https://ontology.commonapproach.org/cids#ac">https://ontology.commonapproach.org/cids#ac</a></dd>
 
@@ -79,7 +79,7 @@ $(function(){
 
 <dt>Download serialization:</dt><dd><span><a href="ontology.jsonld" target="_blank"><img src="https://img.shields.io/badge/Format-JSON_LD-blue.svg" alt="JSON-LD" /></a> </span><span><a href="ontology.owl" target="_blank"><img src="https://img.shields.io/badge/Format-RDF/XML-blue.svg" alt="RDF/XML" /></a> </span><span><a href="ontology.nt" target="_blank"><img src="https://img.shields.io/badge/Format-N_Triples-blue.svg" alt="N-Triples" /></a> </span><span><a href="ontology.ttl" target="_blank"><img src="https://img.shields.io/badge/Format-TTL-blue.svg" alt="TTL" /></a> </span></dd><dt>License:</dt><dd><a href="http://insertlicenseURIhere.example.org" target="_blank"><img src="https://img.shields.io/badge/License-license%20name%20goes%20here-blue.svg" alt="http://insertlicenseURIhere.example.org" /></a>
 </dd><!-- <dt>Evaluation:</dt><dd><a href="OOPSevaluation/oopsEval.html#" target="_blank"><img src="https://img.shields.io/badge/Evaluate_with-OOPS! (OntOlogy Pitfall Scanner!)-blue.svg" alt="Evaluate with OOPS!" /></a></dd> --><dt>Cite as:</dt>
-<dd>https://ontology.commonapproach.org/cids#ac. Units of Measure List. Revision: 1.1.</dd>
+<dd>https://ontology.commonapproach.org/cids#ac. Units of Measure List. Revision: 1.2.</dd>
 </dl>
 
 <a href="provenance/provenance-en.html" target="_blank">Provenance of this page</a><hr/>
@@ -162,8 +162,12 @@ This ontology has the following classes and properties.</span>
       <a href="#https://ontology.commonapproach.org/cids#tonne" title="https://ontology.commonapproach.org/cids#tonne">Tonne</a>
    </li>
    <li>
+      <a href="#https://ontology.commonapproach.org/cids#tonneCO2e"
+         title="https://ontology.commonapproach.org/cids#tonneCO2e">Tonne of CO2 Equivalent</a>
+   </li>
+   <li>
       <a href="#"
-         title="file:/home/dsl/src/cei/commonapproach/CodeLists.git/UnitsOfMeasureList.ttl">
+         title="https://codelist.commonapproach.org/UnitsOfMeasureList">
          <span>Units of Measure List</span>
       </a>
    </li>
@@ -204,7 +208,8 @@ This section provides details for each class and property defined by Units of Me
   <li><a href="#https://ontology.commonapproach.org/cids#squareFoot" title="https://ontology.commonapproach.org/cids#squareFoot">Square Foot</a></li>
   <li><a href="#https://ontology.commonapproach.org/cids#squareMeter" title="https://ontology.commonapproach.org/cids#squareMeter">Square Meter</a></li>
   <li><a href="#https://ontology.commonapproach.org/cids#tonne" title="https://ontology.commonapproach.org/cids#tonne">Tonne</a></li>
-  <li><a href="#" title="file:/home/dsl/src/cei/commonapproach/CodeLists.git/UnitsOfMeasureList.ttl"> <span>Units of Measure List</span> </a></li>
+  <li><a href="#https://ontology.commonapproach.org/cids#tonneCO2e" title="https://ontology.commonapproach.org/cids#tonneCO2e">Tonne of CO2 Equivalent</a></li>
+  <li><a href="#" title="https://codelist.commonapproach.org/UnitsOfMeasureList"> <span>Units of Measure List</span> </a></li>
   <li><a href="#https://ontology.commonapproach.org/cids#unspecifiedUnit" title="https://ontology.commonapproach.org/cids#unspecifiedUnit">Unspecified Unit</a></li>
  </ul>
  <div class="entity" id="https://ontology.commonapproach.org/cids#cad">
@@ -618,9 +623,30 @@ This section provides details for each class and property defined by Units of Me
    </dd>
   </dl>
  </div>
+ <div class="entity" id="https://ontology.commonapproach.org/cids#tonneCO2e">
+  <h3>Tonne of CO2 Equivalent<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://ontology.commonapproach.org/cids#tonneCO2e</p>
+  <div class="comment">
+   <span class="markdown">A unit of greenhouse gas emissions: one tonne (1,000 kilograms) of carbon dioxide, or the amount of another greenhouse gas with the same global warming potential. Some reporting templates write it “mtCO2e”, meaning metric tonnes, not megatonnes or millitonnes. Use for Indicators multi-typed as i72:Sum or i72:Mean. Pragmatically defined as a singular unit for ease of use.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    belongs to
+   </dt>
+   <dd>
+    <a href="http://ontology.eil.utoronto.ca/ISO21972/iso21972#Singular_unit" target="_blank" title="http://ontology.eil.utoronto.ca/ISO21972/iso21972#Singular_unit">Singular unit</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has facts
+   </dt>
+   <dd>
+    <a href="http://ontology.eil.utoronto.ca/ISO21972/iso21972#symbol" target="_blank" title="http://ontology.eil.utoronto.ca/ISO21972/iso21972#symbol">symbol</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"tCO2e"@en</span>
+   </dd>
+  </dl>
+ </div>
  <div class="entity" id="">
   <h3>Units of Measure List<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
-  <p><strong>IRI:</strong> file:/home/dsl/src/cei/commonapproach/CodeLists.git/UnitsOfMeasureList.ttl</p>
+  <p><strong>IRI:</strong> https://codelist.commonapproach.org/UnitsOfMeasureList</p>
   <dl class="description">
    <dt>
     belongs to

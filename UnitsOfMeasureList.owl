@@ -85,6 +85,12 @@
     <rdfs:label xml:lang="en">Score</rdfs:label>
     <rdf:type rdf:resource="http://ontology.eil.utoronto.ca/ISO21972/iso21972#Singular_unit"/>
   </rdf:Description>
+  <rdf:Description rdf:about="https://ontology.commonapproach.org/cids#tonneCO2e">
+    <rdfs:comment xml:lang="en">A unit of greenhouse gas emissions: one tonne (1,000 kilograms) of carbon dioxide, or the amount of another greenhouse gas with the same global warming potential. Some reporting templates write it “mtCO2e”, meaning metric tonnes, not megatonnes or millitonnes. Use for Indicators multi-typed as i72:Sum or i72:Mean. Pragmatically defined as a singular unit for ease of use.</rdfs:comment>
+    <i72:symbol xml:lang="en">tCO2e</i72:symbol>
+    <rdfs:label xml:lang="en">Tonne of CO2 Equivalent</rdfs:label>
+    <rdf:type rdf:resource="http://ontology.eil.utoronto.ca/ISO21972/iso21972#Singular_unit"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://ontology.commonapproach.org/cids#squareFoot">
     <i72:exponent rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</i72:exponent>
     <i72:base rdf:resource="https://ontology.commonapproach.org/cids#foot"/>
@@ -119,8 +125,8 @@
     <dcterms:description xml:lang="en">A codelist vocabulary of units of measure for use in CIDS-aligned software.</dcterms:description>
     <dcterms:title xml:lang="en">Units of Measure List</dcterms:title>
     <skos:prefLabel xml:lang="en">Units of Measure List</skos:prefLabel>
-    <owl:versionInfo>1.1</owl:versionInfo>
-    <dcterms:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-10-31</dcterms:date>
+    <owl:versionInfo>1.2</owl:versionInfo>
+    <dcterms:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-09</dcterms:date>
     <dcterms:creator rdf:resource="https://ontology.commonapproach.org/cids#ac"/>
     <owl:imports rdf:resource="https://ontology.commonapproach.org/cids"/>
     <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
