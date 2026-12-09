@@ -1,0 +1,3895 @@
+{
+    "@graph": [
+        {
+            "@id": "cids:bdc",
+            "org:hasLegalName": "Business Development Bank of Canada",
+            "@type": "cids:Organization"
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_AB9",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "Do you assess if operations pose risks to ecologically sensitive land, local communities, or natural resources, and implement measures to mitigate any identified impacts?",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Do you assess if operations pose risks to ecologically sensitive land, local communities, or natural resources, and implement measures to mitigate any identified impacts?"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Do you assess if operations pose risks to ecologically sensitive land, local communities, or natural resources, and implement measures to mitigate any identified impacts?"
+            },
+            "cids:hasDescription": "Do you assess if operations pose risks to ecologically sensitive land, local communities, or natural resources, and implement measures to mitigate any identified impacts?",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Do you assess if operations pose risks to ecologically sensitive land, local communities, or natural resources, and implement measures to mitigate any identified impacts?"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Do you assess if operations pose risks to ecologically sensitive land, local communities, or natural resources, and implement measures to mitigate any identified impacts?"
+            },
+            "org:hasIdentifier": "Portfolio_AB9",
+            "skos:notation": "Portfolio_AB9",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_AB8"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer, once per portfolio company (rows 11 to 43): one of “Yes”, “No”, “Not applicable” (column AB)."
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell AB9."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG",
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Codes are the template tab plus the cell holding the question text (for example GPQual_D20). Wording, allowed answers (skos:note), Focus Area (dcterms:subject, from column B of the GP - Qualitative tab) and cell references (skos:historyNote) are from BDC workbook 39294-bdc-capital-esg-reporting-template.xlsx (workbook last modified 2026-03-05), downloaded 2026-12-09 (sha256 5e297ff28b65dc3cefaee2cd883f772208762d99a1e1747e8f4bc7f62fde7e7b). Left out: BDC ratings and weights, names, period end, country, metrics and formula cells."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "dcterms:source": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "dcterms:description": {
+                "@language": "en",
+                "@value": "The questions in the Business Development Bank of Canada (BDC) Capital environmental, social and governance (ESG) and climate reporting template, as Indicators grouped under Outcomes taken from the template's section headings, with one Theme per tab. The ESG metrics (energy, emissions, incidents, survey respondents) are not included: they are in the ESG Metrics codelist."
+            },
+            "dcterms:title": {
+                "@language": "en",
+                "@value": "BDC ESG Reporting Template Questions"
+            },
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "BDC ESG Reporting Template Questions"
+            },
+            "owl:versionInfo": "1.0",
+            "dcterms:date": {
+                "@value": "2026-12-09",
+                "@type": "xsd:date"
+            },
+            "dcterms:creator": {
+                "@id": "cids:ac"
+            },
+            "owl:imports": {
+                "@id": "https://ontology.commonapproach.org/cids"
+            },
+            "@type": [
+                "skos:ConceptScheme",
+                "owl:Ontology",
+                "voaf:Vocabulary"
+            ]
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_AB8",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell AB8."
+            },
+            "cids:hasIndicator": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_AB9"
+            },
+            "cids:forTheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio"
+            },
+            "skos:notation": "Portfolio_AB8",
+            "org:hasIdentifier": "Portfolio_AB8",
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Biodiversity"
+            },
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Biodiversity"
+            },
+            "org:hasName": "Biodiversity",
+            "@type": [
+                "skos:Concept",
+                "cids:Outcome"
+            ]
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_AA9",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "Do you assess if water-related risks—such as scarcity, quality issues, or overuse—could affect your operations or supply chain, and implement measures to manage any identified risks?",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Do you assess if water-related risks—such as scarcity, quality issues, or overuse—could affect your operations or supply chain, and implement measures to manage any identified risks?"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Do you assess if water-related risks—such as scarcity, quality issues, or overuse—could affect your operations or supply chain, and implement measures to manage any identified risks?"
+            },
+            "cids:hasDescription": "Do you assess if water-related risks—such as scarcity, quality issues, or overuse—could affect your operations or supply chain, and implement measures to manage any identified risks?",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Do you assess if water-related risks—such as scarcity, quality issues, or overuse—could affect your operations or supply chain, and implement measures to manage any identified risks?"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Do you assess if water-related risks—such as scarcity, quality issues, or overuse—could affect your operations or supply chain, and implement measures to manage any identified risks?"
+            },
+            "org:hasIdentifier": "Portfolio_AA9",
+            "skos:notation": "Portfolio_AA9",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_AA8"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer, once per portfolio company (rows 11 to 43): one of “Yes”, “No”, “Not applicable” (column AA)."
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell AA9."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_AA8",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell AA8."
+            },
+            "cids:hasIndicator": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_AA9"
+            },
+            "cids:forTheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio"
+            },
+            "skos:notation": "Portfolio_AA8",
+            "org:hasIdentifier": "Portfolio_AA8",
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Water"
+            },
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Water"
+            },
+            "org:hasName": "Water",
+            "@type": [
+                "skos:Concept",
+                "cids:Outcome"
+            ]
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_S9",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "Whistleblowing Policy and/or protections in place",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Whistleblowing Policy and/or protections in place"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Whistleblowing Policy and/or protections in place"
+            },
+            "cids:hasDescription": "Whistleblowing Policy and/or protections in place",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Whistleblowing Policy and/or protections in place"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Whistleblowing Policy and/or protections in place"
+            },
+            "org:hasIdentifier": "Portfolio_S9",
+            "skos:notation": "Portfolio_S9",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_R8"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer, once per portfolio company (rows 11 to 43): one of “Yes”, “No” (column S)."
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell S9."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_R8",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "@type": [
+                "cids:Outcome",
+                "skos:Concept"
+            ],
+            "org:hasName": "Employee Engagement & Protection",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Employee Engagement & Protection"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Employee Engagement & Protection"
+            },
+            "org:hasIdentifier": "Portfolio_R8",
+            "skos:notation": "Portfolio_R8",
+            "cids:forTheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio"
+            },
+            "cids:hasIndicator": [
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_R9"
+                },
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_S9"
+                }
+            ],
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell R8."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_R9",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "Employee engagement survey conducted",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Employee engagement survey conducted"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Employee engagement survey conducted"
+            },
+            "cids:hasDescription": "Employee engagement survey conducted",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Employee engagement survey conducted"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Employee engagement survey conducted"
+            },
+            "org:hasIdentifier": "Portfolio_R9",
+            "skos:notation": "Portfolio_R9",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_R8"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer, once per portfolio company (rows 11 to 43): one of “Yes”, “No” (column R)."
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell R9."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_Q9",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "Data/cybersecurity incidents reported to board (if applicable)",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Data/cybersecurity incidents reported to board (if applicable)"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Data/cybersecurity incidents reported to board (if applicable)"
+            },
+            "cids:hasDescription": "Data/cybersecurity incidents reported to board (if applicable)",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Data/cybersecurity incidents reported to board (if applicable)"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Data/cybersecurity incidents reported to board (if applicable)"
+            },
+            "org:hasIdentifier": "Portfolio_Q9",
+            "skos:notation": "Portfolio_Q9",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_P8"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer, once per portfolio company (rows 11 to 43): one of “Yes”, “No” (column Q)."
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell Q9."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_P8",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "@type": [
+                "cids:Outcome",
+                "skos:Concept"
+            ],
+            "org:hasName": "Cybersecurity",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Cybersecurity"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Cybersecurity"
+            },
+            "org:hasIdentifier": "Portfolio_P8",
+            "skos:notation": "Portfolio_P8",
+            "cids:forTheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio"
+            },
+            "cids:hasIndicator": [
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_P9"
+                },
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_Q9"
+                }
+            ],
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell P8."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_P9",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "Procedures in place to protect against cybersecurity and data privacy risks",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Procedures in place to protect against cybersecurity and data privacy risks"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Procedures in place to protect against cybersecurity and data privacy risks"
+            },
+            "cids:hasDescription": "Procedures in place to protect against cybersecurity and data privacy risks",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Procedures in place to protect against cybersecurity and data privacy risks"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Procedures in place to protect against cybersecurity and data privacy risks"
+            },
+            "org:hasIdentifier": "Portfolio_P9",
+            "skos:notation": "Portfolio_P9",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_P8"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer, once per portfolio company (rows 11 to 43): one of “Yes”, “No” (column P)."
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell P9."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_O9",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "KYC screening on vendors conducted to ensure sanctions compliance",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "KYC screening on vendors conducted to ensure sanctions compliance"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "KYC screening on vendors conducted to ensure sanctions compliance"
+            },
+            "cids:hasDescription": "KYC screening on vendors conducted to ensure sanctions compliance",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "KYC screening on vendors conducted to ensure sanctions compliance"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "KYC screening on vendors conducted to ensure sanctions compliance"
+            },
+            "org:hasIdentifier": "Portfolio_O9",
+            "skos:notation": "Portfolio_O9",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_O8"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer, once per portfolio company (rows 11 to 43): one of “Yes”, “No” (column O)."
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell O9."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_O8",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell O8."
+            },
+            "cids:hasIndicator": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_O9"
+            },
+            "cids:forTheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio"
+            },
+            "skos:notation": "Portfolio_O8",
+            "org:hasIdentifier": "Portfolio_O8",
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Vendors"
+            },
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Vendors"
+            },
+            "org:hasName": "Vendors",
+            "@type": [
+                "skos:Concept",
+                "cids:Outcome"
+            ]
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_N9",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "Due diligence on supply chain conducted against risks and human rights violations",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Due diligence on supply chain conducted against risks and human rights violations"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Due diligence on supply chain conducted against risks and human rights violations"
+            },
+            "cids:hasDescription": "Due diligence on supply chain conducted against risks and human rights violations",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Due diligence on supply chain conducted against risks and human rights violations"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Due diligence on supply chain conducted against risks and human rights violations"
+            },
+            "org:hasIdentifier": "Portfolio_N9",
+            "skos:notation": "Portfolio_N9",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_N8"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer, once per portfolio company (rows 11 to 43): one of “Yes”, “No” (column N)."
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell N9."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_N8",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell N8."
+            },
+            "cids:hasIndicator": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_N9"
+            },
+            "cids:forTheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio"
+            },
+            "skos:notation": "Portfolio_N8",
+            "org:hasIdentifier": "Portfolio_N8",
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Supply Chain"
+            },
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Supply Chain"
+            },
+            "org:hasName": "Supply Chain",
+            "@type": [
+                "skos:Concept",
+                "cids:Outcome"
+            ]
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_M9",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "ESG oversight committee or ESG responsibility at the board level in place",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "ESG oversight committee or ESG responsibility at the board level in place"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "ESG oversight committee or ESG responsibility at the board level in place"
+            },
+            "cids:hasDescription": "ESG oversight committee or ESG responsibility at the board level in place",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "ESG oversight committee or ESG responsibility at the board level in place"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "ESG oversight committee or ESG responsibility at the board level in place"
+            },
+            "org:hasIdentifier": "Portfolio_M9",
+            "skos:notation": "Portfolio_M9",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_L8"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer, once per portfolio company (rows 11 to 43): one of “Yes”, “No” (column M)."
+            },
+            "cids:hasCode": {
+                "@id": "https://codelist.commonapproach.org/IrisMetric53#OI1984"
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell M9."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_L8",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "@type": [
+                "cids:Outcome",
+                "skos:Concept"
+            ],
+            "org:hasName": "Board",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Board"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Board"
+            },
+            "org:hasIdentifier": "Portfolio_L8",
+            "skos:notation": "Portfolio_L8",
+            "cids:forTheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio"
+            },
+            "cids:hasIndicator": [
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_L9"
+                },
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_M9"
+                }
+            ],
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell L8."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_L9",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "Independent board member in place",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Independent board member in place"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Independent board member in place"
+            },
+            "cids:hasDescription": "Independent board member in place",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Independent board member in place"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Independent board member in place"
+            },
+            "org:hasIdentifier": "Portfolio_L9",
+            "skos:notation": "Portfolio_L9",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_L8"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer, once per portfolio company (rows 11 to 43): one of “Yes”, “No” (column L)."
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell L9."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_K9",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "Clear, measureable target and timeline associated with GHG emissions reductions.",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Clear, measureable target and timeline associated with GHG emissions reductions."
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Clear, measureable target and timeline associated with GHG emissions reductions."
+            },
+            "cids:hasDescription": "Clear, measureable target and timeline associated with GHG emissions reductions.",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Clear, measureable target and timeline associated with GHG emissions reductions."
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Clear, measureable target and timeline associated with GHG emissions reductions."
+            },
+            "org:hasIdentifier": "Portfolio_K9",
+            "skos:notation": "Portfolio_K9",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_General"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer, once per portfolio company (rows 11 to 43): one of “Yes”, “No” (column K)."
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell K9."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_General",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "@type": [
+                "cids:Outcome",
+                "skos:Concept"
+            ],
+            "org:hasName": "General",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "General"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "General"
+            },
+            "org:hasIdentifier": "Portfolio_General",
+            "skos:notation": "Portfolio_General",
+            "cids:forTheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio"
+            },
+            "cids:hasIndicator": [
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_E9"
+                },
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_F9"
+                },
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_G9"
+                },
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_H9"
+                },
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_I9"
+                },
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_J9"
+                },
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_K9"
+                }
+            ],
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_J9",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "Measures and reports greenhouse gas (GHG) emissions",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Measures and reports greenhouse gas (GHG) emissions"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Measures and reports greenhouse gas (GHG) emissions"
+            },
+            "cids:hasDescription": "Measures and reports greenhouse gas (GHG) emissions",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Measures and reports greenhouse gas (GHG) emissions"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Measures and reports greenhouse gas (GHG) emissions"
+            },
+            "org:hasIdentifier": "Portfolio_J9",
+            "skos:notation": "Portfolio_J9",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_General"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer, once per portfolio company (rows 11 to 43): one of “Yes”, “No” (column J)."
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell J9."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_I9",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "Rationale for Non-Disclosure, if Applicable",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Rationale for Non-Disclosure, if Applicable"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Rationale for Non-Disclosure, if Applicable"
+            },
+            "cids:hasDescription": "Rationale for Non-Disclosure, if Applicable",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Rationale for Non-Disclosure, if Applicable"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Rationale for Non-Disclosure, if Applicable"
+            },
+            "org:hasIdentifier": "Portfolio_I9",
+            "skos:notation": "Portfolio_I9",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_General"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer, once per portfolio company (rows 11 to 43): one of “Data not requested”, “Data requested, no response from Company”, “Data requested, Company refused to comply”, “Data requested, no data available”, “Exited company as of December 31” (column I)."
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell I9."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_H9",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "ESG Metrics Tracked & Reported",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "ESG Metrics Tracked & Reported"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "ESG Metrics Tracked & Reported"
+            },
+            "cids:hasDescription": "ESG Metrics Tracked & Reported",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "ESG Metrics Tracked & Reported"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "ESG Metrics Tracked & Reported"
+            },
+            "org:hasIdentifier": "Portfolio_H9",
+            "skos:notation": "Portfolio_H9",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_General"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer, once per portfolio company (rows 11 to 43): one of “Yes”, “No” (column H)."
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell H9."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_G9",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "ESG Policy / Sustainability policy in place",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "ESG Policy / Sustainability policy in place"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "ESG Policy / Sustainability policy in place"
+            },
+            "cids:hasDescription": "ESG Policy / Sustainability policy in place",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "ESG Policy / Sustainability policy in place"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "ESG Policy / Sustainability policy in place"
+            },
+            "org:hasIdentifier": "Portfolio_G9",
+            "skos:notation": "Portfolio_G9",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_General"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer, once per portfolio company (rows 11 to 43): one of “Yes”, “No” (column G)."
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell G9."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_F9",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "To what extent have adopting ESG practices had an impact on your company?",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "To what extent have adopting ESG practices had an impact on your company?"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "To what extent have adopting ESG practices had an impact on your company?"
+            },
+            "cids:hasDescription": "To what extent have adopting ESG practices had an impact on your company?\n\nPlease use a 1 to 5 scale where 1 means very negative impact, 3 means no impact/neutral impact, and 5 means very positive impact. “Impact” may include financial performance, talent attraction/retention, risk management, decision making and innovation, reporting, reputation, or investor relationships.",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "To what extent have adopting ESG practices had an impact on your company?\n\nPlease use a 1 to 5 scale where 1 means very negative impact, 3 means no impact/neutral impact, and 5 means very positive impact. “Impact” may include financial performance, talent attraction/retention, risk management, decision making and innovation, reporting, reputation, or investor relationships."
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "To what extent have adopting ESG practices had an impact on your company?\n\nPlease use a 1 to 5 scale where 1 means very negative impact, 3 means no impact/neutral impact, and 5 means very positive impact. “Impact” may include financial performance, talent attraction/retention, risk management, decision making and innovation, reporting, reputation, or investor relationships."
+            },
+            "org:hasIdentifier": "Portfolio_F9",
+            "skos:notation": "Portfolio_F9",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_General"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer, once per portfolio company (rows 11 to 43): a score from 1 to 5 (column F)."
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell F9."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_E9",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "What is the primary reason your company engages in ESG practices?",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "What is the primary reason your company engages in ESG practices?"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "What is the primary reason your company engages in ESG practices?"
+            },
+            "cids:hasDescription": "What is the primary reason your company engages in ESG practices?",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "What is the primary reason your company engages in ESG practices?"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "What is the primary reason your company engages in ESG practices?"
+            },
+            "org:hasIdentifier": "Portfolio_E9",
+            "skos:notation": "Portfolio_E9",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio_General"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer, once per portfolio company (rows 11 to 43): one of “LP/Investor or other stakeholder expectations”, “Talent attraction and retention”, “Risk management”, “Competitive differentiation”, “Improved decision-making and innovation”, “N/A” (column E)."
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG, cell E9."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#GPQuant_B34",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "Please provide any additional information relevant to the ESG practices of the Firm beyond the metrics captured above",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Please provide any additional information relevant to the ESG practices of the Firm beyond the metrics captured above"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Please provide any additional information relevant to the ESG practices of the Firm beyond the metrics captured above"
+            },
+            "cids:hasDescription": "Please provide any additional information relevant to the ESG practices of the Firm beyond the metrics captured above",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Please provide any additional information relevant to the ESG practices of the Firm beyond the metrics captured above"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Please provide any additional information relevant to the ESG practices of the Firm beyond the metrics captured above"
+            },
+            "org:hasIdentifier": "GPQuant_B34",
+            "skos:notation": "GPQuant_B34",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#GPQuant_B33"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer: free text (cell B35)."
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Quantitative, cell B34."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#GPQuant_B33",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Quantitative, cell B33."
+            },
+            "cids:hasIndicator": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#GPQuant_B34"
+            },
+            "cids:forTheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#GPQuant"
+            },
+            "skos:notation": "GPQuant_B33",
+            "org:hasIdentifier": "GPQuant_B33",
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Availability of information beyond metrics provided"
+            },
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Availability of information beyond metrics provided"
+            },
+            "org:hasName": "Availability of information beyond metrics provided",
+            "@type": [
+                "skos:Concept",
+                "cids:Outcome"
+            ]
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_C71",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "Please provide any additional information relevant to the Firm's ESG and Climate initiatives beyond the detail captured above.",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Please provide any additional information relevant to the Firm's ESG and Climate initiatives beyond the detail captured above."
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Please provide any additional information relevant to the Firm's ESG and Climate initiatives beyond the detail captured above."
+            },
+            "cids:hasDescription": "Please provide any additional information relevant to the Firm's ESG and Climate initiatives beyond the detail captured above.",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Please provide any additional information relevant to the Firm's ESG and Climate initiatives beyond the detail captured above."
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Please provide any additional information relevant to the Firm's ESG and Climate initiatives beyond the detail captured above."
+            },
+            "org:hasIdentifier": "GPQual_C71",
+            "skos:notation": "GPQual_C71",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_General"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer: free text (cell C72)."
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell C71."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_General",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "cids:hasIndicator": [
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_C71"
+                },
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_C6"
+                }
+            ],
+            "cids:forTheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#GPQual"
+            },
+            "skos:notation": "GPQual_General",
+            "org:hasIdentifier": "GPQual_General",
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "General"
+            },
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "General"
+            },
+            "org:hasName": "General",
+            "@type": [
+                "skos:Concept",
+                "cids:Outcome"
+            ]
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D67",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "Assists portfolio companies in implementing emission-reduction goals",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Assists portfolio companies in implementing emission-reduction goals"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Assists portfolio companies in implementing emission-reduction goals"
+            },
+            "cids:hasDescription": "Indicate whether the Firm: Assists portfolio companies in implementing emission-reduction goals",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm: Assists portfolio companies in implementing emission-reduction goals"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm: Assists portfolio companies in implementing emission-reduction goals"
+            },
+            "org:hasIdentifier": "GPQual_D67",
+            "skos:notation": "GPQual_D67",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_C63"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer: one of “Yes” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I)."
+            },
+            "dcterms:subject": {
+                "@language": "en",
+                "@value": "Environment"
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D67."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_C63",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "@type": [
+                "cids:Outcome",
+                "skos:Concept"
+            ],
+            "org:hasName": "Climate – Portfolio (Investing & Monitoring)",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Climate – Portfolio (Investing & Monitoring)"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Climate – Portfolio (Investing & Monitoring)"
+            },
+            "org:hasIdentifier": "GPQual_C63",
+            "skos:notation": "GPQual_C63",
+            "cids:forTheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#GPQual"
+            },
+            "cids:hasIndicator": [
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D66"
+                },
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D67"
+                }
+            ],
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell C63."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D66",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "Measures and reports GHG emissions across portfolio companies.",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Measures and reports GHG emissions across portfolio companies."
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Measures and reports GHG emissions across portfolio companies."
+            },
+            "cids:hasDescription": "Indicate whether the Firm: Measures and reports GHG emissions across portfolio companies.",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm: Measures and reports GHG emissions across portfolio companies."
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm: Measures and reports GHG emissions across portfolio companies."
+            },
+            "org:hasIdentifier": "GPQual_D66",
+            "skos:notation": "GPQual_D66",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_C63"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer: one of “Yes - Measures”, “Yes - Measures and Reports” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I)."
+            },
+            "dcterms:subject": {
+                "@language": "en",
+                "@value": "Environment"
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D66."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D61",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "A third party or expert that tracks carbon emissions",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "A third party or expert that tracks carbon emissions"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "A third party or expert that tracks carbon emissions"
+            },
+            "cids:hasDescription": "Indicate whether the Firm has any of the following in place: A third party or expert that tracks carbon emissions",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm has any of the following in place: A third party or expert that tracks carbon emissions"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm has any of the following in place: A third party or expert that tracks carbon emissions"
+            },
+            "org:hasIdentifier": "GPQual_D61",
+            "skos:notation": "GPQual_D61",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_C54"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer: one of “Yes” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I)."
+            },
+            "dcterms:subject": {
+                "@language": "en",
+                "@value": "Environment"
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D61."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_C54",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "@type": [
+                "cids:Outcome",
+                "skos:Concept"
+            ],
+            "org:hasName": "Climate – Internal (Policies & Practices)",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Climate – Internal (Policies & Practices)"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Climate – Internal (Policies & Practices)"
+            },
+            "org:hasIdentifier": "GPQual_C54",
+            "skos:notation": "GPQual_C54",
+            "cids:forTheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#GPQual"
+            },
+            "cids:hasIndicator": [
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D57"
+                },
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D58"
+                },
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D59"
+                },
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D60"
+                },
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D61"
+                }
+            ],
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell C54."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D60",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "Corporate policy or guidelines that promote alternatives to air travel for business purposes?",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Corporate policy or guidelines that promote alternatives to air travel for business purposes?"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Corporate policy or guidelines that promote alternatives to air travel for business purposes?"
+            },
+            "cids:hasDescription": "Indicate whether the Firm has any of the following in place: Corporate policy or guidelines that promote alternatives to air travel for business purposes?",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm has any of the following in place: Corporate policy or guidelines that promote alternatives to air travel for business purposes?"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm has any of the following in place: Corporate policy or guidelines that promote alternatives to air travel for business purposes?"
+            },
+            "org:hasIdentifier": "GPQual_D60",
+            "skos:notation": "GPQual_D60",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_C54"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer: one of “Yes” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I)."
+            },
+            "dcterms:subject": {
+                "@language": "en",
+                "@value": "Environment"
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D60."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D59",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "Commitment or initiative to offset carbon emissions",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Commitment or initiative to offset carbon emissions"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Commitment or initiative to offset carbon emissions"
+            },
+            "cids:hasDescription": "Indicate whether the Firm has any of the following in place: Commitment or initiative to offset carbon emissions",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm has any of the following in place: Commitment or initiative to offset carbon emissions"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm has any of the following in place: Commitment or initiative to offset carbon emissions"
+            },
+            "org:hasIdentifier": "GPQual_D59",
+            "skos:notation": "GPQual_D59",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_C54"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer: one of “Yes” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I)."
+            },
+            "dcterms:subject": {
+                "@language": "en",
+                "@value": "Environment"
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D59."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D58",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "Measurable target and timeline for GHG emissions reduction",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Measurable target and timeline for GHG emissions reduction"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Measurable target and timeline for GHG emissions reduction"
+            },
+            "cids:hasDescription": "Indicate whether the Firm has any of the following in place: Measurable target and timeline for GHG emissions reduction",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm has any of the following in place: Measurable target and timeline for GHG emissions reduction"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm has any of the following in place: Measurable target and timeline for GHG emissions reduction"
+            },
+            "org:hasIdentifier": "GPQual_D58",
+            "skos:notation": "GPQual_D58",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_C54"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer: one of “Yes (Please Specify)” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I)."
+            },
+            "dcterms:subject": {
+                "@language": "en",
+                "@value": "Environment"
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D58."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D57",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "Measures and reports greenhouse gas (GHG) emissions",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Measures and reports greenhouse gas (GHG) emissions"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Measures and reports greenhouse gas (GHG) emissions"
+            },
+            "cids:hasDescription": "Indicate whether the Firm has any of the following in place: Measures and reports greenhouse gas (GHG) emissions",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm has any of the following in place: Measures and reports greenhouse gas (GHG) emissions"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm has any of the following in place: Measures and reports greenhouse gas (GHG) emissions"
+            },
+            "org:hasIdentifier": "GPQual_D57",
+            "skos:notation": "GPQual_D57",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_C54"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer: one of “Yes - Measures”, “Yes - Measures and Reports” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I)."
+            },
+            "dcterms:subject": {
+                "@language": "en",
+                "@value": "Environment"
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D57."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D47",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "Other ESG-related incidents within the last 3 years (e.g., reputational risk, regulatory investigation, ethical breaches, etc.)",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Other ESG-related incidents within the last 3 years (e.g., reputational risk, regulatory investigation, ethical breaches, etc.)"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Other ESG-related incidents within the last 3 years (e.g., reputational risk, regulatory investigation, ethical breaches, etc.)"
+            },
+            "cids:hasDescription": "Indicate whether the Firm has experienced: Other ESG-related incidents within the last 3 years (e.g., reputational risk, regulatory investigation, ethical breaches, etc.)",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm has experienced: Other ESG-related incidents within the last 3 years (e.g., reputational risk, regulatory investigation, ethical breaches, etc.)"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm has experienced: Other ESG-related incidents within the last 3 years (e.g., reputational risk, regulatory investigation, ethical breaches, etc.)"
+            },
+            "org:hasIdentifier": "GPQual_D47",
+            "skos:notation": "GPQual_D47",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_C43"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer: one of “Yes (Please Describe)” (column G) or “No - No Incidents”, “No - Do Not Track” (column H), plus a description (column I)."
+            },
+            "dcterms:subject": {
+                "@language": "en",
+                "@value": "Governance"
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D47."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_C43",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "@type": [
+                "cids:Outcome",
+                "skos:Concept"
+            ],
+            "org:hasName": "ESG – Risk (Historical ESG Incidents)",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "ESG – Risk (Historical ESG Incidents)"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "ESG – Risk (Historical ESG Incidents)"
+            },
+            "org:hasIdentifier": "GPQual_C43",
+            "skos:notation": "GPQual_C43",
+            "cids:forTheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#GPQual"
+            },
+            "cids:hasIndicator": [
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D46"
+                },
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D47"
+                }
+            ],
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell C43."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D46",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "Data related breaches or cybersecurity incidents within the last 3 years",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Data related breaches or cybersecurity incidents within the last 3 years"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Data related breaches or cybersecurity incidents within the last 3 years"
+            },
+            "cids:hasDescription": "Indicate whether the Firm has experienced: Data related breaches or cybersecurity incidents within the last 3 years",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm has experienced: Data related breaches or cybersecurity incidents within the last 3 years"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm has experienced: Data related breaches or cybersecurity incidents within the last 3 years"
+            },
+            "org:hasIdentifier": "GPQual_D46",
+            "skos:notation": "GPQual_D46",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_C43"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer: one of “Yes (Please Describe)” (column G) or “No Incidents”, “No - Do Not Track” (column H), plus a description (column I)."
+            },
+            "dcterms:subject": {
+                "@language": "en",
+                "@value": "Governance"
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D46."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D41",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "Conducts training and/or provides resources on ESG related issues to support portfolio companies",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Conducts training and/or provides resources on ESG related issues to support portfolio companies"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Conducts training and/or provides resources on ESG related issues to support portfolio companies"
+            },
+            "cids:hasDescription": "Indicate whether the Firm: Conducts training and/or provides resources on ESG related issues to support portfolio companies",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm: Conducts training and/or provides resources on ESG related issues to support portfolio companies"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm: Conducts training and/or provides resources on ESG related issues to support portfolio companies"
+            },
+            "org:hasIdentifier": "GPQual_D41",
+            "skos:notation": "GPQual_D41",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_C32"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer: one of “Yes (Please Describe)” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I)."
+            },
+            "dcterms:subject": {
+                "@language": "en",
+                "@value": "Governance"
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D41."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_C32",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "@type": [
+                "cids:Outcome",
+                "skos:Concept"
+            ],
+            "org:hasName": "ESG – Portfolio (Investing & Monitoring)",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "ESG – Portfolio (Investing & Monitoring)"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "ESG – Portfolio (Investing & Monitoring)"
+            },
+            "org:hasIdentifier": "GPQual_C32",
+            "skos:notation": "GPQual_C32",
+            "cids:forTheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#GPQual"
+            },
+            "cids:hasIndicator": [
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D35"
+                },
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D36"
+                },
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D37"
+                },
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D38"
+                },
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D39"
+                },
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D40"
+                },
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D41"
+                }
+            ],
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell C32."
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D40",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "Cybersecurity and data privacy risk management systems are in place and actively monitored",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Cybersecurity and data privacy risk management systems are in place and actively monitored"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Cybersecurity and data privacy risk management systems are in place and actively monitored"
+            },
+            "cids:hasDescription": "Indicate whether the Firm: Cybersecurity and data privacy risk management systems are in place and actively monitored",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm: Cybersecurity and data privacy risk management systems are in place and actively monitored"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm: Cybersecurity and data privacy risk management systems are in place and actively monitored"
+            },
+            "org:hasIdentifier": "GPQual_D40",
+            "skos:notation": "GPQual_D40",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_C32"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer: one of “Yes” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I)."
+            },
+            "dcterms:subject": {
+                "@language": "en",
+                "@value": "Governance"
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D40."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D39",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "Produces an annual portfolio report that includes ESG KPIs and performance against targets",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Produces an annual portfolio report that includes ESG KPIs and performance against targets"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Produces an annual portfolio report that includes ESG KPIs and performance against targets"
+            },
+            "cids:hasDescription": "Indicate whether the Firm: Produces an annual portfolio report that includes ESG KPIs and performance against targets",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm: Produces an annual portfolio report that includes ESG KPIs and performance against targets"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm: Produces an annual portfolio report that includes ESG KPIs and performance against targets"
+            },
+            "org:hasIdentifier": "GPQual_D39",
+            "skos:notation": "GPQual_D39",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_C32"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer: one of “Yes - ESG KPIs”, “Yes - Case Studies”, “Yes - Both” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I)."
+            },
+            "dcterms:subject": {
+                "@language": "en",
+                "@value": "Governance"
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D39."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D38",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "Identifies risks during due diligence, discusses them, and incorporates them into investment committee decision-making",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Identifies risks during due diligence, discusses them, and incorporates them into investment committee decision-making"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Identifies risks during due diligence, discusses them, and incorporates them into investment committee decision-making"
+            },
+            "cids:hasDescription": "Indicate whether the Firm: Identifies risks during due diligence, discusses them, and incorporates them into investment committee decision-making",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm: Identifies risks during due diligence, discusses them, and incorporates them into investment committee decision-making"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm: Identifies risks during due diligence, discusses them, and incorporates them into investment committee decision-making"
+            },
+            "org:hasIdentifier": "GPQual_D38",
+            "skos:notation": "GPQual_D38",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_C32"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer: one of “Yes” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I)."
+            },
+            "dcterms:subject": {
+                "@language": "en",
+                "@value": "Governance"
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D38."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D37",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "Integrates ESG factors into due diligence through negative and/or positive screening (see definitions page for more information)",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Integrates ESG factors into due diligence through negative and/or positive screening (see definitions page for more information)"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Integrates ESG factors into due diligence through negative and/or positive screening (see definitions page for more information)"
+            },
+            "cids:hasDescription": "Indicate whether the Firm: Integrates ESG factors into due diligence through negative and/or positive screening (see definitions page for more information)",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm: Integrates ESG factors into due diligence through negative and/or positive screening (see definitions page for more information)"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm: Integrates ESG factors into due diligence through negative and/or positive screening (see definitions page for more information)"
+            },
+            "org:hasIdentifier": "GPQual_D37",
+            "skos:notation": "GPQual_D37",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_C32"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer: one of “Yes” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I)."
+            },
+            "dcterms:subject": {
+                "@language": "en",
+                "@value": "Social"
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D37."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D36",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "Requests portfolio companies to report ESG-related issues to the board",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Requests portfolio companies to report ESG-related issues to the board"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Requests portfolio companies to report ESG-related issues to the board"
+            },
+            "cids:hasDescription": "Indicate whether the Firm: Requests portfolio companies to report ESG-related issues to the board",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm: Requests portfolio companies to report ESG-related issues to the board"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm: Requests portfolio companies to report ESG-related issues to the board"
+            },
+            "org:hasIdentifier": "GPQual_D36",
+            "skos:notation": "GPQual_D36",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_C32"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer: one of “Yes” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I)."
+            },
+            "dcterms:subject": {
+                "@language": "en",
+                "@value": "Governance"
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D36."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D35",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "Ensures there is board-level oversight of ESG-related issues",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Ensures there is board-level oversight of ESG-related issues"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Ensures there is board-level oversight of ESG-related issues"
+            },
+            "cids:hasDescription": "Indicate whether the Firm: Ensures there is board-level oversight of ESG-related issues",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm: Ensures there is board-level oversight of ESG-related issues"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm: Ensures there is board-level oversight of ESG-related issues"
+            },
+            "org:hasIdentifier": "GPQual_D35",
+            "skos:notation": "GPQual_D35",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_C32"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer: one of “Yes” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I)."
+            },
+            "dcterms:subject": {
+                "@language": "en",
+                "@value": "Governance"
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D35."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D30",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "An employee wellness program (e.g., flexible hours, personal days for mental health, etc.)",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "An employee wellness program (e.g., flexible hours, personal days for mental health, etc.)"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "An employee wellness program (e.g., flexible hours, personal days for mental health, etc.)"
+            },
+            "cids:hasDescription": "Indicate whether the Firm has any of the following in place: An employee wellness program (e.g., flexible hours, personal days for mental health, etc.)",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm has any of the following in place: An employee wellness program (e.g., flexible hours, personal days for mental health, etc.)"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm has any of the following in place: An employee wellness program (e.g., flexible hours, personal days for mental health, etc.)"
+            },
+            "org:hasIdentifier": "GPQual_D30",
+            "skos:notation": "GPQual_D30",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_C17"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer: one of “Yes (Please Describe)” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I)."
+            },
+            "dcterms:subject": {
+                "@language": "en",
+                "@value": "Social"
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D30."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_C17",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell C17."
+            },
+            "cids:hasIndicator": [
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D30"
+                },
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D29"
+                },
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D28"
+                },
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D20"
+                },
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D21"
+                },
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D22"
+                },
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D23"
+                },
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D24"
+                },
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D25"
+                },
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D26"
+                },
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D27"
+                }
+            ],
+            "@type": [
+                "cids:Outcome",
+                "skos:Concept"
+            ],
+            "org:hasName": "ESG – Internal (Policies & Practices)",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "ESG – Internal (Policies & Practices)"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "ESG – Internal (Policies & Practices)"
+            },
+            "org:hasIdentifier": "GPQual_C17",
+            "skos:notation": "GPQual_C17",
+            "cids:forTheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#GPQual"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D29",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "Annual employee engagement survey",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Annual employee engagement survey"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Annual employee engagement survey"
+            },
+            "cids:hasDescription": "Indicate whether the Firm has any of the following in place: Annual employee engagement survey",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm has any of the following in place: Annual employee engagement survey"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm has any of the following in place: Annual employee engagement survey"
+            },
+            "org:hasIdentifier": "GPQual_D29",
+            "skos:notation": "GPQual_D29",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_C17"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer: one of “Yes” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I)."
+            },
+            "dcterms:subject": {
+                "@language": "en",
+                "@value": "Social"
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D29."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D28",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "Whistleblower policy and/or protection",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Whistleblower policy and/or protection"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Whistleblower policy and/or protection"
+            },
+            "cids:hasDescription": "Indicate whether the Firm has any of the following in place: Whistleblower policy and/or protection",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm has any of the following in place: Whistleblower policy and/or protection"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm has any of the following in place: Whistleblower policy and/or protection"
+            },
+            "org:hasIdentifier": "GPQual_D28",
+            "skos:notation": "GPQual_D28",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_C17"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer: one of “Yes - Whistleblowing Policy”, “Yes - Whistleblowing Protection”, “Yes - Both” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I)."
+            },
+            "dcterms:subject": {
+                "@language": "en",
+                "@value": "Social"
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D28."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D27",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "Training for staff on material ESG risks and opportunities",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Training for staff on material ESG risks and opportunities"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Training for staff on material ESG risks and opportunities"
+            },
+            "cids:hasDescription": "Indicate whether the Firm has any of the following in place: Training for staff on material ESG risks and opportunities",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm has any of the following in place: Training for staff on material ESG risks and opportunities"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm has any of the following in place: Training for staff on material ESG risks and opportunities"
+            },
+            "org:hasIdentifier": "GPQual_D27",
+            "skos:notation": "GPQual_D27",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_C17"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer: one of “Yes” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I)."
+            },
+            "dcterms:subject": {
+                "@language": "en",
+                "@value": "Governance"
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D27."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D26",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "Procedures and systems in place to protect against cybersecurity and data privacy risks",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Procedures and systems in place to protect against cybersecurity and data privacy risks"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Procedures and systems in place to protect against cybersecurity and data privacy risks"
+            },
+            "cids:hasDescription": "Indicate whether the Firm has any of the following in place: Procedures and systems in place to protect against cybersecurity and data privacy risks",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm has any of the following in place: Procedures and systems in place to protect against cybersecurity and data privacy risks"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm has any of the following in place: Procedures and systems in place to protect against cybersecurity and data privacy risks"
+            },
+            "org:hasIdentifier": "GPQual_D26",
+            "skos:notation": "GPQual_D26",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_C17"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer: one of “Yes” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I)."
+            },
+            "dcterms:subject": {
+                "@language": "en",
+                "@value": "Governance"
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D26."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D25",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "Exclusion list to identify clear areas of investment restrictions (e.g., gambling, etc.)",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Exclusion list to identify clear areas of investment restrictions (e.g., gambling, etc.)"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Exclusion list to identify clear areas of investment restrictions (e.g., gambling, etc.)"
+            },
+            "cids:hasDescription": "Indicate whether the Firm has any of the following in place: Exclusion list to identify clear areas of investment restrictions (e.g., gambling, etc.)",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm has any of the following in place: Exclusion list to identify clear areas of investment restrictions (e.g., gambling, etc.)"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm has any of the following in place: Exclusion list to identify clear areas of investment restrictions (e.g., gambling, etc.)"
+            },
+            "org:hasIdentifier": "GPQual_D25",
+            "skos:notation": "GPQual_D25",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_C17"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer: one of “Yes” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I)."
+            },
+            "dcterms:subject": {
+                "@language": "en",
+                "@value": "Governance"
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D25."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D24",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "Annual ESG reporting requirement in most recent LPA or side letters",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Annual ESG reporting requirement in most recent LPA or side letters"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Annual ESG reporting requirement in most recent LPA or side letters"
+            },
+            "cids:hasDescription": "Indicate whether the Firm has any of the following in place: Annual ESG reporting requirement in most recent LPA or side letters",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm has any of the following in place: Annual ESG reporting requirement in most recent LPA or side letters"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm has any of the following in place: Annual ESG reporting requirement in most recent LPA or side letters"
+            },
+            "org:hasIdentifier": "GPQual_D24",
+            "skos:notation": "GPQual_D24",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_C17"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer: one of “Yes - LPA”, “Yes - Side Letter”, “Yes - Both” (column G) or “No - Will Develop in Next Fund”, “No - Not Present” (column H), plus a description (column I)."
+            },
+            "dcterms:subject": {
+                "@language": "en",
+                "@value": "Governance"
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D24."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D23",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "Regular coverage of ESG topics at AGMs, LPAC meetings, and in regular communications with investors",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Regular coverage of ESG topics at AGMs, LPAC meetings, and in regular communications with investors"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Regular coverage of ESG topics at AGMs, LPAC meetings, and in regular communications with investors"
+            },
+            "cids:hasDescription": "Indicate whether the Firm has any of the following in place: Regular coverage of ESG topics at AGMs, LPAC meetings, and in regular communications with investors",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm has any of the following in place: Regular coverage of ESG topics at AGMs, LPAC meetings, and in regular communications with investors"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm has any of the following in place: Regular coverage of ESG topics at AGMs, LPAC meetings, and in regular communications with investors"
+            },
+            "org:hasIdentifier": "GPQual_D23",
+            "skos:notation": "GPQual_D23",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_C17"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer: one of “Yes - AGM”, “Yes - AGM & LPAC”, “Yes - Regular Communication”, “Yes - All” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I)."
+            },
+            "dcterms:subject": {
+                "@language": "en",
+                "@value": "Governance"
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D23."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D22",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "ESG objectives incorporated into management's performance reviews and compensation mechanisms",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "ESG objectives incorporated into management's performance reviews and compensation mechanisms"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "ESG objectives incorporated into management's performance reviews and compensation mechanisms"
+            },
+            "cids:hasDescription": "Indicate whether the Firm has any of the following in place: ESG objectives incorporated into management's performance reviews and compensation mechanisms",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm has any of the following in place: ESG objectives incorporated into management's performance reviews and compensation mechanisms"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm has any of the following in place: ESG objectives incorporated into management's performance reviews and compensation mechanisms"
+            },
+            "org:hasIdentifier": "GPQual_D22",
+            "skos:notation": "GPQual_D22",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_C17"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer: one of “Yes” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I)."
+            },
+            "dcterms:subject": {
+                "@language": "en",
+                "@value": "Governance"
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D22."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D21",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "ESG oversight responsibility that lies with key investment decision maker",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "ESG oversight responsibility that lies with key investment decision maker"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "ESG oversight responsibility that lies with key investment decision maker"
+            },
+            "cids:hasDescription": "Indicate whether the Firm has any of the following in place: ESG oversight responsibility that lies with key investment decision maker",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm has any of the following in place: ESG oversight responsibility that lies with key investment decision maker"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm has any of the following in place: ESG oversight responsibility that lies with key investment decision maker"
+            },
+            "org:hasIdentifier": "GPQual_D21",
+            "skos:notation": "GPQual_D21",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_C17"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer: one of “Yes” (column G) or “No - we don't have oversight established” (column H), plus a description (column I)."
+            },
+            "dcterms:subject": {
+                "@language": "en",
+                "@value": "Governance"
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D21."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D20",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "A Sustainability Policy or ESG Policy in place that includes scope, commitments, oversight and management.",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "A Sustainability Policy or ESG Policy in place that includes scope, commitments, oversight and management."
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "A Sustainability Policy or ESG Policy in place that includes scope, commitments, oversight and management."
+            },
+            "cids:hasDescription": "Indicate whether the Firm has any of the following in place: A Sustainability Policy or ESG Policy in place that includes scope, commitments, oversight and management.",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm has any of the following in place: A Sustainability Policy or ESG Policy in place that includes scope, commitments, oversight and management."
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Indicate whether the Firm has any of the following in place: A Sustainability Policy or ESG Policy in place that includes scope, commitments, oversight and management."
+            },
+            "org:hasIdentifier": "GPQual_D20",
+            "skos:notation": "GPQual_D20",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_C17"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer: one of “Yes - all”, “Yes - only the scope of our policy”, “Yes - only the scope and commitments”, “Yes - only the scope and who is responsible” (column G) or “No - Developing”, “No - Have Not Implemented” (column H), plus a description (column I)."
+            },
+            "dcterms:subject": {
+                "@language": "en",
+                "@value": "Governance"
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D20."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D15",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "To what extent has adopting ESG practices had an impact on your firm or portfolio companies?",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "To what extent has adopting ESG practices had an impact on your firm or portfolio companies?"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "To what extent has adopting ESG practices had an impact on your firm or portfolio companies?"
+            },
+            "cids:hasDescription": "To what extent has adopting ESG practices had an impact on your firm or portfolio companies?\n\nPlease use a 1 to 5 scale where 1 means very negative impact, 3 means no impact/neutral impact, and 5 means very positive impact. “Impact” may include financial performance, talent attraction/retention, risk management, decision making and innovation, reporting, reputation, or LP relationships.",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "To what extent has adopting ESG practices had an impact on your firm or portfolio companies?\n\nPlease use a 1 to 5 scale where 1 means very negative impact, 3 means no impact/neutral impact, and 5 means very positive impact. “Impact” may include financial performance, talent attraction/retention, risk management, decision making and innovation, reporting, reputation, or LP relationships."
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "To what extent has adopting ESG practices had an impact on your firm or portfolio companies?\n\nPlease use a 1 to 5 scale where 1 means very negative impact, 3 means no impact/neutral impact, and 5 means very positive impact. “Impact” may include financial performance, talent attraction/retention, risk management, decision making and innovation, reporting, reputation, or LP relationships."
+            },
+            "org:hasIdentifier": "GPQual_D15",
+            "skos:notation": "GPQual_D15",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_C13"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer: a score from 1 to 5 (column G), plus a description (column I)."
+            },
+            "dcterms:subject": {
+                "@language": "en",
+                "@value": "Governance"
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D15."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_C13",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "@type": [
+                "cids:Outcome",
+                "skos:Concept"
+            ],
+            "org:hasName": "Motivation and Perceived Value",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Motivation and Perceived Value"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Motivation and Perceived Value"
+            },
+            "org:hasIdentifier": "GPQual_C13",
+            "skos:notation": "GPQual_C13",
+            "cids:forTheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#GPQual"
+            },
+            "cids:hasIndicator": [
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D14"
+                },
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D15"
+                }
+            ],
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell C13."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_D14",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "What is the primary reason your firm engages in ESG practices?",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "What is the primary reason your firm engages in ESG practices?"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "What is the primary reason your firm engages in ESG practices?"
+            },
+            "cids:hasDescription": "What is the primary reason your firm engages in ESG practices?",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "What is the primary reason your firm engages in ESG practices?"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "What is the primary reason your firm engages in ESG practices?"
+            },
+            "org:hasIdentifier": "GPQual_D14",
+            "skos:notation": "GPQual_D14",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_C13"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer: one of “LP/Investor or other stakeholder expectations”, “Talent attraction and retention”, “Risk management”, “Competitive differentiation”, “Improved decision-making and innovation”, “N/A” (column G), plus a description (column I)."
+            },
+            "dcterms:subject": {
+                "@language": "en",
+                "@value": "Governance"
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell D14."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_C6",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "@type": [
+                "cids:Indicator",
+                "skos:Concept"
+            ],
+            "org:hasName": "Prepared By",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Prepared By"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Prepared By"
+            },
+            "cids:hasDescription": "Prepared By",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Prepared By"
+            },
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Prepared By"
+            },
+            "org:hasIdentifier": "GPQual_C6",
+            "skos:notation": "GPQual_C6",
+            "cids:forOutcome": {
+                "@id": "https://codelist.commonapproach.org/BDCESG#GPQual_General"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Answer: free text (cell E6, placeholder “Name, Title”)."
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative, cell C6."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#Portfolio",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab Portfolio - ESG."
+            },
+            "skos:notation": "Portfolio",
+            "org:hasIdentifier": "Portfolio",
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Portfolio - ESG"
+            },
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Portfolio - ESG"
+            },
+            "org:hasName": "Portfolio - ESG",
+            "@type": [
+                "skos:Concept",
+                "cids:Theme"
+            ]
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#GPQuant",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Quantitative."
+            },
+            "skos:notation": "GPQuant",
+            "org:hasIdentifier": "GPQuant",
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "GP - Quantitative"
+            },
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "GP - Quantitative"
+            },
+            "org:hasName": "GP - Quantitative",
+            "@type": [
+                "skos:Concept",
+                "cids:Theme"
+            ]
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCESG#GPQual",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/BDCESG"
+            },
+            "cids:definedBy": {
+                "@id": "cids:bdc"
+            },
+            "cids:forOrganization": {
+                "@id": "cids:bdc"
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "skos:historyNote": {
+                "@language": "en",
+                "@value": "BDC Capital ESG reporting template 39294, version of 2026-03-05, tab GP - Qualitative."
+            },
+            "skos:notation": "GPQual",
+            "org:hasIdentifier": "GPQual",
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "GP - Qualitative"
+            },
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "GP - Qualitative"
+            },
+            "org:hasName": "GP - Qualitative",
+            "@type": [
+                "skos:Concept",
+                "cids:Theme"
+            ]
+        }
+    ],
+    "@context": {
+        "org": "http://ontology.eil.utoronto.ca/tove/organization#",
+        "owl": "http://www.w3.org/2002/07/owl#",
+        "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+        "xsd": "http://www.w3.org/2001/XMLSchema#",
+        "dcterms": "http://purl.org/dc/terms/",
+        "skos": "http://www.w3.org/2004/02/skos/core#",
+        "voaf": "http://purl.org/vocommons/voaf#",
+        "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+        "cids": "https://ontology.commonapproach.org/cids#",
+        "prov": "http://www.w3.org/ns/prov#",
+        "@vocab": "https://codelist.commonapproach.org/BDCESG#"
+    }
+}
