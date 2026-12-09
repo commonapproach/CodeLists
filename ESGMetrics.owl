@@ -1,0 +1,168 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns="https://codelist.commonapproach.org/ESGMetrics#"
+    xmlns:org="http://ontology.eil.utoronto.ca/tove/organization#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:prov="http://www.w3.org/ns/prov#"
+    xmlns:cids="https://ontology.commonapproach.org/cids#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:voaf="http://purl.org/vocommons/voaf#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:iris53="https://codelist.commonapproach.org/IrisMetric53#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="#OtherESGIncidents">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#ac"/>
+    <skos:note xml:lang="en">Unit in the BDC template (GP - Quantitative, cell E31): # incidents.</skos:note>
+    <skos:scopeNote xml:lang="en">BDC GP guidance (GP - Quantitative, cell I31): Incidents that could have serious reputational implications, and/or serious financial implications for the portfolio. This can include regulatory investigation, ethical breaches, etc. See Definitions for more info.</skos:scopeNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <skos:notation>OtherESGIncidents</skos:notation>
+    <org:hasIdentifier>OtherESGIncidents</org:hasIdentifier>
+    <skos:definition xml:lang="en">An occurrence, condition, or situation arising in the course of work that resulted in exposure to environmental, social or governance risks or issues. Examples include environmental incidents, human rights violations, use of sanctioned vendors, unethical management behaviour, workplace discrimination, health and safety incidents, data security breach etc.</skos:definition>
+    <cids:hasDescription>An occurrence, condition, or situation arising in the course of work that resulted in exposure to environmental, social or governance risks or issues. Examples include environmental incidents, human rights violations, use of sanctioned vendors, unethical management behaviour, workplace discrimination, health and safety incidents, data security breach etc.</cids:hasDescription>
+    <skos:prefLabel xml:lang="en">Number of Other Material ESG Incidents</skos:prefLabel>
+    <org:hasName>Number of Other Material ESG Incidents</org:hasName>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Code"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#EngagementRespondents">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Code"/>
+    <org:hasName>Employees Responding to Employee Engagement Survey</org:hasName>
+    <skos:prefLabel xml:lang="en">Employees Responding to Employee Engagement Survey</skos:prefLabel>
+    <cids:hasDescription>Number of employees that responded to an annual employee engagement survey.</cids:hasDescription>
+    <skos:definition xml:lang="en">Number of employees that responded to an annual employee engagement survey.</skos:definition>
+    <org:hasIdentifier>EngagementRespondents</org:hasIdentifier>
+    <skos:notation>EngagementRespondents</skos:notation>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <skos:scopeNote xml:lang="en">BDC definition of Employee Engagement Survey (Definitions, cell C18): An employee feedback survey can include, but is not limited to, questions related to company culture, company values, employee job satisfaction, employee engagement, and training.</skos:scopeNote>
+    <skos:note xml:lang="en">Unit in the BDC template (GP - Quantitative, cell E27): # employees.</skos:note>
+    <skos:note xml:lang="en">EDCI equivalent: “% employees responding to survey” in the EDCI Metrics Reporting Guidance, 2027 reporting year. Listed as non-core; EDCI reports a percentage of employees, BDC a number.</skos:note>
+    <rdfs:seeAlso rdf:resource="https://www.quantumworkplace.com/future-of-work/employee-engagement-survey"/>
+    <rdfs:seeAlso rdf:resource="https://www.esgdc.org/metrics/"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#ac"/>
+    <cids:hasSpecification rdf:resource=""/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#CarbonOffsets">
+    <skos:inScheme rdf:resource=""/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Code"/>
+    <org:hasName>Carbon Offsets</org:hasName>
+    <skos:prefLabel xml:lang="en">Carbon Offsets</skos:prefLabel>
+    <cids:hasDescription>Carbon offset broadly refers to a reduction in GHG emissions that is used to compensate for emissions that occur elsewhere.</cids:hasDescription>
+    <skos:definition xml:lang="en">Carbon offset broadly refers to a reduction in GHG emissions that is used to compensate for emissions that occur elsewhere.</skos:definition>
+    <org:hasIdentifier>CarbonOffsets</org:hasIdentifier>
+    <skos:notation>CarbonOffsets</skos:notation>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <skos:scopeNote xml:lang="en">BDC definition of Carbon Credit (Definitions, cell C5): A carbon credit is a tradable permit or certificate that provides the holder the right to emit one metric ton of carbon dioxide (CO₂) or an equivalent amount of another greenhouse gas (GHG). The primary purpose of carbon credits is to incentivize the reduction of GHG emissions by creating a market for carbon allowances.Organizations can earn carbon credits by implementing projects that reduce, avoid, or sequester GHG emissions.</skos:scopeNote>
+    <skos:note xml:lang="en">Unit in the BDC template (GP - Quantitative, cell E23): mtCO2e.</skos:note>
+    <rdfs:seeAlso rdf:resource="https://www.offsetguide.org/"/>
+    <skos:exactMatch rdf:resource="IrisMetric53#OI6774"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#ac"/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#CyberIncidents">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#ac"/>
+    <rdfs:seeAlso rdf:resource="https://cyber.gc.ca/en"/>
+    <skos:note xml:lang="en">Unit in the BDC template (GP - Quantitative, cell E30): # incidents.</skos:note>
+    <skos:scopeNote xml:lang="en">BDC GP guidance (GP - Quantitative, cell I30): Any unauthorized attempt, whether successful or not, to gain access to, modify, destroy, delete, or render unavailable any computer network or system resource.</skos:scopeNote>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <skos:notation>CyberIncidents</skos:notation>
+    <org:hasIdentifier>CyberIncidents</org:hasIdentifier>
+    <skos:definition xml:lang="en">A data breach is a security incident in which malicious insiders or external attackers gain unauthorized access to confidential data or sensitive information such as medical records, financial information or personally identifiable information.</skos:definition>
+    <cids:hasDescription>A data breach is a security incident in which malicious insiders or external attackers gain unauthorized access to confidential data or sensitive information such as medical records, financial information or personally identifiable information.</cids:hasDescription>
+    <skos:prefLabel xml:lang="en">Number of Material Data Breaches and/or Cybersecurity Incidents</skos:prefLabel>
+    <org:hasName>Number of Material Data Breaches and/or Cybersecurity Incidents</org:hasName>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Code"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="">
+    <rdfs:comment xml:lang="en">Common Approach serialises and versions this list but does not write the definitions. Labels, definitions (skos:definition), guidance (skos:scopeNote), units and resource links are from the “Definitions” and “GP - Quantitative” tabs of the Business Development Bank of Canada (BDC) workbook 39294-bdc-capital-esg-reporting-template.xlsx (workbook last modified 2026-03-05), downloaded 2026-12-09 (sha256 5e297ff28b65dc3cefaee2cd883f772208762d99a1e1747e8f4bc7f62fde7e7b). The BDC guidance is worded for the general partner (GP); the codes also apply to portfolio companies. EDCI equivalents are from the ESG Data Convergence Initiative (EDCI) Metrics Reporting Guidance for the 2027 reporting year.</rdfs:comment>
+    <rdfs:seeAlso rdf:resource="https://www.esgdc.org/metrics/"/>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <dcterms:source rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <dcterms:description xml:lang="en">A codelist vocabulary of environmental, social and governance (ESG) metrics not covered by IRIS+, for use as the code of an Indicator. Scope 1 and Scope 2 emissions are not included: use IRIS+ OI4112 and OI9604.</dcterms:description>
+    <dcterms:title xml:lang="en">ESG Metrics</dcterms:title>
+    <skos:prefLabel xml:lang="en">ESG Metrics</skos:prefLabel>
+    <owl:versionInfo>1.0</owl:versionInfo>
+    <dcterms:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-09</dcterms:date>
+    <dcterms:creator rdf:resource="https://ontology.commonapproach.org/cids#ac"/>
+    <owl:imports rdf:resource="https://ontology.commonapproach.org/cids"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdf:type rdf:resource="http://purl.org/vocommons/voaf#Vocabulary"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#EnergyConsumed">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Code"/>
+    <org:hasName>Total Energy Consumption</org:hasName>
+    <skos:prefLabel xml:lang="en">Total Energy Consumption</skos:prefLabel>
+    <cids:hasDescription>The use of energy by an organization, including electricity, steam, heat, and cooling that is purchased and consumed.</cids:hasDescription>
+    <skos:definition xml:lang="en">The use of energy by an organization, including electricity, steam, heat, and cooling that is purchased and consumed.</skos:definition>
+    <org:hasIdentifier>EnergyConsumed</org:hasIdentifier>
+    <skos:notation>EnergyConsumed</skos:notation>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <skos:scopeNote xml:lang="en">BDC GP guidance (GP - Quantitative, cell I16): Energy consumed at an office (excludes remote activity). Includes direct fuel usage, purchased electricity, heating, cooling, etc.</skos:scopeNote>
+    <skos:note xml:lang="en">Unit in the BDC template (GP - Quantitative, cell E16): kWh.</skos:note>
+    <skos:note xml:lang="en">BDC cites SASB CG-EC-130a.1.(1).</skos:note>
+    <skos:note xml:lang="en">EDCI equivalent: “Total energy consumption in kWh” in the EDCI Metrics Reporting Guidance, 2027 reporting year.</skos:note>
+    <rdfs:seeAlso rdf:resource="https://www.esgdc.org/metrics/"/>
+    <skos:closeMatch rdf:resource="IrisMetric53#OI8825"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#ac"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#Scope3">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Code"/>
+    <org:hasName>Scope 3 Emissions</org:hasName>
+    <skos:prefLabel xml:lang="en">Scope 3 Emissions</skos:prefLabel>
+    <cids:hasDescription>Scope 3 emissions refer to greenhouse gas emissions that occur indirectly from the activities of an organisation but are a consequence of its operations. Scope 3 emissions include all emissions from sources not owned or directly controlled by the organisation, such as those from purchased goods and services, transportation, and waste disposal.</cids:hasDescription>
+    <skos:definition xml:lang="en">Scope 3 emissions refer to greenhouse gas emissions that occur indirectly from the activities of an organisation but are a consequence of its operations. Scope 3 emissions include all emissions from sources not owned or directly controlled by the organisation, such as those from purchased goods and services, transportation, and waste disposal.</skos:definition>
+    <org:hasIdentifier>Scope3</org:hasIdentifier>
+    <skos:notation>Scope3</skos:notation>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <skos:scopeNote xml:lang="en">BDC GP guidance (GP - Quantitative, cell I22): All other indirect emissions accounted for.</skos:scopeNote>
+    <skos:note xml:lang="en">Unit in the BDC template (GP - Quantitative, cell E22): mtCO2e.</skos:note>
+    <skos:note xml:lang="en">EDCI equivalent: “Scope 3 Emissions” in the EDCI Metrics Reporting Guidance, 2027 reporting year. Listed as non-core.</skos:note>
+    <rdfs:seeAlso rdf:resource="https://ghgprotocol.org/scope-3-technical-calculation-guidance"/>
+    <rdfs:seeAlso rdf:resource="https://www.esgdc.org/metrics/"/>
+    <skos:broadMatch rdf:resource="IrisMetric53#OI1479"/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#ac"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#RenewableEnergyConsumed">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#ac"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Code"/>
+    <org:hasName>Renewable Energy Consumption</org:hasName>
+    <skos:prefLabel xml:lang="en">Renewable Energy Consumption</skos:prefLabel>
+    <cids:hasDescription>Refers to the use of energy derived from renewable sources such as solar, wind, geothermal, and hydropower. These sources are naturally replenished and have minimal greenhouse gas (GHG) emissions at the point of electricity generation. Accounting should follow best practices outlined in RE100 and GHG Protocol Scope 2 Guidance.</cids:hasDescription>
+    <skos:definition xml:lang="en">Refers to the use of energy derived from renewable sources such as solar, wind, geothermal, and hydropower. These sources are naturally replenished and have minimal greenhouse gas (GHG) emissions at the point of electricity generation. Accounting should follow best practices outlined in RE100 and GHG Protocol Scope 2 Guidance.</skos:definition>
+    <org:hasIdentifier>RenewableEnergyConsumed</org:hasIdentifier>
+    <skos:notation>RenewableEnergyConsumed</skos:notation>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"/>
+    <skos:scopeNote xml:lang="en">BDC GP guidance (GP - Quantitative, cell I17): Renewable energy consumed by GP at an office (excludes remote activity). Includes geothermal, solar, wind, sustainably sourced biomass (including biogas), hydropower and ocean resources.</skos:scopeNote>
+    <skos:note xml:lang="en">Unit in the BDC template (GP - Quantitative, cell E17): kWh.</skos:note>
+    <skos:note xml:lang="en">EDCI equivalent: “Renewable energy consumption in kWh” in the EDCI Metrics Reporting Guidance, 2027 reporting year.</skos:note>
+    <rdfs:seeAlso rdf:resource="https://ghgprotocol.org/scope_2_guidance"/>
+    <rdfs:seeAlso rdf:resource="https://www.esgdc.org/metrics/"/>
+    <skos:narrowMatch rdf:resource="IrisMetric53#OI3324"/>
+    <skos:narrowMatch rdf:resource="IrisMetric53#OI2496"/>
+  </rdf:Description>
+</rdf:RDF>

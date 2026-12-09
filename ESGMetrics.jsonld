@@ -1,0 +1,434 @@
+{
+    "@graph": [
+        {
+            "@id": "https://codelist.commonapproach.org/ESGMetrics#OtherESGIncidents",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/ESGMetrics"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/ESGMetrics"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/ESGMetrics"
+            },
+            "cids:definedBy": {
+                "@id": "cids:ac"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Unit in the BDC template (GP - Quantitative, cell E31): # incidents."
+            },
+            "skos:scopeNote": {
+                "@language": "en",
+                "@value": "BDC GP guidance (GP - Quantitative, cell I31): Incidents that could have serious reputational implications, and/or serious financial implications for the portfolio. This can include regulatory investigation, ethical breaches, etc. See Definitions for more info."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "skos:notation": "OtherESGIncidents",
+            "org:hasIdentifier": "OtherESGIncidents",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "An occurrence, condition, or situation arising in the course of work that resulted in exposure to environmental, social or governance risks or issues. Examples include environmental incidents, human rights violations, use of sanctioned vendors, unethical management behaviour, workplace discrimination, health and safety incidents, data security breach etc."
+            },
+            "cids:hasDescription": "An occurrence, condition, or situation arising in the course of work that resulted in exposure to environmental, social or governance risks or issues. Examples include environmental incidents, human rights violations, use of sanctioned vendors, unethical management behaviour, workplace discrimination, health and safety incidents, data security breach etc.",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Number of Other Material ESG Incidents"
+            },
+            "org:hasName": "Number of Other Material ESG Incidents",
+            "@type": [
+                "cids:Code",
+                "skos:Concept"
+            ]
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/ESGMetrics",
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Common Approach serialises and versions this list but does not write the definitions. Labels, definitions (skos:definition), guidance (skos:scopeNote), units and resource links are from the “Definitions” and “GP - Quantitative” tabs of the Business Development Bank of Canada (BDC) workbook 39294-bdc-capital-esg-reporting-template.xlsx (workbook last modified 2026-03-05), downloaded 2026-12-09 (sha256 5e297ff28b65dc3cefaee2cd883f772208762d99a1e1747e8f4bc7f62fde7e7b). The BDC guidance is worded for the general partner (GP); the codes also apply to portfolio companies. EDCI equivalents are from the ESG Data Convergence Initiative (EDCI) Metrics Reporting Guidance for the 2027 reporting year."
+            },
+            "rdfs:seeAlso": {
+                "@id": "https://www.esgdc.org/metrics/"
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "dcterms:source": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "dcterms:description": {
+                "@language": "en",
+                "@value": "A codelist vocabulary of environmental, social and governance (ESG) metrics not covered by IRIS+, for use as the code of an Indicator. Scope 1 and Scope 2 emissions are not included: use IRIS+ OI4112 and OI9604."
+            },
+            "dcterms:title": {
+                "@language": "en",
+                "@value": "ESG Metrics"
+            },
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "ESG Metrics"
+            },
+            "owl:versionInfo": "1.0",
+            "dcterms:date": {
+                "@value": "2026-12-09",
+                "@type": "xsd:date"
+            },
+            "dcterms:creator": {
+                "@id": "cids:ac"
+            },
+            "owl:imports": {
+                "@id": "https://ontology.commonapproach.org/cids"
+            },
+            "@type": [
+                "skos:ConceptScheme",
+                "owl:Ontology",
+                "voaf:Vocabulary"
+            ]
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/ESGMetrics#CyberIncidents",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/ESGMetrics"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/ESGMetrics"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/ESGMetrics"
+            },
+            "cids:definedBy": {
+                "@id": "cids:ac"
+            },
+            "rdfs:seeAlso": {
+                "@id": "https://cyber.gc.ca/en"
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Unit in the BDC template (GP - Quantitative, cell E30): # incidents."
+            },
+            "skos:scopeNote": {
+                "@language": "en",
+                "@value": "BDC GP guidance (GP - Quantitative, cell I30): Any unauthorized attempt, whether successful or not, to gain access to, modify, destroy, delete, or render unavailable any computer network or system resource."
+            },
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "skos:notation": "CyberIncidents",
+            "org:hasIdentifier": "CyberIncidents",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "A data breach is a security incident in which malicious insiders or external attackers gain unauthorized access to confidential data or sensitive information such as medical records, financial information or personally identifiable information."
+            },
+            "cids:hasDescription": "A data breach is a security incident in which malicious insiders or external attackers gain unauthorized access to confidential data or sensitive information such as medical records, financial information or personally identifiable information.",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Number of Material Data Breaches and/or Cybersecurity Incidents"
+            },
+            "org:hasName": "Number of Material Data Breaches and/or Cybersecurity Incidents",
+            "@type": [
+                "cids:Code",
+                "skos:Concept"
+            ]
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/ESGMetrics#EngagementRespondents",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/ESGMetrics"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/ESGMetrics"
+            },
+            "@type": [
+                "skos:Concept",
+                "cids:Code"
+            ],
+            "org:hasName": "Employees Responding to Employee Engagement Survey",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Employees Responding to Employee Engagement Survey"
+            },
+            "cids:hasDescription": "Number of employees that responded to an annual employee engagement survey.",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Number of employees that responded to an annual employee engagement survey."
+            },
+            "org:hasIdentifier": "EngagementRespondents",
+            "skos:notation": "EngagementRespondents",
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "skos:scopeNote": {
+                "@language": "en",
+                "@value": "BDC definition of Employee Engagement Survey (Definitions, cell C18): An employee feedback survey can include, but is not limited to, questions related to company culture, company values, employee job satisfaction, employee engagement, and training."
+            },
+            "skos:note": [
+                {
+                    "@language": "en",
+                    "@value": "Unit in the BDC template (GP - Quantitative, cell E27): # employees."
+                },
+                {
+                    "@language": "en",
+                    "@value": "EDCI equivalent: “% employees responding to survey” in the EDCI Metrics Reporting Guidance, 2027 reporting year. Listed as non-core; EDCI reports a percentage of employees, BDC a number."
+                }
+            ],
+            "rdfs:seeAlso": [
+                {
+                    "@id": "https://www.quantumworkplace.com/future-of-work/employee-engagement-survey"
+                },
+                {
+                    "@id": "https://www.esgdc.org/metrics/"
+                }
+            ],
+            "cids:definedBy": {
+                "@id": "cids:ac"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/ESGMetrics"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/ESGMetrics#RenewableEnergyConsumed",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/ESGMetrics"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/ESGMetrics"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/ESGMetrics"
+            },
+            "cids:definedBy": {
+                "@id": "cids:ac"
+            },
+            "@type": [
+                "skos:Concept",
+                "cids:Code"
+            ],
+            "org:hasName": "Renewable Energy Consumption",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Renewable Energy Consumption"
+            },
+            "cids:hasDescription": "Refers to the use of energy derived from renewable sources such as solar, wind, geothermal, and hydropower. These sources are naturally replenished and have minimal greenhouse gas (GHG) emissions at the point of electricity generation. Accounting should follow best practices outlined in RE100 and GHG Protocol Scope 2 Guidance.",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Refers to the use of energy derived from renewable sources such as solar, wind, geothermal, and hydropower. These sources are naturally replenished and have minimal greenhouse gas (GHG) emissions at the point of electricity generation. Accounting should follow best practices outlined in RE100 and GHG Protocol Scope 2 Guidance."
+            },
+            "org:hasIdentifier": "RenewableEnergyConsumed",
+            "skos:notation": "RenewableEnergyConsumed",
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "skos:scopeNote": {
+                "@language": "en",
+                "@value": "BDC GP guidance (GP - Quantitative, cell I17): Renewable energy consumed by GP at an office (excludes remote activity). Includes geothermal, solar, wind, sustainably sourced biomass (including biogas), hydropower and ocean resources."
+            },
+            "skos:note": [
+                {
+                    "@language": "en",
+                    "@value": "Unit in the BDC template (GP - Quantitative, cell E17): kWh."
+                },
+                {
+                    "@language": "en",
+                    "@value": "EDCI equivalent: “Renewable energy consumption in kWh” in the EDCI Metrics Reporting Guidance, 2027 reporting year."
+                }
+            ],
+            "rdfs:seeAlso": [
+                {
+                    "@id": "https://ghgprotocol.org/scope_2_guidance"
+                },
+                {
+                    "@id": "https://www.esgdc.org/metrics/"
+                }
+            ],
+            "skos:narrowMatch": [
+                {
+                    "@id": "iris53:OI3324"
+                },
+                {
+                    "@id": "iris53:OI2496"
+                }
+            ]
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/ESGMetrics#EnergyConsumed",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/ESGMetrics"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/ESGMetrics"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/ESGMetrics"
+            },
+            "@type": [
+                "skos:Concept",
+                "cids:Code"
+            ],
+            "org:hasName": "Total Energy Consumption",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Total Energy Consumption"
+            },
+            "cids:hasDescription": "The use of energy by an organization, including electricity, steam, heat, and cooling that is purchased and consumed.",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "The use of energy by an organization, including electricity, steam, heat, and cooling that is purchased and consumed."
+            },
+            "org:hasIdentifier": "EnergyConsumed",
+            "skos:notation": "EnergyConsumed",
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "skos:scopeNote": {
+                "@language": "en",
+                "@value": "BDC GP guidance (GP - Quantitative, cell I16): Energy consumed at an office (excludes remote activity). Includes direct fuel usage, purchased electricity, heating, cooling, etc."
+            },
+            "skos:note": [
+                {
+                    "@language": "en",
+                    "@value": "Unit in the BDC template (GP - Quantitative, cell E16): kWh."
+                },
+                {
+                    "@language": "en",
+                    "@value": "BDC cites SASB CG-EC-130a.1.(1)."
+                },
+                {
+                    "@language": "en",
+                    "@value": "EDCI equivalent: “Total energy consumption in kWh” in the EDCI Metrics Reporting Guidance, 2027 reporting year."
+                }
+            ],
+            "rdfs:seeAlso": {
+                "@id": "https://www.esgdc.org/metrics/"
+            },
+            "skos:closeMatch": {
+                "@id": "iris53:OI8825"
+            },
+            "cids:definedBy": {
+                "@id": "cids:ac"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/ESGMetrics#CarbonOffsets",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/ESGMetrics"
+            },
+            "@type": [
+                "skos:Concept",
+                "cids:Code"
+            ],
+            "org:hasName": "Carbon Offsets",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Carbon Offsets"
+            },
+            "cids:hasDescription": "Carbon offset broadly refers to a reduction in GHG emissions that is used to compensate for emissions that occur elsewhere.",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Carbon offset broadly refers to a reduction in GHG emissions that is used to compensate for emissions that occur elsewhere."
+            },
+            "org:hasIdentifier": "CarbonOffsets",
+            "skos:notation": "CarbonOffsets",
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "skos:scopeNote": {
+                "@language": "en",
+                "@value": "BDC definition of Carbon Credit (Definitions, cell C5): A carbon credit is a tradable permit or certificate that provides the holder the right to emit one metric ton of carbon dioxide (CO₂) or an equivalent amount of another greenhouse gas (GHG). The primary purpose of carbon credits is to incentivize the reduction of GHG emissions by creating a market for carbon allowances.Organizations can earn carbon credits by implementing projects that reduce, avoid, or sequester GHG emissions."
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Unit in the BDC template (GP - Quantitative, cell E23): mtCO2e."
+            },
+            "rdfs:seeAlso": {
+                "@id": "https://www.offsetguide.org/"
+            },
+            "skos:exactMatch": {
+                "@id": "iris53:OI6774"
+            },
+            "cids:definedBy": {
+                "@id": "cids:ac"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/ESGMetrics"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/ESGMetrics"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/ESGMetrics#Scope3",
+            "skos:inScheme": {
+                "@id": "https://codelist.commonapproach.org/ESGMetrics"
+            },
+            "rdfs:isDefinedBy": {
+                "@id": "https://codelist.commonapproach.org/ESGMetrics"
+            },
+            "cids:hasSpecification": {
+                "@id": "https://codelist.commonapproach.org/ESGMetrics"
+            },
+            "@type": [
+                "skos:Concept",
+                "cids:Code"
+            ],
+            "org:hasName": "Scope 3 Emissions",
+            "skos:prefLabel": {
+                "@language": "en",
+                "@value": "Scope 3 Emissions"
+            },
+            "cids:hasDescription": "Scope 3 emissions refer to greenhouse gas emissions that occur indirectly from the activities of an organisation but are a consequence of its operations. Scope 3 emissions include all emissions from sources not owned or directly controlled by the organisation, such as those from purchased goods and services, transportation, and waste disposal.",
+            "skos:definition": {
+                "@language": "en",
+                "@value": "Scope 3 emissions refer to greenhouse gas emissions that occur indirectly from the activities of an organisation but are a consequence of its operations. Scope 3 emissions include all emissions from sources not owned or directly controlled by the organisation, such as those from purchased goods and services, transportation, and waste disposal."
+            },
+            "org:hasIdentifier": "Scope3",
+            "skos:notation": "Scope3",
+            "prov:hadPrimarySource": {
+                "@id": "https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx"
+            },
+            "skos:scopeNote": {
+                "@language": "en",
+                "@value": "BDC GP guidance (GP - Quantitative, cell I22): All other indirect emissions accounted for."
+            },
+            "skos:note": [
+                {
+                    "@language": "en",
+                    "@value": "Unit in the BDC template (GP - Quantitative, cell E22): mtCO2e."
+                },
+                {
+                    "@language": "en",
+                    "@value": "EDCI equivalent: “Scope 3 Emissions” in the EDCI Metrics Reporting Guidance, 2027 reporting year. Listed as non-core."
+                }
+            ],
+            "rdfs:seeAlso": [
+                {
+                    "@id": "https://ghgprotocol.org/scope-3-technical-calculation-guidance"
+                },
+                {
+                    "@id": "https://www.esgdc.org/metrics/"
+                }
+            ],
+            "skos:broadMatch": {
+                "@id": "iris53:OI1479"
+            },
+            "cids:definedBy": {
+                "@id": "cids:ac"
+            }
+        }
+    ],
+    "@context": {
+        "owl": "http://www.w3.org/2002/07/owl#",
+        "org": "http://ontology.eil.utoronto.ca/tove/organization#",
+        "iris53": "https://codelist.commonapproach.org/IrisMetric53#",
+        "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+        "xsd": "http://www.w3.org/2001/XMLSchema#",
+        "skos": "http://www.w3.org/2004/02/skos/core#",
+        "voaf": "http://purl.org/vocommons/voaf#",
+        "dcterms": "http://purl.org/dc/terms/",
+        "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+        "cids": "https://ontology.commonapproach.org/cids#",
+        "prov": "http://www.w3.org/ns/prov#",
+        "@vocab": "https://codelist.commonapproach.org/ESGMetrics#"
+    }
+}

@@ -92,6 +92,7 @@ $codelists = [
   'CanadianCorporateRegistries' => 'A list of Canadian corporate registries.',
   'EquityDeservingGroupsESDC' => 'A list of Equity Deserving Groups defined by Employment and Social Development Canada (ESDC) for use by Canada\'s Social Finance Fund.',
   'ESDCSector' => 'A list of sectors based on the IRIS+ Thematic Taxonomy adopted by Employment and Social Development Canada (ESDC) for use by Canada\'s Social Finance Fund.',
+  'ESGMetrics' => 'A list of environmental, social and governance (ESG) metrics not covered by IRIS+, sourced from the Business Development Bank of Canada (BDC) ESG reporting template.',
   'FundingState' => 'A list of funding states (<a href="FundingStateExample.ttl">Example</a>) for use by Canada\'s Social Finance Fund.',
   'ICNPOsector' => 'A list of sectors defined by the International Classification of Nonprofit Organizations.',
   'IRISImpactCategory' => 'A list of the Global Impact Investment Network (GIIN) IRIS+ Impact Categories.',

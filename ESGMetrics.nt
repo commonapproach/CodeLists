@@ -1,0 +1,138 @@
+<https://codelist.commonapproach.org/ESGMetrics> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/vocommons/voaf#Vocabulary> .
+<https://codelist.commonapproach.org/ESGMetrics> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
+<https://codelist.commonapproach.org/ESGMetrics> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<https://codelist.commonapproach.org/ESGMetrics> <http://www.w3.org/2002/07/owl#imports> <https://ontology.commonapproach.org/cids> .
+<https://codelist.commonapproach.org/ESGMetrics> <http://purl.org/dc/terms/creator> <https://ontology.commonapproach.org/cids#ac> .
+<https://codelist.commonapproach.org/ESGMetrics> <http://purl.org/dc/terms/date> "2026-12-09"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://codelist.commonapproach.org/ESGMetrics> <http://www.w3.org/2002/07/owl#versionInfo> "1.0" .
+<https://codelist.commonapproach.org/ESGMetrics> <http://www.w3.org/2004/02/skos/core#prefLabel> "ESG Metrics"@en .
+<https://codelist.commonapproach.org/ESGMetrics> <http://purl.org/dc/terms/title> "ESG Metrics"@en .
+<https://codelist.commonapproach.org/ESGMetrics> <http://purl.org/dc/terms/description> "A codelist vocabulary of environmental, social and governance (ESG) metrics not covered by IRIS+, for use as the code of an Indicator. Scope 1 and Scope 2 emissions are not included: use IRIS+ OI4112 and OI9604."@en .
+<https://codelist.commonapproach.org/ESGMetrics> <http://purl.org/dc/terms/source> <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/ESGMetrics> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/ESGMetrics> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://www.esgdc.org/metrics/> .
+<https://codelist.commonapproach.org/ESGMetrics> <http://www.w3.org/2000/01/rdf-schema#comment> "Common Approach serialises and versions this list but does not write the definitions. Labels, definitions (skos:definition), guidance (skos:scopeNote), units and resource links are from the “Definitions” and “GP - Quantitative” tabs of the Business Development Bank of Canada (BDC) workbook 39294-bdc-capital-esg-reporting-template.xlsx (workbook last modified 2026-03-05), downloaded 2026-12-09 (sha256 5e297ff28b65dc3cefaee2cd883f772208762d99a1e1747e8f4bc7f62fde7e7b). The BDC guidance is worded for the general partner (GP); the codes also apply to portfolio companies. EDCI equivalents are from the ESG Data Convergence Initiative (EDCI) Metrics Reporting Guidance for the 2027 reporting year."@en .
+<https://codelist.commonapproach.org/ESGMetrics#Scope3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/ESGMetrics#Scope3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Code> .
+<https://codelist.commonapproach.org/ESGMetrics#Scope3> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Scope 3 Emissions" .
+<https://codelist.commonapproach.org/ESGMetrics#Scope3> <http://www.w3.org/2004/02/skos/core#prefLabel> "Scope 3 Emissions"@en .
+<https://codelist.commonapproach.org/ESGMetrics#Scope3> <https://ontology.commonapproach.org/cids#hasDescription> "Scope 3 emissions refer to greenhouse gas emissions that occur indirectly from the activities of an organisation but are a consequence of its operations. Scope 3 emissions include all emissions from sources not owned or directly controlled by the organisation, such as those from purchased goods and services, transportation, and waste disposal." .
+<https://codelist.commonapproach.org/ESGMetrics#Scope3> <http://www.w3.org/2004/02/skos/core#definition> "Scope 3 emissions refer to greenhouse gas emissions that occur indirectly from the activities of an organisation but are a consequence of its operations. Scope 3 emissions include all emissions from sources not owned or directly controlled by the organisation, such as those from purchased goods and services, transportation, and waste disposal."@en .
+<https://codelist.commonapproach.org/ESGMetrics#Scope3> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "Scope3" .
+<https://codelist.commonapproach.org/ESGMetrics#Scope3> <http://www.w3.org/2004/02/skos/core#notation> "Scope3" .
+<https://codelist.commonapproach.org/ESGMetrics#Scope3> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/ESGMetrics#Scope3> <http://www.w3.org/2004/02/skos/core#scopeNote> "BDC GP guidance (GP - Quantitative, cell I22): All other indirect emissions accounted for."@en .
+<https://codelist.commonapproach.org/ESGMetrics#Scope3> <http://www.w3.org/2004/02/skos/core#note> "Unit in the BDC template (GP - Quantitative, cell E22): mtCO2e."@en .
+<https://codelist.commonapproach.org/ESGMetrics#Scope3> <http://www.w3.org/2004/02/skos/core#note> "EDCI equivalent: “Scope 3 Emissions” in the EDCI Metrics Reporting Guidance, 2027 reporting year. Listed as non-core."@en .
+<https://codelist.commonapproach.org/ESGMetrics#Scope3> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://ghgprotocol.org/scope-3-technical-calculation-guidance> .
+<https://codelist.commonapproach.org/ESGMetrics#Scope3> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://www.esgdc.org/metrics/> .
+<https://codelist.commonapproach.org/ESGMetrics#Scope3> <http://www.w3.org/2004/02/skos/core#broadMatch> <https://codelist.commonapproach.org/IrisMetric53#OI1479> .
+<https://codelist.commonapproach.org/ESGMetrics#Scope3> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#ac> .
+<https://codelist.commonapproach.org/ESGMetrics#Scope3> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/ESGMetrics> .
+<https://codelist.commonapproach.org/ESGMetrics#Scope3> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/ESGMetrics> .
+<https://codelist.commonapproach.org/ESGMetrics#Scope3> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/ESGMetrics> .
+<https://codelist.commonapproach.org/ESGMetrics#CarbonOffsets> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/ESGMetrics#CarbonOffsets> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Code> .
+<https://codelist.commonapproach.org/ESGMetrics#CarbonOffsets> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Carbon Offsets" .
+<https://codelist.commonapproach.org/ESGMetrics#CarbonOffsets> <http://www.w3.org/2004/02/skos/core#prefLabel> "Carbon Offsets"@en .
+<https://codelist.commonapproach.org/ESGMetrics#CarbonOffsets> <https://ontology.commonapproach.org/cids#hasDescription> "Carbon offset broadly refers to a reduction in GHG emissions that is used to compensate for emissions that occur elsewhere." .
+<https://codelist.commonapproach.org/ESGMetrics#CarbonOffsets> <http://www.w3.org/2004/02/skos/core#definition> "Carbon offset broadly refers to a reduction in GHG emissions that is used to compensate for emissions that occur elsewhere."@en .
+<https://codelist.commonapproach.org/ESGMetrics#CarbonOffsets> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "CarbonOffsets" .
+<https://codelist.commonapproach.org/ESGMetrics#CarbonOffsets> <http://www.w3.org/2004/02/skos/core#notation> "CarbonOffsets" .
+<https://codelist.commonapproach.org/ESGMetrics#CarbonOffsets> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/ESGMetrics#CarbonOffsets> <http://www.w3.org/2004/02/skos/core#scopeNote> "BDC definition of Carbon Credit (Definitions, cell C5): A carbon credit is a tradable permit or certificate that provides the holder the right to emit one metric ton of carbon dioxide (CO₂) or an equivalent amount of another greenhouse gas (GHG). The primary purpose of carbon credits is to incentivize the reduction of GHG emissions by creating a market for carbon allowances.Organizations can earn carbon credits by implementing projects that reduce, avoid, or sequester GHG emissions."@en .
+<https://codelist.commonapproach.org/ESGMetrics#CarbonOffsets> <http://www.w3.org/2004/02/skos/core#note> "Unit in the BDC template (GP - Quantitative, cell E23): mtCO2e."@en .
+<https://codelist.commonapproach.org/ESGMetrics#CarbonOffsets> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://www.offsetguide.org/> .
+<https://codelist.commonapproach.org/ESGMetrics#CarbonOffsets> <http://www.w3.org/2004/02/skos/core#exactMatch> <https://codelist.commonapproach.org/IrisMetric53#OI6774> .
+<https://codelist.commonapproach.org/ESGMetrics#CarbonOffsets> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#ac> .
+<https://codelist.commonapproach.org/ESGMetrics#CarbonOffsets> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/ESGMetrics> .
+<https://codelist.commonapproach.org/ESGMetrics#CarbonOffsets> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/ESGMetrics> .
+<https://codelist.commonapproach.org/ESGMetrics#CarbonOffsets> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/ESGMetrics> .
+<https://codelist.commonapproach.org/ESGMetrics#EnergyConsumed> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/ESGMetrics#EnergyConsumed> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Code> .
+<https://codelist.commonapproach.org/ESGMetrics#EnergyConsumed> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Total Energy Consumption" .
+<https://codelist.commonapproach.org/ESGMetrics#EnergyConsumed> <http://www.w3.org/2004/02/skos/core#prefLabel> "Total Energy Consumption"@en .
+<https://codelist.commonapproach.org/ESGMetrics#EnergyConsumed> <https://ontology.commonapproach.org/cids#hasDescription> "The use of energy by an organization, including electricity, steam, heat, and cooling that is purchased and consumed." .
+<https://codelist.commonapproach.org/ESGMetrics#EnergyConsumed> <http://www.w3.org/2004/02/skos/core#definition> "The use of energy by an organization, including electricity, steam, heat, and cooling that is purchased and consumed."@en .
+<https://codelist.commonapproach.org/ESGMetrics#EnergyConsumed> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "EnergyConsumed" .
+<https://codelist.commonapproach.org/ESGMetrics#EnergyConsumed> <http://www.w3.org/2004/02/skos/core#notation> "EnergyConsumed" .
+<https://codelist.commonapproach.org/ESGMetrics#EnergyConsumed> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/ESGMetrics#EnergyConsumed> <http://www.w3.org/2004/02/skos/core#scopeNote> "BDC GP guidance (GP - Quantitative, cell I16): Energy consumed at an office (excludes remote activity). Includes direct fuel usage, purchased electricity, heating, cooling, etc."@en .
+<https://codelist.commonapproach.org/ESGMetrics#EnergyConsumed> <http://www.w3.org/2004/02/skos/core#note> "Unit in the BDC template (GP - Quantitative, cell E16): kWh."@en .
+<https://codelist.commonapproach.org/ESGMetrics#EnergyConsumed> <http://www.w3.org/2004/02/skos/core#note> "BDC cites SASB CG-EC-130a.1.(1)."@en .
+<https://codelist.commonapproach.org/ESGMetrics#EnergyConsumed> <http://www.w3.org/2004/02/skos/core#note> "EDCI equivalent: “Total energy consumption in kWh” in the EDCI Metrics Reporting Guidance, 2027 reporting year."@en .
+<https://codelist.commonapproach.org/ESGMetrics#EnergyConsumed> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://www.esgdc.org/metrics/> .
+<https://codelist.commonapproach.org/ESGMetrics#EnergyConsumed> <http://www.w3.org/2004/02/skos/core#closeMatch> <https://codelist.commonapproach.org/IrisMetric53#OI8825> .
+<https://codelist.commonapproach.org/ESGMetrics#EnergyConsumed> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#ac> .
+<https://codelist.commonapproach.org/ESGMetrics#EnergyConsumed> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/ESGMetrics> .
+<https://codelist.commonapproach.org/ESGMetrics#EnergyConsumed> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/ESGMetrics> .
+<https://codelist.commonapproach.org/ESGMetrics#EnergyConsumed> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/ESGMetrics> .
+<https://codelist.commonapproach.org/ESGMetrics#RenewableEnergyConsumed> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/ESGMetrics#RenewableEnergyConsumed> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Code> .
+<https://codelist.commonapproach.org/ESGMetrics#RenewableEnergyConsumed> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Renewable Energy Consumption" .
+<https://codelist.commonapproach.org/ESGMetrics#RenewableEnergyConsumed> <http://www.w3.org/2004/02/skos/core#prefLabel> "Renewable Energy Consumption"@en .
+<https://codelist.commonapproach.org/ESGMetrics#RenewableEnergyConsumed> <https://ontology.commonapproach.org/cids#hasDescription> "Refers to the use of energy derived from renewable sources such as solar, wind, geothermal, and hydropower. These sources are naturally replenished and have minimal greenhouse gas (GHG) emissions at the point of electricity generation. Accounting should follow best practices outlined in RE100 and GHG Protocol Scope 2 Guidance." .
+<https://codelist.commonapproach.org/ESGMetrics#RenewableEnergyConsumed> <http://www.w3.org/2004/02/skos/core#definition> "Refers to the use of energy derived from renewable sources such as solar, wind, geothermal, and hydropower. These sources are naturally replenished and have minimal greenhouse gas (GHG) emissions at the point of electricity generation. Accounting should follow best practices outlined in RE100 and GHG Protocol Scope 2 Guidance."@en .
+<https://codelist.commonapproach.org/ESGMetrics#RenewableEnergyConsumed> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "RenewableEnergyConsumed" .
+<https://codelist.commonapproach.org/ESGMetrics#RenewableEnergyConsumed> <http://www.w3.org/2004/02/skos/core#notation> "RenewableEnergyConsumed" .
+<https://codelist.commonapproach.org/ESGMetrics#RenewableEnergyConsumed> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/ESGMetrics#RenewableEnergyConsumed> <http://www.w3.org/2004/02/skos/core#scopeNote> "BDC GP guidance (GP - Quantitative, cell I17): Renewable energy consumed by GP at an office (excludes remote activity). Includes geothermal, solar, wind, sustainably sourced biomass (including biogas), hydropower and ocean resources."@en .
+<https://codelist.commonapproach.org/ESGMetrics#RenewableEnergyConsumed> <http://www.w3.org/2004/02/skos/core#note> "Unit in the BDC template (GP - Quantitative, cell E17): kWh."@en .
+<https://codelist.commonapproach.org/ESGMetrics#RenewableEnergyConsumed> <http://www.w3.org/2004/02/skos/core#note> "EDCI equivalent: “Renewable energy consumption in kWh” in the EDCI Metrics Reporting Guidance, 2027 reporting year."@en .
+<https://codelist.commonapproach.org/ESGMetrics#RenewableEnergyConsumed> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://ghgprotocol.org/scope_2_guidance> .
+<https://codelist.commonapproach.org/ESGMetrics#RenewableEnergyConsumed> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://www.esgdc.org/metrics/> .
+<https://codelist.commonapproach.org/ESGMetrics#RenewableEnergyConsumed> <http://www.w3.org/2004/02/skos/core#narrowMatch> <https://codelist.commonapproach.org/IrisMetric53#OI3324> .
+<https://codelist.commonapproach.org/ESGMetrics#RenewableEnergyConsumed> <http://www.w3.org/2004/02/skos/core#narrowMatch> <https://codelist.commonapproach.org/IrisMetric53#OI2496> .
+<https://codelist.commonapproach.org/ESGMetrics#RenewableEnergyConsumed> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#ac> .
+<https://codelist.commonapproach.org/ESGMetrics#RenewableEnergyConsumed> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/ESGMetrics> .
+<https://codelist.commonapproach.org/ESGMetrics#RenewableEnergyConsumed> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/ESGMetrics> .
+<https://codelist.commonapproach.org/ESGMetrics#RenewableEnergyConsumed> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/ESGMetrics> .
+<https://codelist.commonapproach.org/ESGMetrics#EngagementRespondents> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/ESGMetrics#EngagementRespondents> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Code> .
+<https://codelist.commonapproach.org/ESGMetrics#EngagementRespondents> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Employees Responding to Employee Engagement Survey" .
+<https://codelist.commonapproach.org/ESGMetrics#EngagementRespondents> <http://www.w3.org/2004/02/skos/core#prefLabel> "Employees Responding to Employee Engagement Survey"@en .
+<https://codelist.commonapproach.org/ESGMetrics#EngagementRespondents> <https://ontology.commonapproach.org/cids#hasDescription> "Number of employees that responded to an annual employee engagement survey." .
+<https://codelist.commonapproach.org/ESGMetrics#EngagementRespondents> <http://www.w3.org/2004/02/skos/core#definition> "Number of employees that responded to an annual employee engagement survey."@en .
+<https://codelist.commonapproach.org/ESGMetrics#EngagementRespondents> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "EngagementRespondents" .
+<https://codelist.commonapproach.org/ESGMetrics#EngagementRespondents> <http://www.w3.org/2004/02/skos/core#notation> "EngagementRespondents" .
+<https://codelist.commonapproach.org/ESGMetrics#EngagementRespondents> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/ESGMetrics#EngagementRespondents> <http://www.w3.org/2004/02/skos/core#scopeNote> "BDC definition of Employee Engagement Survey (Definitions, cell C18): An employee feedback survey can include, but is not limited to, questions related to company culture, company values, employee job satisfaction, employee engagement, and training."@en .
+<https://codelist.commonapproach.org/ESGMetrics#EngagementRespondents> <http://www.w3.org/2004/02/skos/core#note> "Unit in the BDC template (GP - Quantitative, cell E27): # employees."@en .
+<https://codelist.commonapproach.org/ESGMetrics#EngagementRespondents> <http://www.w3.org/2004/02/skos/core#note> "EDCI equivalent: “% employees responding to survey” in the EDCI Metrics Reporting Guidance, 2027 reporting year. Listed as non-core; EDCI reports a percentage of employees, BDC a number."@en .
+<https://codelist.commonapproach.org/ESGMetrics#EngagementRespondents> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://www.quantumworkplace.com/future-of-work/employee-engagement-survey> .
+<https://codelist.commonapproach.org/ESGMetrics#EngagementRespondents> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://www.esgdc.org/metrics/> .
+<https://codelist.commonapproach.org/ESGMetrics#EngagementRespondents> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#ac> .
+<https://codelist.commonapproach.org/ESGMetrics#EngagementRespondents> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/ESGMetrics> .
+<https://codelist.commonapproach.org/ESGMetrics#EngagementRespondents> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/ESGMetrics> .
+<https://codelist.commonapproach.org/ESGMetrics#EngagementRespondents> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/ESGMetrics> .
+<https://codelist.commonapproach.org/ESGMetrics#CyberIncidents> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/ESGMetrics#CyberIncidents> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Code> .
+<https://codelist.commonapproach.org/ESGMetrics#CyberIncidents> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Number of Material Data Breaches and/or Cybersecurity Incidents" .
+<https://codelist.commonapproach.org/ESGMetrics#CyberIncidents> <http://www.w3.org/2004/02/skos/core#prefLabel> "Number of Material Data Breaches and/or Cybersecurity Incidents"@en .
+<https://codelist.commonapproach.org/ESGMetrics#CyberIncidents> <https://ontology.commonapproach.org/cids#hasDescription> "A data breach is a security incident in which malicious insiders or external attackers gain unauthorized access to confidential data or sensitive information such as medical records, financial information or personally identifiable information." .
+<https://codelist.commonapproach.org/ESGMetrics#CyberIncidents> <http://www.w3.org/2004/02/skos/core#definition> "A data breach is a security incident in which malicious insiders or external attackers gain unauthorized access to confidential data or sensitive information such as medical records, financial information or personally identifiable information."@en .
+<https://codelist.commonapproach.org/ESGMetrics#CyberIncidents> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "CyberIncidents" .
+<https://codelist.commonapproach.org/ESGMetrics#CyberIncidents> <http://www.w3.org/2004/02/skos/core#notation> "CyberIncidents" .
+<https://codelist.commonapproach.org/ESGMetrics#CyberIncidents> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/ESGMetrics#CyberIncidents> <http://www.w3.org/2004/02/skos/core#scopeNote> "BDC GP guidance (GP - Quantitative, cell I30): Any unauthorized attempt, whether successful or not, to gain access to, modify, destroy, delete, or render unavailable any computer network or system resource."@en .
+<https://codelist.commonapproach.org/ESGMetrics#CyberIncidents> <http://www.w3.org/2004/02/skos/core#note> "Unit in the BDC template (GP - Quantitative, cell E30): # incidents."@en .
+<https://codelist.commonapproach.org/ESGMetrics#CyberIncidents> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://cyber.gc.ca/en> .
+<https://codelist.commonapproach.org/ESGMetrics#CyberIncidents> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#ac> .
+<https://codelist.commonapproach.org/ESGMetrics#CyberIncidents> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/ESGMetrics> .
+<https://codelist.commonapproach.org/ESGMetrics#CyberIncidents> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/ESGMetrics> .
+<https://codelist.commonapproach.org/ESGMetrics#CyberIncidents> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/ESGMetrics> .
+<https://codelist.commonapproach.org/ESGMetrics#OtherESGIncidents> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/ESGMetrics#OtherESGIncidents> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Code> .
+<https://codelist.commonapproach.org/ESGMetrics#OtherESGIncidents> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Number of Other Material ESG Incidents" .
+<https://codelist.commonapproach.org/ESGMetrics#OtherESGIncidents> <http://www.w3.org/2004/02/skos/core#prefLabel> "Number of Other Material ESG Incidents"@en .
+<https://codelist.commonapproach.org/ESGMetrics#OtherESGIncidents> <https://ontology.commonapproach.org/cids#hasDescription> "An occurrence, condition, or situation arising in the course of work that resulted in exposure to environmental, social or governance risks or issues. Examples include environmental incidents, human rights violations, use of sanctioned vendors, unethical management behaviour, workplace discrimination, health and safety incidents, data security breach etc." .
+<https://codelist.commonapproach.org/ESGMetrics#OtherESGIncidents> <http://www.w3.org/2004/02/skos/core#definition> "An occurrence, condition, or situation arising in the course of work that resulted in exposure to environmental, social or governance risks or issues. Examples include environmental incidents, human rights violations, use of sanctioned vendors, unethical management behaviour, workplace discrimination, health and safety incidents, data security breach etc."@en .
+<https://codelist.commonapproach.org/ESGMetrics#OtherESGIncidents> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "OtherESGIncidents" .
+<https://codelist.commonapproach.org/ESGMetrics#OtherESGIncidents> <http://www.w3.org/2004/02/skos/core#notation> "OtherESGIncidents" .
+<https://codelist.commonapproach.org/ESGMetrics#OtherESGIncidents> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/39294-bdc-capital-esg-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/ESGMetrics#OtherESGIncidents> <http://www.w3.org/2004/02/skos/core#scopeNote> "BDC GP guidance (GP - Quantitative, cell I31): Incidents that could have serious reputational implications, and/or serious financial implications for the portfolio. This can include regulatory investigation, ethical breaches, etc. See Definitions for more info."@en .
+<https://codelist.commonapproach.org/ESGMetrics#OtherESGIncidents> <http://www.w3.org/2004/02/skos/core#note> "Unit in the BDC template (GP - Quantitative, cell E31): # incidents."@en .
+<https://codelist.commonapproach.org/ESGMetrics#OtherESGIncidents> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#ac> .
+<https://codelist.commonapproach.org/ESGMetrics#OtherESGIncidents> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/ESGMetrics> .
+<https://codelist.commonapproach.org/ESGMetrics#OtherESGIncidents> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/ESGMetrics> .
+<https://codelist.commonapproach.org/ESGMetrics#OtherESGIncidents> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/ESGMetrics> .
