@@ -329,6 +329,22 @@
             "@type": "i72:Monetary_unit"
         },
         {
+            "@id": "cids:tonneCO2e",
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "A unit of greenhouse gas emissions: one tonne (1,000 kilograms) of carbon dioxide, or the amount of another greenhouse gas with the same global warming potential. Some reporting templates write it “mtCO2e”, meaning metric tonnes, not megatonnes or millitonnes. Use for Indicators multi-typed as i72:Sum or i72:Mean. Pragmatically defined as a singular unit for ease of use."
+            },
+            "i72:symbol": {
+                "@language": "en",
+                "@value": "tCO2e"
+            },
+            "rdfs:label": {
+                "@language": "en",
+                "@value": "Tonne of CO2 Equivalent"
+            },
+            "@type": "i72:Singular_unit"
+        },
+        {
             "@id": "cids:dayUnit",
             "rdfs:comment": {
                 "@language": "en",
@@ -345,7 +361,7 @@
             "@type": "i72:Singular_unit"
         },
         {
-            "@id": "file:///home/dsl/src/cei/commonapproach/CodeLists.git/UnitsOfMeasureList.ttl",
+            "@id": "https://codelist.commonapproach.org/UnitsOfMeasureList",
             "dcterms:description": {
                 "@language": "en",
                 "@value": "A codelist vocabulary of units of measure for use in CIDS-aligned software."
@@ -358,9 +374,9 @@
                 "@language": "en",
                 "@value": "Units of Measure List"
             },
-            "owl:versionInfo": "1.1",
+            "owl:versionInfo": "1.2",
             "dcterms:date": {
-                "@value": "2025-10-31",
+                "@value": "2026-12-09",
                 "@type": "xsd:date"
             },
             "dcterms:creator": {
