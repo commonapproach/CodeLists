@@ -1,0 +1,47 @@
+@base <https://codelist.commonapproach.org/BDCPopulationServedCrosswalk> .
+@prefix : <#> .
+
+@prefix bdccat: <https://codelist.commonapproach.org/BDCDemographicCategories#> .
+@prefix cids: <https://ontology.commonapproach.org/cids#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix popsv: <https://codelist.commonapproach.org/PopulationServed#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix voaf: <http://purl.org/vocommons/voaf#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<>
+    a voaf:Vocabulary, owl:Ontology ;
+
+    dcterms:creator cids:ac ;
+    dcterms:date "2026-12-09"^^xsd:date ;
+    owl:versionInfo "0.1 (draft)" ;
+
+    dcterms:title "BDC Demographic Categories to PopulationServed Crosswalk (draft)"@en ;
+    dcterms:description "A crosswalk linking the Business Development Bank of Canada (BDC) demographic categories to the PopulationServed codelist with SKOS mapping properties."@en ;
+    skos:note "Draft: this crosswalk has not yet been confirmed by BDC and the Social Finance Fund (SFF). Until it is, values converted with it should be marked as derived."@en ;
+    rdfs:comment "Read “A skos:narrowMatch B” as “B is narrower than A”. Conversion rules that SKOS cannot express, such as summing ps6, ps7 and ps8 into Indigenous Peoples, are kept in the BDC mapping specification. Veterans, Man and the two not-collected categories have no PopulationServed equivalent and are not linked."@en ;
+    rdfs:seeAlso <https://codelist.commonapproach.org/BDCDemographicCategories> ,
+        <https://codelist.commonapproach.org/PopulationServed> .
+
+bdccat:Women
+    skos:exactMatch popsv:ps22 .
+
+bdccat:Black
+    skos:exactMatch popsv:ps5 .
+
+bdccat:RacializedExclBlack
+    skos:exactMatch popsv:ps9 .
+
+bdccat:IndigenousPeoples
+    skos:narrowMatch popsv:ps6, popsv:ps7, popsv:ps8, popsv:ps26 .
+
+bdccat:Nonbinary
+    skos:narrowMatch popsv:ps2, popsv:ps3, popsv:ps4 .
+
+bdccat:LGBTQ2Plus
+    skos:closeMatch popsv:ps1 .
+
+bdccat:PersonsWithDisabilities
+    skos:closeMatch popsv:ps27 .

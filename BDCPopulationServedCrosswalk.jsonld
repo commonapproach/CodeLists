@@ -1,0 +1,116 @@
+{
+    "@graph": [
+        {
+            "@id": "bdccat:PersonsWithDisabilities",
+            "skos:closeMatch": {
+                "@id": "popsv:ps27"
+            }
+        },
+        {
+            "@id": "bdccat:LGBTQ2Plus",
+            "skos:closeMatch": {
+                "@id": "popsv:ps1"
+            }
+        },
+        {
+            "@id": "bdccat:Nonbinary",
+            "skos:narrowMatch": [
+                {
+                    "@id": "popsv:ps4"
+                },
+                {
+                    "@id": "popsv:ps3"
+                },
+                {
+                    "@id": "popsv:ps2"
+                }
+            ]
+        },
+        {
+            "@id": "bdccat:IndigenousPeoples",
+            "skos:narrowMatch": [
+                {
+                    "@id": "popsv:ps26"
+                },
+                {
+                    "@id": "popsv:ps8"
+                },
+                {
+                    "@id": "popsv:ps7"
+                },
+                {
+                    "@id": "popsv:ps6"
+                }
+            ]
+        },
+        {
+            "@id": "bdccat:RacializedExclBlack",
+            "skos:exactMatch": {
+                "@id": "popsv:ps9"
+            }
+        },
+        {
+            "@id": "bdccat:Black",
+            "skos:exactMatch": {
+                "@id": "popsv:ps5"
+            }
+        },
+        {
+            "@id": "bdccat:Women",
+            "skos:exactMatch": {
+                "@id": "popsv:ps22"
+            }
+        },
+        {
+            "@id": "https://codelist.commonapproach.org/BDCPopulationServedCrosswalk",
+            "rdfs:seeAlso": [
+                {
+                    "@id": "https://codelist.commonapproach.org/PopulationServed"
+                },
+                {
+                    "@id": "https://codelist.commonapproach.org/BDCDemographicCategories"
+                }
+            ],
+            "rdfs:comment": {
+                "@language": "en",
+                "@value": "Read “A skos:narrowMatch B” as “B is narrower than A”. Conversion rules that SKOS cannot express, such as summing ps6, ps7 and ps8 into Indigenous Peoples, are kept in the BDC mapping specification. Veterans, Man and the two not-collected categories have no PopulationServed equivalent and are not linked."
+            },
+            "skos:note": {
+                "@language": "en",
+                "@value": "Draft: this crosswalk has not yet been confirmed by BDC and the Social Finance Fund (SFF). Until it is, values converted with it should be marked as derived."
+            },
+            "dcterms:description": {
+                "@language": "en",
+                "@value": "A crosswalk linking the Business Development Bank of Canada (BDC) demographic categories to the PopulationServed codelist with SKOS mapping properties."
+            },
+            "dcterms:title": {
+                "@language": "en",
+                "@value": "BDC Demographic Categories to PopulationServed Crosswalk (draft)"
+            },
+            "owl:versionInfo": "0.1 (draft)",
+            "dcterms:date": {
+                "@value": "2026-12-09",
+                "@type": "xsd:date"
+            },
+            "dcterms:creator": {
+                "@id": "cids:ac"
+            },
+            "@type": [
+                "owl:Ontology",
+                "voaf:Vocabulary"
+            ]
+        }
+    ],
+    "@context": {
+        "owl": "http://www.w3.org/2002/07/owl#",
+        "xsd": "http://www.w3.org/2001/XMLSchema#",
+        "dcterms": "http://purl.org/dc/terms/",
+        "skos": "http://www.w3.org/2004/02/skos/core#",
+        "voaf": "http://purl.org/vocommons/voaf#",
+        "popsv": "https://codelist.commonapproach.org/PopulationServed#",
+        "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+        "cids": "https://ontology.commonapproach.org/cids#",
+        "bdccat": "https://codelist.commonapproach.org/BDCDemographicCategories#",
+        "@vocab": "https://codelist.commonapproach.org/BDCPopulationServedCrosswalk#"
+    }
+}

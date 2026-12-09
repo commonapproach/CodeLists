@@ -1,0 +1,52 @@
+<rdf:RDF
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:popsv="https://codelist.commonapproach.org/PopulationServed#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:bdccat="https://codelist.commonapproach.org/BDCDemographicCategories#"
+    xmlns:cids="https://ontology.commonapproach.org/cids#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:voaf="http://purl.org/vocommons/voaf#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns="https://codelist.commonapproach.org/BDCPopulationServedCrosswalk#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="BDCDemographicCategories#Nonbinary">
+    <skos:narrowMatch rdf:resource="PopulationServed#ps4"/>
+    <skos:narrowMatch rdf:resource="PopulationServed#ps3"/>
+    <skos:narrowMatch rdf:resource="PopulationServed#ps2"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="BDCDemographicCategories#RacializedExclBlack">
+    <skos:exactMatch rdf:resource="PopulationServed#ps9"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="BDCDemographicCategories#LGBTQ2Plus">
+    <skos:closeMatch rdf:resource="PopulationServed#ps1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="BDCDemographicCategories#IndigenousPeoples">
+    <skos:narrowMatch rdf:resource="PopulationServed#ps26"/>
+    <skos:narrowMatch rdf:resource="PopulationServed#ps8"/>
+    <skos:narrowMatch rdf:resource="PopulationServed#ps7"/>
+    <skos:narrowMatch rdf:resource="PopulationServed#ps6"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="BDCDemographicCategories#Black">
+    <skos:exactMatch rdf:resource="PopulationServed#ps5"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="BDCDemographicCategories#Women">
+    <skos:exactMatch rdf:resource="PopulationServed#ps22"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="BDCDemographicCategories#PersonsWithDisabilities">
+    <skos:closeMatch rdf:resource="PopulationServed#ps27"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="">
+    <rdfs:seeAlso rdf:resource="PopulationServed"/>
+    <rdfs:seeAlso rdf:resource="BDCDemographicCategories"/>
+    <rdfs:comment xml:lang="en">Read “A skos:narrowMatch B” as “B is narrower than A”. Conversion rules that SKOS cannot express, such as summing ps6, ps7 and ps8 into Indigenous Peoples, are kept in the BDC mapping specification. Veterans, Man and the two not-collected categories have no PopulationServed equivalent and are not linked.</rdfs:comment>
+    <skos:note xml:lang="en">Draft: this crosswalk has not yet been confirmed by BDC and the Social Finance Fund (SFF). Until it is, values converted with it should be marked as derived.</skos:note>
+    <dcterms:description xml:lang="en">A crosswalk linking the Business Development Bank of Canada (BDC) demographic categories to the PopulationServed codelist with SKOS mapping properties.</dcterms:description>
+    <dcterms:title xml:lang="en">BDC Demographic Categories to PopulationServed Crosswalk (draft)</dcterms:title>
+    <owl:versionInfo>0.1 (draft)</owl:versionInfo>
+    <dcterms:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-09</dcterms:date>
+    <dcterms:creator rdf:resource="https://ontology.commonapproach.org/cids#ac"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdf:type rdf:resource="http://purl.org/vocommons/voaf#Vocabulary"/>
+  </rdf:Description>
+</rdf:RDF>
