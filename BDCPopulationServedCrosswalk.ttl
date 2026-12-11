@@ -25,7 +25,7 @@
     rdfs:seeAlso <https://codelist.commonapproach.org/BDCDemographicCategories> ,
         <https://codelist.commonapproach.org/PopulationServed> .
 
-bdccat:Women
+bdccat:Woman
     skos:exactMatch popsv:ps22 .
 
 bdccat:Black

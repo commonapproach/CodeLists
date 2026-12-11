@@ -10,4 +10,4 @@
 "https://codelist.commonapproach.org/BDCDemographicCategories#Nonbinary","Nonbinary","narrowMatch","https://codelist.commonapproach.org/PopulationServed#ps4","Gender Diverse People: Other"
 "https://codelist.commonapproach.org/BDCDemographicCategories#PersonsWithDisabilities","Persons with disabilities","closeMatch","https://codelist.commonapproach.org/PopulationServed#ps27","People Living with a Disability (including invisible and episodic disabilities)"
 "https://codelist.commonapproach.org/BDCDemographicCategories#RacializedExclBlack","Racialized Groups excl. Black","exactMatch","https://codelist.commonapproach.org/PopulationServed#ps9","Other Racialized Peoples"
-"https://codelist.commonapproach.org/BDCDemographicCategories#Women","Women","exactMatch","https://codelist.commonapproach.org/PopulationServed#ps22","Women (Cisgender and Transgender)"
+"https://codelist.commonapproach.org/BDCDemographicCategories#Woman","Woman","exactMatch","https://codelist.commonapproach.org/PopulationServed#ps22","Women (Cisgender and Transgender)"

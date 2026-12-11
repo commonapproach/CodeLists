@@ -30,11 +30,11 @@
   <rdf:Description rdf:about="BDCDemographicCategories#Black">
     <skos:exactMatch rdf:resource="PopulationServed#ps5"/>
   </rdf:Description>
-  <rdf:Description rdf:about="BDCDemographicCategories#Women">
-    <skos:exactMatch rdf:resource="PopulationServed#ps22"/>
-  </rdf:Description>
   <rdf:Description rdf:about="BDCDemographicCategories#PersonsWithDisabilities">
     <skos:closeMatch rdf:resource="PopulationServed#ps27"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="BDCDemographicCategories#Woman">
+    <skos:exactMatch rdf:resource="PopulationServed#ps22"/>
   </rdf:Description>
   <rdf:Description rdf:about="">
     <rdfs:seeAlso rdf:resource="PopulationServed"/>

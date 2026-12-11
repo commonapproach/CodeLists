@@ -56,7 +56,7 @@
             }
         },
         {
-            "@id": "bdccat:Women",
+            "@id": "bdccat:Woman",
             "skos:exactMatch": {
                 "@id": "popsv:ps22"
             }
