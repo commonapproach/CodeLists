@@ -26,7 +26,7 @@
     dcterms:source <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
     prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
     rdfs:seeAlso <https://www.bdc.ca/en/articles-tools/entrepreneur-toolkit/templates-business-guides/dei-reporting-template-canadian-gps> ;
-    rdfs:comment "Labels follow the column headers on the “Portfolio - Diversity” tab (row 9, without the leading “#”) and, for Man, Nonbinary and the two not-collected categories, the “Definitions” tab. Definitions are from the “Definitions” tab (cells C5 to C24). Source: BDC workbook 34251-diversity-equity-inclusion-reporting-template.xlsx (workbook last modified 2026-02-26), downloaded 2026-12-09 (sha256 39bc2f5b55b1bec2326c20f676022bd39a90b0cc9756867a4bfbbfaf22c59fd3)."@en .
+    rdfs:comment "Labels follow the column headers on the “Portfolio - Diversity” tab (row 9, without the leading “#”) and, for Woman, Man, Nonbinary and the two not-collected categories, the “Definitions” tab. Definitions are from the “Definitions” tab (cells C5 to C24). Source: BDC workbook 34251-diversity-equity-inclusion-reporting-template.xlsx (workbook last modified 2026-02-26), downloaded 2026-12-09 (sha256 39bc2f5b55b1bec2326c20f676022bd39a90b0cc9756867a4bfbbfaf22c59fd3)."@en .
 
 :RacializedExclBlack
     a skos:Concept, cids:Code ;
@@ -88,15 +88,15 @@
     rdfs:isDefinedBy <> ;
     skos:inScheme <> .
 
-:Women
+:Woman
     a skos:Concept, cids:Code ;
-    org:hasName "Women" ;
-    skos:prefLabel "Women"@en ;
-    skos:altLabel "Woman"@en ;
+    org:hasName "Woman" ;
+    skos:prefLabel "Woman"@en ;
+    skos:altLabel "Women"@en ;
     cids:hasDescription "An individual self-identifying as a woman, not exclusively cisgender individuals." ;
     skos:definition "An individual self-identifying as a woman, not exclusively cisgender individuals."@en ;
-    org:hasIdentifier "Women" ;
-    skos:notation "Women" ;
+    org:hasIdentifier "Woman" ;
+    skos:notation "Woman" ;
     prov:hadPrimarySource <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> ;
 
     cids:definedBy cids:bdc ;

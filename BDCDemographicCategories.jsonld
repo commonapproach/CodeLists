@@ -43,7 +43,7 @@
             "@id": "https://codelist.commonapproach.org/BDCDemographicCategories",
             "rdfs:comment": {
                 "@language": "en",
-                "@value": "Labels follow the column headers on the “Portfolio - Diversity” tab (row 9, without the leading “#”) and, for Man, Nonbinary and the two not-collected categories, the “Definitions” tab. Definitions are from the “Definitions” tab (cells C5 to C24). Source: BDC workbook 34251-diversity-equity-inclusion-reporting-template.xlsx (workbook last modified 2026-02-26), downloaded 2026-12-09 (sha256 39bc2f5b55b1bec2326c20f676022bd39a90b0cc9756867a4bfbbfaf22c59fd3)."
+                "@value": "Labels follow the column headers on the “Portfolio - Diversity” tab (row 9, without the leading “#”) and, for Woman, Man, Nonbinary and the two not-collected categories, the “Definitions” tab. Definitions are from the “Definitions” tab (cells C5 to C24). Source: BDC workbook 34251-diversity-equity-inclusion-reporting-template.xlsx (workbook last modified 2026-02-26), downloaded 2026-12-09 (sha256 39bc2f5b55b1bec2326c20f676022bd39a90b0cc9756867a4bfbbfaf22c59fd3)."
             },
             "rdfs:seeAlso": {
                 "@id": "https://www.bdc.ca/en/articles-tools/entrepreneur-toolkit/templates-business-guides/dei-reporting-template-canadian-gps"
@@ -258,7 +258,7 @@
             ]
         },
         {
-            "@id": "https://codelist.commonapproach.org/BDCDemographicCategories#Women",
+            "@id": "https://codelist.commonapproach.org/BDCDemographicCategories#Woman",
             "skos:inScheme": {
                 "@id": "https://codelist.commonapproach.org/BDCDemographicCategories"
             },
@@ -274,8 +274,8 @@
             "prov:hadPrimarySource": {
                 "@id": "https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"
             },
-            "skos:notation": "Women",
-            "org:hasIdentifier": "Women",
+            "skos:notation": "Woman",
+            "org:hasIdentifier": "Woman",
             "skos:definition": {
                 "@language": "en",
                 "@value": "An individual self-identifying as a woman, not exclusively cisgender individuals."
@@ -283,13 +283,13 @@
             "cids:hasDescription": "An individual self-identifying as a woman, not exclusively cisgender individuals.",
             "skos:altLabel": {
                 "@language": "en",
-                "@value": "Woman"
+                "@value": "Women"
             },
             "skos:prefLabel": {
                 "@language": "en",
-                "@value": "Women"
+                "@value": "Woman"
             },
-            "org:hasName": "Women",
+            "org:hasName": "Woman",
             "@type": [
                 "cids:Code",
                 "skos:Concept"

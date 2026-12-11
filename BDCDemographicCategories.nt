@@ -11,7 +11,7 @@
 <https://codelist.commonapproach.org/BDCDemographicCategories> <http://purl.org/dc/terms/source> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
 <https://codelist.commonapproach.org/BDCDemographicCategories> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
 <https://codelist.commonapproach.org/BDCDemographicCategories> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://www.bdc.ca/en/articles-tools/entrepreneur-toolkit/templates-business-guides/dei-reporting-template-canadian-gps> .
-<https://codelist.commonapproach.org/BDCDemographicCategories> <http://www.w3.org/2000/01/rdf-schema#comment> "Labels follow the column headers on the “Portfolio - Diversity” tab (row 9, without the leading “#”) and, for Man, Nonbinary and the two not-collected categories, the “Definitions” tab. Definitions are from the “Definitions” tab (cells C5 to C24). Source: BDC workbook 34251-diversity-equity-inclusion-reporting-template.xlsx (workbook last modified 2026-02-26), downloaded 2026-12-09 (sha256 39bc2f5b55b1bec2326c20f676022bd39a90b0cc9756867a4bfbbfaf22c59fd3)."@en .
+<https://codelist.commonapproach.org/BDCDemographicCategories> <http://www.w3.org/2000/01/rdf-schema#comment> "Labels follow the column headers on the “Portfolio - Diversity” tab (row 9, without the leading “#”) and, for Woman, Man, Nonbinary and the two not-collected categories, the “Definitions” tab. Definitions are from the “Definitions” tab (cells C5 to C24). Source: BDC workbook 34251-diversity-equity-inclusion-reporting-template.xlsx (workbook last modified 2026-02-26), downloaded 2026-12-09 (sha256 39bc2f5b55b1bec2326c20f676022bd39a90b0cc9756867a4bfbbfaf22c59fd3)."@en .
 <https://codelist.commonapproach.org/BDCDemographicCategories#RacializedExclBlack> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://codelist.commonapproach.org/BDCDemographicCategories#RacializedExclBlack> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Code> .
 <https://codelist.commonapproach.org/BDCDemographicCategories#RacializedExclBlack> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Racialized Groups excl. Black" .
@@ -64,20 +64,20 @@
 <https://codelist.commonapproach.org/BDCDemographicCategories#RaceNotCollected> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/BDCDemographicCategories> .
 <https://codelist.commonapproach.org/BDCDemographicCategories#RaceNotCollected> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/BDCDemographicCategories> .
 <https://codelist.commonapproach.org/BDCDemographicCategories#RaceNotCollected> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/BDCDemographicCategories> .
-<https://codelist.commonapproach.org/BDCDemographicCategories#Women> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
-<https://codelist.commonapproach.org/BDCDemographicCategories#Women> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Code> .
-<https://codelist.commonapproach.org/BDCDemographicCategories#Women> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Women" .
-<https://codelist.commonapproach.org/BDCDemographicCategories#Women> <http://www.w3.org/2004/02/skos/core#prefLabel> "Women"@en .
-<https://codelist.commonapproach.org/BDCDemographicCategories#Women> <http://www.w3.org/2004/02/skos/core#altLabel> "Woman"@en .
-<https://codelist.commonapproach.org/BDCDemographicCategories#Women> <https://ontology.commonapproach.org/cids#hasDescription> "An individual self-identifying as a woman, not exclusively cisgender individuals." .
-<https://codelist.commonapproach.org/BDCDemographicCategories#Women> <http://www.w3.org/2004/02/skos/core#definition> "An individual self-identifying as a woman, not exclusively cisgender individuals."@en .
-<https://codelist.commonapproach.org/BDCDemographicCategories#Women> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "Women" .
-<https://codelist.commonapproach.org/BDCDemographicCategories#Women> <http://www.w3.org/2004/02/skos/core#notation> "Women" .
-<https://codelist.commonapproach.org/BDCDemographicCategories#Women> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
-<https://codelist.commonapproach.org/BDCDemographicCategories#Women> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#bdc> .
-<https://codelist.commonapproach.org/BDCDemographicCategories#Women> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/BDCDemographicCategories> .
-<https://codelist.commonapproach.org/BDCDemographicCategories#Women> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/BDCDemographicCategories> .
-<https://codelist.commonapproach.org/BDCDemographicCategories#Women> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/BDCDemographicCategories> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Woman> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Woman> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Code> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Woman> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Woman" .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Woman> <http://www.w3.org/2004/02/skos/core#prefLabel> "Woman"@en .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Woman> <http://www.w3.org/2004/02/skos/core#altLabel> "Women"@en .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Woman> <https://ontology.commonapproach.org/cids#hasDescription> "An individual self-identifying as a woman, not exclusively cisgender individuals." .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Woman> <http://www.w3.org/2004/02/skos/core#definition> "An individual self-identifying as a woman, not exclusively cisgender individuals."@en .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Woman> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "Woman" .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Woman> <http://www.w3.org/2004/02/skos/core#notation> "Woman" .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Woman> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Woman> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Woman> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/BDCDemographicCategories> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Woman> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/BDCDemographicCategories> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Woman> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/BDCDemographicCategories> .
 <https://codelist.commonapproach.org/BDCDemographicCategories#Man> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://codelist.commonapproach.org/BDCDemographicCategories#Man> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Code> .
 <https://codelist.commonapproach.org/BDCDemographicCategories#Man> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Man" .

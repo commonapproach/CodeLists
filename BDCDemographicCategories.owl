@@ -26,7 +26,7 @@
     <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
   </rdf:Description>
   <rdf:Description rdf:about="">
-    <rdfs:comment xml:lang="en">Labels follow the column headers on the “Portfolio - Diversity” tab (row 9, without the leading “#”) and, for Man, Nonbinary and the two not-collected categories, the “Definitions” tab. Definitions are from the “Definitions” tab (cells C5 to C24). Source: BDC workbook 34251-diversity-equity-inclusion-reporting-template.xlsx (workbook last modified 2026-02-26), downloaded 2026-12-09 (sha256 39bc2f5b55b1bec2326c20f676022bd39a90b0cc9756867a4bfbbfaf22c59fd3).</rdfs:comment>
+    <rdfs:comment xml:lang="en">Labels follow the column headers on the “Portfolio - Diversity” tab (row 9, without the leading “#”) and, for Woman, Man, Nonbinary and the two not-collected categories, the “Definitions” tab. Definitions are from the “Definitions” tab (cells C5 to C24). Source: BDC workbook 34251-diversity-equity-inclusion-reporting-template.xlsx (workbook last modified 2026-02-26), downloaded 2026-12-09 (sha256 39bc2f5b55b1bec2326c20f676022bd39a90b0cc9756867a4bfbbfaf22c59fd3).</rdfs:comment>
     <rdfs:seeAlso rdf:resource="https://www.bdc.ca/en/articles-tools/entrepreneur-toolkit/templates-business-guides/dei-reporting-template-canadian-gps"/>
     <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
     <dcterms:source rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
@@ -155,22 +155,6 @@ To maintain accuracy and prevent overlap, individuals who identify as Black are 
     <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Code"/>
     <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
   </rdf:Description>
-  <rdf:Description rdf:about="#Women">
-    <skos:inScheme rdf:resource=""/>
-    <rdfs:isDefinedBy rdf:resource=""/>
-    <cids:hasSpecification rdf:resource=""/>
-    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
-    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
-    <skos:notation>Women</skos:notation>
-    <org:hasIdentifier>Women</org:hasIdentifier>
-    <skos:definition xml:lang="en">An individual self-identifying as a woman, not exclusively cisgender individuals.</skos:definition>
-    <cids:hasDescription>An individual self-identifying as a woman, not exclusively cisgender individuals.</cids:hasDescription>
-    <skos:altLabel xml:lang="en">Woman</skos:altLabel>
-    <skos:prefLabel xml:lang="en">Women</skos:prefLabel>
-    <org:hasName>Women</org:hasName>
-    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Code"/>
-    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
-  </rdf:Description>
   <rdf:Description rdf:about="#PersonsWithDisabilities">
     <skos:inScheme rdf:resource=""/>
     <rdfs:isDefinedBy rdf:resource=""/>
@@ -183,6 +167,22 @@ To maintain accuracy and prevent overlap, individuals who identify as Black are 
     <cids:hasDescription>A person with long-term physical, mental, intellectual or sensory impairment(s) which in interaction with various barriers may hinder their full and effective participation in society on an equal basis with others.</cids:hasDescription>
     <skos:prefLabel xml:lang="en">Persons with disabilities</skos:prefLabel>
     <org:hasName>Persons with disabilities</org:hasName>
+    <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Code"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#Woman">
+    <skos:inScheme rdf:resource=""/>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <cids:hasSpecification rdf:resource=""/>
+    <cids:definedBy rdf:resource="https://ontology.commonapproach.org/cids#bdc"/>
+    <prov:hadPrimarySource rdf:resource="https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx"/>
+    <skos:notation>Woman</skos:notation>
+    <org:hasIdentifier>Woman</org:hasIdentifier>
+    <skos:definition xml:lang="en">An individual self-identifying as a woman, not exclusively cisgender individuals.</skos:definition>
+    <cids:hasDescription>An individual self-identifying as a woman, not exclusively cisgender individuals.</cids:hasDescription>
+    <skos:altLabel xml:lang="en">Women</skos:altLabel>
+    <skos:prefLabel xml:lang="en">Woman</skos:prefLabel>
+    <org:hasName>Woman</org:hasName>
     <rdf:type rdf:resource="https://ontology.commonapproach.org/cids#Code"/>
     <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
   </rdf:Description>
