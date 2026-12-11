@@ -1,0 +1,161 @@
+<https://codelist.commonapproach.org/BDCDemographicCategories> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/vocommons/voaf#Vocabulary> .
+<https://codelist.commonapproach.org/BDCDemographicCategories> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
+<https://codelist.commonapproach.org/BDCDemographicCategories> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<https://codelist.commonapproach.org/BDCDemographicCategories> <http://www.w3.org/2002/07/owl#imports> <https://ontology.commonapproach.org/cids> .
+<https://codelist.commonapproach.org/BDCDemographicCategories> <http://purl.org/dc/terms/creator> <https://ontology.commonapproach.org/cids#ac> .
+<https://codelist.commonapproach.org/BDCDemographicCategories> <http://purl.org/dc/terms/date> "2026-12-09"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://codelist.commonapproach.org/BDCDemographicCategories> <http://www.w3.org/2002/07/owl#versionInfo> "1.0" .
+<https://codelist.commonapproach.org/BDCDemographicCategories> <http://www.w3.org/2004/02/skos/core#prefLabel> "BDC Demographic Categories"@en .
+<https://codelist.commonapproach.org/BDCDemographicCategories> <http://purl.org/dc/terms/title> "BDC Demographic Categories"@en .
+<https://codelist.commonapproach.org/BDCDemographicCategories> <http://purl.org/dc/terms/description> "A codelist vocabulary of the demographic categories used in the Business Development Bank of Canada (BDC) diversity, equity and inclusion (DEI) reporting template."@en .
+<https://codelist.commonapproach.org/BDCDemographicCategories> <http://purl.org/dc/terms/source> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDemographicCategories> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDemographicCategories> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://www.bdc.ca/en/articles-tools/entrepreneur-toolkit/templates-business-guides/dei-reporting-template-canadian-gps> .
+<https://codelist.commonapproach.org/BDCDemographicCategories> <http://www.w3.org/2000/01/rdf-schema#comment> "Labels follow the column headers on the “Portfolio - Diversity” tab (row 9, without the leading “#”) and, for Woman, Man, Nonbinary and the two not-collected categories, the “Definitions” tab. Definitions are from the “Definitions” tab (cells C5 to C24). Source: BDC workbook 34251-diversity-equity-inclusion-reporting-template.xlsx (workbook last modified 2026-02-26), downloaded 2026-12-09 (sha256 39bc2f5b55b1bec2326c20f676022bd39a90b0cc9756867a4bfbbfaf22c59fd3)."@en .
+<https://codelist.commonapproach.org/BDCDemographicCategories#RacializedExclBlack> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#RacializedExclBlack> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Code> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#RacializedExclBlack> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Racialized Groups excl. Black" .
+<https://codelist.commonapproach.org/BDCDemographicCategories#RacializedExclBlack> <http://www.w3.org/2004/02/skos/core#prefLabel> "Racialized Groups excl. Black"@en .
+<https://codelist.commonapproach.org/BDCDemographicCategories#RacializedExclBlack> <https://ontology.commonapproach.org/cids#hasDescription> "Persons, other than Aboriginal peoples, who are non-Caucasian in race or non-white in color. This consists mainly of the following groups: Arab, Chinese, Filipino, Japanese, Korean, Latin American, South Asian, Southeast Asian, West Asian.\n\nTo maintain accuracy and prevent overlap, individuals who identify as Black are reported in a distinct category rather than within “Racialized Group.” This approach ensures reliable data for each group and supports meaningful insights for equity and inclusion initiatives." .
+<https://codelist.commonapproach.org/BDCDemographicCategories#RacializedExclBlack> <http://www.w3.org/2004/02/skos/core#definition> "Persons, other than Aboriginal peoples, who are non-Caucasian in race or non-white in color. This consists mainly of the following groups: Arab, Chinese, Filipino, Japanese, Korean, Latin American, South Asian, Southeast Asian, West Asian.\n\nTo maintain accuracy and prevent overlap, individuals who identify as Black are reported in a distinct category rather than within “Racialized Group.” This approach ensures reliable data for each group and supports meaningful insights for equity and inclusion initiatives."@en .
+<https://codelist.commonapproach.org/BDCDemographicCategories#RacializedExclBlack> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "RacializedExclBlack" .
+<https://codelist.commonapproach.org/BDCDemographicCategories#RacializedExclBlack> <http://www.w3.org/2004/02/skos/core#notation> "RacializedExclBlack" .
+<https://codelist.commonapproach.org/BDCDemographicCategories#RacializedExclBlack> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#RacializedExclBlack> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#RacializedExclBlack> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/BDCDemographicCategories> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#RacializedExclBlack> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/BDCDemographicCategories> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#RacializedExclBlack> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/BDCDemographicCategories> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Black> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Black> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Code> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Black> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Black" .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Black> <http://www.w3.org/2004/02/skos/core#prefLabel> "Black"@en .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Black> <https://ontology.commonapproach.org/cids#hasDescription> "Refers to the Black populations in Canada, notably the following four groups: (1) Canadian-born individuals descending from historic Black communities, (2) Canadian-born individuals who are the descendants of contemporary Black immigrants, (3) Caribbean-born individuals and (4) African-born individuals. The term “Black population” recognizes the plurality of the ethnicities, nationalities and geographic groups that the race-based concept of “Black” encompasses." .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Black> <http://www.w3.org/2004/02/skos/core#definition> "Refers to the Black populations in Canada, notably the following four groups: (1) Canadian-born individuals descending from historic Black communities, (2) Canadian-born individuals who are the descendants of contemporary Black immigrants, (3) Caribbean-born individuals and (4) African-born individuals. The term “Black population” recognizes the plurality of the ethnicities, nationalities and geographic groups that the race-based concept of “Black” encompasses."@en .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Black> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "Black" .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Black> <http://www.w3.org/2004/02/skos/core#notation> "Black" .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Black> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Black> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Black> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/BDCDemographicCategories> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Black> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/BDCDemographicCategories> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Black> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/BDCDemographicCategories> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#IndigenousPeoples> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#IndigenousPeoples> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Code> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#IndigenousPeoples> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Indigenous Peoples" .
+<https://codelist.commonapproach.org/BDCDemographicCategories#IndigenousPeoples> <http://www.w3.org/2004/02/skos/core#prefLabel> "Indigenous Peoples"@en .
+<https://codelist.commonapproach.org/BDCDemographicCategories#IndigenousPeoples> <https://ontology.commonapproach.org/cids#hasDescription> "First Nations, Métis, and Inuit." .
+<https://codelist.commonapproach.org/BDCDemographicCategories#IndigenousPeoples> <http://www.w3.org/2004/02/skos/core#definition> "First Nations, Métis, and Inuit."@en .
+<https://codelist.commonapproach.org/BDCDemographicCategories#IndigenousPeoples> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "IndigenousPeoples" .
+<https://codelist.commonapproach.org/BDCDemographicCategories#IndigenousPeoples> <http://www.w3.org/2004/02/skos/core#notation> "IndigenousPeoples" .
+<https://codelist.commonapproach.org/BDCDemographicCategories#IndigenousPeoples> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#IndigenousPeoples> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#IndigenousPeoples> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/BDCDemographicCategories> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#IndigenousPeoples> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/BDCDemographicCategories> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#IndigenousPeoples> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/BDCDemographicCategories> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#RaceNotCollected> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#RaceNotCollected> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Code> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#RaceNotCollected> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Information Not Collected / Prefer Not to Provide (race)" .
+<https://codelist.commonapproach.org/BDCDemographicCategories#RaceNotCollected> <http://www.w3.org/2004/02/skos/core#prefLabel> "Information Not Collected / Prefer Not to Provide (race)"@en .
+<https://codelist.commonapproach.org/BDCDemographicCategories#RaceNotCollected> <https://ontology.commonapproach.org/cids#hasDescription> "Information on racial identity has not been collected or individuals have elected not to provide." .
+<https://codelist.commonapproach.org/BDCDemographicCategories#RaceNotCollected> <http://www.w3.org/2004/02/skos/core#definition> "Information on racial identity has not been collected or individuals have elected not to provide."@en .
+<https://codelist.commonapproach.org/BDCDemographicCategories#RaceNotCollected> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "RaceNotCollected" .
+<https://codelist.commonapproach.org/BDCDemographicCategories#RaceNotCollected> <http://www.w3.org/2004/02/skos/core#notation> "RaceNotCollected" .
+<https://codelist.commonapproach.org/BDCDemographicCategories#RaceNotCollected> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#RaceNotCollected> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#RaceNotCollected> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/BDCDemographicCategories> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#RaceNotCollected> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/BDCDemographicCategories> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#RaceNotCollected> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/BDCDemographicCategories> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Woman> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Woman> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Code> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Woman> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Woman" .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Woman> <http://www.w3.org/2004/02/skos/core#prefLabel> "Woman"@en .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Woman> <http://www.w3.org/2004/02/skos/core#altLabel> "Women"@en .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Woman> <https://ontology.commonapproach.org/cids#hasDescription> "An individual self-identifying as a woman, not exclusively cisgender individuals." .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Woman> <http://www.w3.org/2004/02/skos/core#definition> "An individual self-identifying as a woman, not exclusively cisgender individuals."@en .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Woman> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "Woman" .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Woman> <http://www.w3.org/2004/02/skos/core#notation> "Woman" .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Woman> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Woman> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Woman> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/BDCDemographicCategories> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Woman> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/BDCDemographicCategories> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Woman> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/BDCDemographicCategories> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Man> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Man> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Code> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Man> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Man" .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Man> <http://www.w3.org/2004/02/skos/core#prefLabel> "Man"@en .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Man> <https://ontology.commonapproach.org/cids#hasDescription> "An individual self-identifying as a man, not exclusively cisgender individuals." .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Man> <http://www.w3.org/2004/02/skos/core#definition> "An individual self-identifying as a man, not exclusively cisgender individuals."@en .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Man> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "Man" .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Man> <http://www.w3.org/2004/02/skos/core#notation> "Man" .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Man> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Man> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Man> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/BDCDemographicCategories> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Man> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/BDCDemographicCategories> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Man> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/BDCDemographicCategories> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Nonbinary> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Nonbinary> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Code> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Nonbinary> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Nonbinary" .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Nonbinary> <http://www.w3.org/2004/02/skos/core#prefLabel> "Nonbinary"@en .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Nonbinary> <https://ontology.commonapproach.org/cids#hasDescription> "Relating to or being a person who identifies with or expresses a gender identity that is neither entirely male nor entirely female." .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Nonbinary> <http://www.w3.org/2004/02/skos/core#definition> "Relating to or being a person who identifies with or expresses a gender identity that is neither entirely male nor entirely female."@en .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Nonbinary> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "Nonbinary" .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Nonbinary> <http://www.w3.org/2004/02/skos/core#notation> "Nonbinary" .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Nonbinary> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Nonbinary> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Nonbinary> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/BDCDemographicCategories> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Nonbinary> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/BDCDemographicCategories> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Nonbinary> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/BDCDemographicCategories> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#GenderNotCollected> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#GenderNotCollected> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Code> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#GenderNotCollected> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Information Not Collected / Prefer Not to Provide (gender)" .
+<https://codelist.commonapproach.org/BDCDemographicCategories#GenderNotCollected> <http://www.w3.org/2004/02/skos/core#prefLabel> "Information Not Collected / Prefer Not to Provide (gender)"@en .
+<https://codelist.commonapproach.org/BDCDemographicCategories#GenderNotCollected> <https://ontology.commonapproach.org/cids#hasDescription> "Information on gender identity has not been collected or individuals have elected not to provide." .
+<https://codelist.commonapproach.org/BDCDemographicCategories#GenderNotCollected> <http://www.w3.org/2004/02/skos/core#definition> "Information on gender identity has not been collected or individuals have elected not to provide."@en .
+<https://codelist.commonapproach.org/BDCDemographicCategories#GenderNotCollected> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "GenderNotCollected" .
+<https://codelist.commonapproach.org/BDCDemographicCategories#GenderNotCollected> <http://www.w3.org/2004/02/skos/core#notation> "GenderNotCollected" .
+<https://codelist.commonapproach.org/BDCDemographicCategories#GenderNotCollected> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#GenderNotCollected> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#GenderNotCollected> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/BDCDemographicCategories> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#GenderNotCollected> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/BDCDemographicCategories> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#GenderNotCollected> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/BDCDemographicCategories> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#LGBTQ2Plus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#LGBTQ2Plus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Code> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#LGBTQ2Plus> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "LGBTQ2+" .
+<https://codelist.commonapproach.org/BDCDemographicCategories#LGBTQ2Plus> <http://www.w3.org/2004/02/skos/core#prefLabel> "LGBTQ2+"@en .
+<https://codelist.commonapproach.org/BDCDemographicCategories#LGBTQ2Plus> <https://ontology.commonapproach.org/cids#hasDescription> "A person who identifies as a member of the LGBTQ2+ community." .
+<https://codelist.commonapproach.org/BDCDemographicCategories#LGBTQ2Plus> <http://www.w3.org/2004/02/skos/core#definition> "A person who identifies as a member of the LGBTQ2+ community."@en .
+<https://codelist.commonapproach.org/BDCDemographicCategories#LGBTQ2Plus> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "LGBTQ2Plus" .
+<https://codelist.commonapproach.org/BDCDemographicCategories#LGBTQ2Plus> <http://www.w3.org/2004/02/skos/core#notation> "LGBTQ2Plus" .
+<https://codelist.commonapproach.org/BDCDemographicCategories#LGBTQ2Plus> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#LGBTQ2Plus> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#LGBTQ2Plus> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/BDCDemographicCategories> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#LGBTQ2Plus> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/BDCDemographicCategories> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#LGBTQ2Plus> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/BDCDemographicCategories> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Veterans> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Veterans> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Code> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Veterans> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Veterans" .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Veterans> <http://www.w3.org/2004/02/skos/core#prefLabel> "Veterans"@en .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Veterans> <http://www.w3.org/2004/02/skos/core#altLabel> "Veteran Status"@en .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Veterans> <https://ontology.commonapproach.org/cids#hasDescription> "A person who has been honorably discharged following service in any branch of the military." .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Veterans> <http://www.w3.org/2004/02/skos/core#definition> "A person who has been honorably discharged following service in any branch of the military."@en .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Veterans> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "Veterans" .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Veterans> <http://www.w3.org/2004/02/skos/core#notation> "Veterans" .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Veterans> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Veterans> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Veterans> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/BDCDemographicCategories> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Veterans> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/BDCDemographicCategories> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#Veterans> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/BDCDemographicCategories> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#PersonsWithDisabilities> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#PersonsWithDisabilities> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Code> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#PersonsWithDisabilities> <http://ontology.eil.utoronto.ca/tove/organization#hasName> "Persons with disabilities" .
+<https://codelist.commonapproach.org/BDCDemographicCategories#PersonsWithDisabilities> <http://www.w3.org/2004/02/skos/core#prefLabel> "Persons with disabilities"@en .
+<https://codelist.commonapproach.org/BDCDemographicCategories#PersonsWithDisabilities> <https://ontology.commonapproach.org/cids#hasDescription> "A person with long-term physical, mental, intellectual or sensory impairment(s) which in interaction with various barriers may hinder their full and effective participation in society on an equal basis with others." .
+<https://codelist.commonapproach.org/BDCDemographicCategories#PersonsWithDisabilities> <http://www.w3.org/2004/02/skos/core#definition> "A person with long-term physical, mental, intellectual or sensory impairment(s) which in interaction with various barriers may hinder their full and effective participation in society on an equal basis with others."@en .
+<https://codelist.commonapproach.org/BDCDemographicCategories#PersonsWithDisabilities> <http://ontology.eil.utoronto.ca/tove/organization#hasIdentifier> "PersonsWithDisabilities" .
+<https://codelist.commonapproach.org/BDCDemographicCategories#PersonsWithDisabilities> <http://www.w3.org/2004/02/skos/core#notation> "PersonsWithDisabilities" .
+<https://codelist.commonapproach.org/BDCDemographicCategories#PersonsWithDisabilities> <http://www.w3.org/ns/prov#hadPrimarySource> <https://www.bdc.ca/globalassets/digizuite/34251-diversity-equity-inclusion-reporting-template.xlsx> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#PersonsWithDisabilities> <https://ontology.commonapproach.org/cids#definedBy> <https://ontology.commonapproach.org/cids#bdc> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#PersonsWithDisabilities> <https://ontology.commonapproach.org/cids#hasSpecification> <https://codelist.commonapproach.org/BDCDemographicCategories> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#PersonsWithDisabilities> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://codelist.commonapproach.org/BDCDemographicCategories> .
+<https://codelist.commonapproach.org/BDCDemographicCategories#PersonsWithDisabilities> <http://www.w3.org/2004/02/skos/core#inScheme> <https://codelist.commonapproach.org/BDCDemographicCategories> .
+<https://ontology.commonapproach.org/cids#bdc> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ontology.commonapproach.org/cids#Organization> .
+<https://ontology.commonapproach.org/cids#bdc> <http://ontology.eil.utoronto.ca/tove/organization#hasLegalName> "Business Development Bank of Canada" .
